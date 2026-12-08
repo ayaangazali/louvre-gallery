@@ -1,0 +1,118 @@
+{
+  "parquet": {
+    "files": {
+      "color": "parquet/color.jpg",
+      "normal": "parquet/normal.jpg",
+      "arm": "parquet/arm.jpg",
+      "color_1k": "parquet/color-1k.jpg",
+      "normal_1k": "parquet/normal-1k.jpg",
+      "arm_1k": "parquet/arm-1k.jpg"
+    },
+    "tile_m": 3.4,
+    "source": "https://polyhaven.com/a/herringbone_parquet",
+    "license": "CC0 1.0"
+  },
+  "gold": {
+    "files": {
+      "color": "gold/color.jpg",
+      "normal": "gold/normal.jpg",
+      "arm": "gold/arm.jpg",
+      "color_1k": "gold/color-1k.jpg",
+      "normal_1k": "gold/normal-1k.jpg",
+      "arm_1k": "gold/arm-1k.jpg"
+    },
+    "tile_m": 1.0,
+    "source": "https://ambientcg.com/view?id=Metal048C",
+    "license": "CC0 1.0"
+  },
+  "marble_white": {
+    "files": {
+      "color": "marble_white/color.jpg",
+      "normal": "marble_white/normal.jpg",
+      "arm": "marble_white/arm.jpg",
+      "color_1k": "marble_white/color-1k.jpg",
+      "normal_1k": "marble_white/normal-1k.jpg",
+      "arm_1k": "marble_white/arm-1k.jpg"
+    },
+    "tile_m": 1.0,
+    "source": "https://ambientcg.com/view?id=Marble021",
+    "license": "CC0 1.0"
+  },
+  "ashlar": {
+    "files": {
+      "color": "ashlar/color.jpg",
+      "normal": "ashlar/normal.jpg",
+      "arm": "ashlar/arm.jpg",
+      "color_1k": "ashlar/color-1k.jpg",
+      "normal_1k": "ashlar/normal-1k.jpg",
+      "arm_1k": "ashlar/arm-1k.jpg"
+    },
+    "tile_m": 2.4,
+    "source": "https://polyhaven.com/a/marble_01",
+    "license": "CC0 1.0"
+  },
+  "stone_floor": {
+    "files": {
+      "color": "stone_floor/color.jpg",
+      "normal": "stone_floor/normal.jpg",
+      "arm": "stone_floor/arm.jpg",
+      "color_1k": "stone_floor/color-1k.jpg",
+      "normal_1k": "stone_floor/normal-1k.jpg",
+      "arm_1k": "stone_floor/arm-1k.jpg"
+    },
+    "tile_m": 3.6,
+    "source": "https://ambientcg.com/view?id=Tiles074",
+    "license": "CC0 1.0"
+  },
+  "damask": {
+    "files": {
+      "color": "damask/color.jpg",
+      "normal": "damask/normal.jpg",
+      "arm": "damask/arm.jpg",
+      "color_1k": "damask/color-1k.jpg",
+      "normal_1k": "damask/normal-1k.jpg",
+      "arm_1k": "damask/arm-1k.jpg"
+    },
+    "tile_m": 1.8,
+    "source": "https://polyhaven.com/a/floral_jacquard",
+    "license": "CC0 1.0"
+  },
+  "paint": {
+    "files": {
+      "normal": "paint/normal.jpg",
+      "arm": "paint/arm.jpg",
+      "normal_1k": "paint/normal-1k.jpg",
+      "arm_1k": "paint/arm-1k.jpg"
+    },
+    "tile_m": 3.2,
+    "source": "https://polyhaven.com/a/plastered_wall_04",
+    "license": "CC0 1.0"
+  },
+  "stucco": {
+    "files": {
+      "color": "stucco/color.jpg",
+      "normal": "stucco/normal.jpg",
+      "arm": "stucco/arm.jpg",
+      "color_1k": "stucco/color-1k.jpg",
+      "normal_1k": "stucco/normal-1k.jpg",
+      "arm_1k": "stucco/arm-1k.jpg"
+    },
+    "tile_m": 2,
+    "source": "https://polyhaven.com/a/white_stucco",
+    "license": "CC0 1.0"
+  },
+  "darkwood": {
+    "files": {
+      "color": "darkwood/color.jpg",
+      "normal": "darkwood/normal.jpg",
+      "arm": "darkwood/arm.jpg",
+      "color_1k": "darkwood/color-1k.jpg",
+      "normal_1k": "darkwood/normal-1k.jpg",
+      "arm_1k": "darkwood/arm-1k.jpg"
+    },
+    "tile_m": 1,
+    "source": "https://polyhaven.com/a/lacquered_cherry_wood",
+    "license": "CC0 1.0"
+  },
+  "_notes": "Paths relative to pbr/. color = sRGB; normal = OpenGL (+Y up); arm = packed linear AO(R)/roughness(G)/metalness(B), usable directly as aoMap+roughnessMap+metalnessMap in three.js. 2048 px desktop, *-1k 1024 px phone. Roughness lifted from the polished scan: marble_white ~0.3. tile_m for gold and marble_white is an estimate (source gives no size). tile_m is the repeat used in the scene, not always the physical scan size: damask scan is 0.76 m (shown at 1.8 m for a 0.5-0.6 m damask repeat), stone_floor scan is 2.1 m (shown at 3.6 m for ~0.7 m compartments). paint and damask colour maps are greyscale normalised (mean 0.90 / 0.84) so the room wall colour tints them; ashlar colour is graded toward pale Lutetian limestone (brightness 120%, saturation 65%), then its contrast halved toward the mean colour so block tones stay calm; ashlar is shown at 2.4 m (0.8 m courses); damask is the 253x384 mm source tiled 3x2 into a square; stone_floor ARM is built from ambientCG Roughness with AO=1, metal=0. The paint colour map is not loaded (walls take their colour from the room)."
+}

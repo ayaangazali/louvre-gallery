@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Louvre Gallery</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<script type="importmap">
+{ "imports": { "three": "../vendor/three/three.module.js", "three/addons/": "../vendor/three/addons/" } }
+</script>
+<style>
+:root {
+  --ink: #f4efe6; --muted: #b9b0a2; --glass: rgba(20, 18, 16, 0.72); --line: rgba(255, 245, 225, 0.14);
+  --gold: #d6b06a; --serif: "Cormorant Garamond", Georgia, serif; --sans: Inter, system-ui, -apple-system, sans-serif;
+  --safe-b: env(safe-area-inset-bottom, 0px); --safe-t: env(safe-area-inset-top, 0px);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0e0d0c; color: var(--ink); font-family: var(--sans); -webkit-tap-highlight-color: transparent; }
+canvas { display: block; touch-action: none; outline: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
+
+#top { position: fixed; top: calc(12px + var(--safe-t)); left: 16px; right: 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; pointer-events: none; }
+#top > * { pointer-events: auto; }
+#top::before { content: ''; position: fixed; inset: 0 0 auto 0; height: calc(96px + var(--safe-t)); background: linear-gradient(rgba(10,9,8,.55), rgba(10,9,8,0)); pointer-events: none; z-index: -1; }
+.brand span { color: #e6ddcf !important; }
+.brand { display: flex; flex-direction: column; min-width: 0; line-height: 1.1; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+.brand span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand b { font-family: var(--serif); font-size: 24px; font-weight: 600; letter-spacing: .02em; }
+.brand span { font-size: 12px; color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-top: 3px; }
+.btns { display: flex; gap: 8px; }
+.pill { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); font-size: 14px; font-weight: 500; white-space: nowrap; transition: background .2s, border-color .2s; }
+.pill:hover { background: rgba(40, 36, 30, .85); }
+.pill.on { border-color: var(--gold); color: var(--gold); }
+.pill svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pill.icon { width: 40px; padding: 0; justify-content: center; }
+
+#toast { position: fixed; top: 26%; left: 50%; transform: translate(-50%, 8px); font-family: var(--serif); font-size: clamp(30px, 6vw, 54px); font-weight: 600; letter-spacing: .03em; opacity: 0; pointer-events: none; text-shadow: 0 2px 24px rgba(0,0,0,.55); white-space: nowrap; }
+#toast.show { animation: toast 2.6s ease forwards; }
+@keyframes toast { 0% { opacity: 0; transform: translate(-50%, 8px); } 15%, 70% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; } }
+
+#hint { position: fixed; bottom: calc(20px + var(--safe-b)); left: 50%; transform: translateX(-50%); padding: 10px 18px; border-radius: 999px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); font-size: 13px; color: var(--muted); white-space: nowrap; max-width: calc(100vw - 32px); overflow: hidden; text-overflow: ellipsis; transition: opacity .6s; pointer-events: none; }
+#hint.gone { opacity: 0; }
+
+#card { position: fixed; left: 16px; bottom: calc(16px + var(--safe-b)); width: min(400px, calc(100vw - 32px)); padding: 20px 20px 14px; border-radius: 18px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: 0 20px 60px rgba(0,0,0,.35); animation: rise .35s ease; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+#cCount { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+#cTitle { font-family: var(--serif); font-size: 28px; font-weight: 600; line-height: 1.08; margin: 6px 0 4px; }
+#cMeta { color: var(--muted); font-size: 14px; }
+#cBlurb { font-size: 14px; line-height: 1.5; margin: 12px 0 0; }
+#cFacts { margin: 10px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.5; color: #ddd5c8; }
+#cFacts li + li { margin-top: 6px; }
+#card { max-height: min(620px, calc(100vh - 110px - var(--safe-t))); overflow-y: auto; overscroll-behavior: contain; padding-bottom: 0 !important; }
+.cnav { clear: both; position: sticky; bottom: 0; margin: 14px -20px 0 !important; padding: 10px 20px calc(14px + var(--safe-b)); background: #1a1814; z-index: 1; border-top: 1px solid var(--line); }
+#cFactsH { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 14px 0 0; }
+#cZoom { font-size: 12px; color: var(--muted); margin-top: 12px; }
+.cnav { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+.cnav .sp { flex: 1; }
+#cMore { display: none; }
+
+#welcome { position: fixed; inset: 0; display: grid; place-items: center; background: radial-gradient(ellipse at center, rgba(14,13,12,.35), rgba(14,13,12,.8)); animation: fadein .6s ease; padding: 16px; }
+@keyframes fadein { from { opacity: 0; } }
+.wbox { text-align: center; max-width: 520px; }
+.wbox h1 { font-family: var(--serif); font-size: clamp(40px, 9vw, 68px); font-weight: 600; margin: 0; letter-spacing: .02em; line-height: 1; }
+.wbox p { color: var(--muted); font-size: 15px; line-height: 1.6; margin: 14px 0 26px; }
+.wbox .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.cta { height: 48px; padding: 0 24px; border-radius: 999px; font-size: 15px; font-weight: 600; border: 1px solid var(--line); background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.credits { font-size: 11px !important; color: #9a9184 !important; margin: 22px 0 0 !important; line-height: 1.5 !important; }
+.cta.primary { background: var(--ink); color: #15130f; border-color: var(--ink); }
+
+#menu { position: fixed; top: calc(64px + var(--safe-t)); right: 16px; width: min(360px, calc(100vw - 32px)); max-height: calc(100vh - 90px - var(--safe-t) - var(--safe-b)); overflow: auto; padding: 8px 8px 12px; border-radius: 18px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); animation: rise .25s ease; }
+#menu h3 { font-family: var(--serif); font-size: 20px; font-weight: 600; margin: 12px 10px 4px; color: var(--gold); }
+#menu button { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 8px 10px; border-radius: 10px; }
+#menu button:hover { background: rgba(255,255,255,.07); }
+#menu button b { display: block; font-weight: 500; font-size: 14px; }
+#menu button span { font-size: 12px; color: var(--muted); }
+#menu button.on { background: rgba(214,176,106,.12); }
+#menu button.on b { color: var(--gold); }
+
+#guide { float: right; margin: -6px -6px 6px 12px; padding: 4px 4px 6px; border-radius: 14px; background: rgba(255,245,225,.05); border: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; pointer-events: none; animation: rise .35s ease; }
+#guide canvas { display: block; }
+#guide span { font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+#lift { position: fixed; right: 16px; top: 50%; transform: translateY(-50%); width: 220px; padding: 14px; border-radius: 18px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); animation: rise .25s ease; }
+#lift > b { font-family: var(--serif); font-size: 22px; color: var(--gold); }
+#lift p { margin: 4px 0 10px; font-size: 13px; color: var(--muted); }
+#liftBtns { display: flex; flex-direction: column; gap: 8px; }
+#liftBtns .pill { height: auto; padding: 8px 14px; flex-direction: column; align-items: flex-start; gap: 0; border-radius: 14px; white-space: normal; text-align: left; }
+#liftBtns .pill span { font-size: 12px; color: var(--muted); }
+#tickets { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(10,9,8,.6); padding: 16px; z-index: 5; animation: fadein .3s ease; }
+.tbox { max-width: 460px; padding: 26px; border-radius: 20px; background: #1a1814; border: 1px solid var(--line); text-align: center; }
+.tbox h2 { font-family: var(--serif); font-size: 34px; margin: 0 0 8px; }
+.tbox p { color: var(--muted); line-height: 1.55; font-size: 15px; }
+.tbox .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+.tbox a.cta { display: inline-flex; align-items: center; text-decoration: none; }
+#menu h2 { font-family: var(--sans); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 16px 10px 2px; font-weight: 600; }
+#fade { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 16px; text-align: center; background: #0e0d0c; opacity: 0; pointer-events: none; transition: opacity .35s ease; }
+#fade.on { opacity: 1; }
+#fade small { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+#fade b { font-family: var(--serif); font-size: clamp(30px, 6vw, 48px); font-weight: 600; letter-spacing: .02em; line-height: 1.1; }
+#fade small:empty, #fade b:empty { display: none; }
+
+#loader { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 18px; background: #0e0d0c; transition: opacity .8s ease; z-index: 10; }
+#loader.done { opacity: 0; pointer-events: none; }
+#loader .lb { font-family: var(--serif); font-size: 40px; font-weight: 600; }
+#loader .bar { width: 220px; height: 2px; background: rgba(255,255,255,.12); border-radius: 2px; overflow: hidden; }
+#loader i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .2s; }
+#loader p { margin: 0; color: var(--muted); font-size: 13px; }
+
+@media (max-width: 640px) {
+  .brand b { font-size: 20px; }
+  .pill .lbl { display: none; }
+  .pill { padding: 0 12px; }
+  #card { left: 0; right: 0; bottom: 0; width: 100%; border-radius: 18px 18px 0 0; padding: 16px 16px calc(12px + var(--safe-b)); }
+  #cTitle { font-size: 24px; }
+  #card { max-height: 62vh; }
+  .cnav { margin: 12px -16px 0 !important; padding: 10px 16px calc(12px + var(--safe-b)); }
+  #card:not(.open) #cBlurb, #card:not(.open) #cFactsH, #card:not(.open) #cFacts, #card:not(.open) #cZoom, #card:not(.open) #cCredit { display: none; }
+  #cMore { display: inline-flex; }
+  #lift { top: auto; bottom: calc(16px + var(--safe-b)); transform: none; left: 16px; right: 16px; width: auto; }
+  #guide { margin: -4px -4px 4px 10px; padding: 2px 2px 4px; border-radius: 12px; }
+  #guide span { display: none; }
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="brand"><b>Louvre Gallery</b><span id="roomName"></span></div>
+  <div class="btns">
+    <button class="pill" id="tourBtn" aria-label="Guided tour"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg><span class="lbl">Guided tour</span></button>
+    <button class="pill" id="menuBtn" aria-label="Rooms and artworks"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Artworks</span></button>
+    <button class="pill icon" id="fsBtn" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+</header>
+<div id="toast"></div>
+<div id="hint" class="gone"></div>
+<aside id="card" hidden>
+  <div id="guide" hidden><span>Your guide</span></div>
+  <div id="cCount"></div>
+  <div id="cTitle"></div>
+  <div id="cMeta"></div>
+  <p id="cBlurb"></p>
+  <div id="cFactsH">Did you know</div>
+  <ul id="cFacts"></ul>
+  <div id="cZoom"></div>
+  <div id="cCredit" class="credits"></div>
+  <div class="cnav">
+    <button class="pill icon" id="cPrev" aria-label="Previous artwork"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="pill icon" id="cNext" aria-label="Next artwork"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button class="pill" id="cMore">About</button>
+    <button class="pill" id="cListen" aria-label="Listen to the guide" hidden><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span class="lbl">Listen</span></button>
+    <span class="sp"></span>
+    <button class="pill" id="cClose">Back<span class="lbl" style="margin-left:-4px">to walking</span></button>
+  </div>
+</aside>
+<nav id="menu" hidden><div id="menuList"></div></nav>
+<div id="welcome" hidden>
+  <div class="wbox">
+    <h1>Louvre Gallery</h1>
+    <p>Start under the Pyramid and walk five levels of the museum, from the medieval moat and Egypt to the Mona Lisa, the Winged Victory and the Dutch masters. The guided tour is narrated; on your own, tap the speaker on any artwork to hear about it.</p>
+    <div class="row">
+      <button class="cta primary" id="wTour">Start the guided tour</button>
+      <button class="cta" id="wFree">Explore on my own</button>
+    </div>
+    <p class="credits">Images and 3D scans: Wikimedia Commons, Scan The World / MyMiniFactory, Sketchfab (via Objaverse) and SMK Copenhagen, under public domain or Creative Commons licences credited on each card. Photos by Rama (CC BY-SA 3.0 FR), Nlfknr (CC BY-SA 4.0) and Carole Raddato (CC BY-SA 2.0); scans by Azad Balabanian, Paul Marxx and Benjamin Bardou (CC BY 4.0). Materials and lighting: Poly Haven and ambientCG (CC0).</p>
+  </div>
+</div>
+<div id="lift" hidden><b>Lift</b><p id="liftMsg"></p><div id="liftBtns"></div></div>
+<div id="tickets" hidden><div class="tbox">
+  <h2>Tickets</h2>
+  <p>This virtual Louvre is free to explore: no ticket needed. Visiting the real museum in Paris? Admission is by timed-entry ticket, sold on the Louvre’s official website.</p>
+  <div class="row"><a class="cta primary" href="https://www.louvre.fr/en" target="_blank" rel="noopener">Official Louvre website</a><button class="cta" id="tClose">Keep exploring</button></div>
+  <p class="credits">This is an independent educational tour and is not affiliated with the Musée du Louvre.</p>
+</div></div>
+<div id="fade"><small id="fadeLv"></small><b id="fadeRoom"></b></div>
+<div id="loader"><div class="lb">Louvre Gallery</div><div class="bar"><i></i></div><p>Hanging the paintings…</p></div>
+<script type="module" src="gallery.js"></script>
+</body>
+</html>

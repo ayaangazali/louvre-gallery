@@ -1,0 +1,508 @@
+[
+ {
+  "slug": "venus-de-milo",
+  "title": "Venus de Milo (Aphrodite of Milos)",
+  "artist": "Unknown Hellenistic sculptor (attributed to Alexandros of Antioch)",
+  "date": "c. 150–125 BC",
+  "height_m": 2.02,
+  "includes_base": true,
+  "tris": 300000,
+  "source_url": "https://zenodo.org/records/21679221",
+  "author": "Scan The World (MyMiniFactory), via Europeana/Zenodo ScanTheWorld dataset",
+  "license": "CC BY-NC-SA 4.0",
+  "blurb": "A Parian-marble Aphrodite whose missing arms have made her the most recognisable statue of antiquity.",
+  "facts": [
+   "She was found on 8 April 1820 by a farmer on the island of Milos, then part of the Ottoman Empire, while French sailor Olivier Voutier watched and urged him to keep digging.",
+   "She is carved from two blocks of Parian marble joined at the hips; the seam is hidden in the folds of the drapery.",
+   "The left arm was carved separately and attached, as a mortise shows. Holes indicate she once wore a metal diadem and a bronze bracelet on her right arm.",
+   "The Louvre dates her to between 150 and 125 before Christ and gives her height as 204 centimetres.",
+   "An inscribed plinth found with her named the sculptor as '...andros', usually restored as Alexandros. That inscription is now lost.",
+   "A marble hand holding an apple was found alongside her. Analysis during a 2010 restoration supported the theory that it belonged to the statue.",
+   "Restorations are minimal: the nose tip, lower lip, right big toe and some drapery. A plaster left foot was added but removed in 1883.",
+   "She arrived at the Louvre in 1821 as a gift from King Louis XVIII and the Marquis de Rivière, the French ambassador who arranged her purchase.",
+   "During the Second World War she was hidden at the Château de Valençay, with a plaster replica standing in her place.",
+   "Her 1964 trip to Tokyo and Kyoto is the only time she has ever left France."
+  ],
+  "narration": "Walk slowly around her, because she changes with every step. From the front she looks calm and still. From the side you see the twist: her weight on one leg, her hips swinging one way and her shoulders the other, and that heavy drapery slipping down, held up by nothing at all. She is Aphrodite, the Greek goddess of love, carved more than two thousand years ago. In April eighteen twenty a farmer on the Greek island of Milos uncovered her in pieces, while a young French sailor watched and urged him to keep going. Within a year she was in Paris, a gift to the Louvre from King Louis the Eighteenth. Here is something most visitors miss. She is made from two separate blocks of marble, joined at the hips, and the seam is hidden in the folds of her robe. Look closely and you may also spot small holes. They once held real metal jewellery, a diadem in her hair and a bracelet on her arm. So picture her as the ancient Greeks saw her, arms intact, gleaming with bronze, and perhaps holding an apple in her hand.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Venus_de_Milo",
+   "https://collections.louvre.fr/en/ark:/53355/cl010277627"
+  ]
+ },
+ {
+  "slug": "winged-victory",
+  "title": "Winged Victory of Samothrace (Nike of Samothrace)",
+  "artist": "Unknown Hellenistic sculptor",
+  "date": "c. 190 BC",
+  "height_m": 2.928,
+  "includes_base": true,
+  "tris": 300000,
+  "source_url": "https://zenodo.org/records/21354589",
+  "author": "Scan The World (MyMiniFactory), via Europeana/Zenodo ScanTheWorld dataset",
+  "license": "CC BY-NC-SA 4.0",
+  "blurb": "Nike alighting on the prow of a warship, her drapery whipped by the sea wind.",
+  "facts": [
+   "French consul Charles Champoiseau found her on the island of Samothrace on 13 April 1863. About 110 fragments were recovered, but never the head or arms.",
+   "The statue is white Parian marble, but the ship's prow she lands on is grey marble from the Lartos quarries on Rhodes.",
+   "Champoiseau went back in 1879 hoping to find the head and arms. Instead he found the blocks of the ship, which reached the Louvre that year.",
+   "The wings were only partly recovered. The entire right wing is a plaster reconstruction made in the early 1880s.",
+   "In the real museum, a small showcase beside her holds her 27-centimetre right hand, palm up, the only hand ever found.",
+   "An Austrian team found the thumb and part of a finger in 1875; Louvre curator Jean Charbonneaux found the palm in 1950.",
+   "She has stood at the top of the Daru staircase since the 1880s. Critics once mocked the gilded mosaics around her, comparing her to a music-hall star.",
+   "Unusually for a Greek statue, her exact original location is known: a sanctuary on Samothrace, probably commemorating a naval victory around 190 before Christ.",
+   "In September 1939 she was evacuated to the Château de Valençay and returned to her staircase in July 1945.",
+   "The whole monument, statue and ship, was cleaned and restored between 2013 and 2014."
+  ],
+  "narration": "Stop at the bottom of the stairs and look up. She has just landed. Her wings are still spread, the wind is pressing her thin dress against her body, and the cloth whips out behind her. She is Nike, the Greek spirit of victory, alighting on the prow of a warship. She was carved around one hundred and ninety years before Christ, probably to celebrate a victory at sea, and set up high in a sanctuary on the island of Samothrace so she could be seen from far away. In eighteen sixty three a French diplomat dug her up in more than a hundred fragments. The head and arms were never found. He went back years later to search again, and instead found something just as important, the great grey stone ship she stands on. As you climb, remember that her wings were only partly found. Much of them had to be rebuilt, and the whole right wing is plaster. In the real museum, a small glass case beside her holds her right hand, discovered piece by piece over seventy five years, with its palm open, as if still greeting the sailors.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace",
+   "https://www.louvre.fr/en/oeuvre-notices/winged-victory-samothrace"
+  ]
+ },
+ {
+  "slug": "dying-slave",
+  "title": "Dying Slave",
+  "artist": "Michelangelo Buonarroti",
+  "date": "1513–1516",
+  "height_m": 2.15,
+  "includes_base": true,
+  "tris": 300000,
+  "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti,_Den_d%C3%B8ende_slave,_,_KAS87,_Statens_Museum_for_Kunst,_3D_model.stl",
+  "author": "Statens Museum for Kunst (SMK), Royal Cast Collection, plaster cast KAS87",
+  "license": "Public domain (SMK open data)",
+  "blurb": "A youth sinking into sleep or death, his bonds slipping from his chest; this is a scan of SMK's plaster cast of the Louvre marble.",
+  "facts": [
+   "Pope Julius the Second commissioned it in 1505 for his tomb. Michelangelo carved it in Rome between about 1513 and 1516, then abandoned it as the tomb plans shrank.",
+   "Look behind his leg: a roughly carved monkey emerges from the stone, left unfinished like much of the back.",
+   "Chisel marks are still visible on the back, hair and limbs, while the front is highly polished. A chunk of the original block remains attached behind the figure.",
+   "In 1546 Michelangelo gave the pair of Slaves to his friend Roberto Strozzi, a Florentine exile, who offered them to King Francis the First.",
+   "Henri the Second gave them to Constable Anne de Montmorency for the Château d'Écouen. Cardinal Richelieu bought them in 1632 for his own château.",
+   "Seized during the French Revolution, the Slaves entered the Louvre in 1794.",
+   "About 250 years spent outdoors left heavy grime on the Carrara marble. A restoration completed in March 2022 cleaned both statues and returned their warm blond tone.",
+   "During the Second World War both Slaves were sent to the Château de Valençay to protect them from bombing.",
+   "He stands just over two metres tall. In 2022 the pair were set on a lower podium, closer to eye level."
+  ],
+  "narration": "Look at his face first. His eyes are closed, his head falls back, and one hand drifts up to his chest as if he is sinking into sleep, or into death. A thin band crosses his body, but it hardly seems to hold him. Michelangelo made this figure for one of the most ambitious projects of his life, a huge marble tomb for Pope Julius the Second. But the pope died, the plans were cut down again and again, and this slave and his companion here, the Rebellious Slave, were left out. Michelangelo gave them to a friend, who passed them to the King of France. For more than two centuries they stood outdoors in château gardens, until the Revolution brought them to the Louvre in seventeen ninety four. Now walk around to the back. You can still see the marks of Michelangelo's chisel in the rougher stone. And down by his left leg, look for something strange: a small monkey, only half freed from the marble, peering out from behind him like a secret Michelangelo never finished telling.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dying_Slave",
+   "https://www.louvre.fr/decouvrir/vie-du-musee/les-esclaves-de-michel-ange-retrouvent-leur-eclat",
+   "https://www.louvre.fr/oeuvre-notices/captif"
+  ]
+ },
+ {
+  "slug": "psyche-revived-by-cupids-kiss",
+  "title": "Psyche Revived by Cupid's Kiss",
+  "artist": "Antonio Canova",
+  "date": "1787–1793",
+  "height_m": 1.55,
+  "includes_base": true,
+  "tris": 300000,
+  "source_url": "https://zenodo.org/records/21377727",
+  "author": "Scan The World (MyMiniFactory), via Europeana/Zenodo ScanTheWorld dataset",
+  "license": "CC BY-NC-SA 4.0",
+  "blurb": "Cupid leans down to wake Psyche from a deathlike sleep, their arms and his wings forming an interlocking X.",
+  "facts": [
+   "Colonel John Campbell, later Lord Cawdor, commissioned the group from Canova in 1787; the marble was carved between 1787 and 1793.",
+   "Look near Psyche's foot for a small handle: the statue was designed to be turned on its base so viewers could admire it from every angle.",
+   "Joachim Murat, Napoleon's brother-in-law, acquired it in 1800 or 1801. It entered the Louvre in the early 1820s; sources give 1822 or 1824.",
+   "The story comes from Apuleius's Latin novel 'The Golden Ass'. Psyche fell into a deathly sleep after opening a jar from the underworld that Venus forbade her to open.",
+   "A second version was bought from Canova in Rome by Prince Yusupov and is now in the Hermitage in Saint Petersburg.",
+   "A full-scale model for that second version is in the Metropolitan Museum of Art in New York.",
+   "The group measures about 155 by 168 centimetres.",
+   "The Louvre suggests also looking at the couple from behind, a view that it says gives a more modern feeling.",
+   "Canova chose the instant Psyche returns to life, staging the scene almost like choreography rather than copying an ancient model."
+  ],
+  "narration": "Let your eye follow the shapes here. Cupid's wings rise up in one long diagonal, Psyche's arms reach up in another, and they cross right where the two faces almost meet. That is the moment Canova chose, the split second before the kiss. Psyche was a mortal princess who fell in love with Cupid, the god of love. His jealous mother, Venus, set her impossible tasks, and the last was to fetch a jar from the underworld and never open it. Psyche peeked, and fell into a sleep like death. Here, Cupid swoops down to wake her. The story comes from an ancient Roman novel, but the tenderness is all Canova's. An English collector, Colonel John Campbell, ordered this work in seventeen eighty seven, and Canova spent several years carving it. It later belonged to Napoleon's brother in law, Joachim Murat, before reaching the Louvre. Canova wanted it seen from every side, so take a slow walk around. And as you do, look down near Psyche's foot. There is a small handle carved into the base. It was put there so the whole sculpture could be turned on its base, showing off every angle of the embrace.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Psyche_Revived_by_Cupid%27s_Kiss",
+   "https://www.louvre.fr/decouvrir/les-parcours-de-visite/chefs-d-oeuvre-du-louvre/et-si-l-amour-etait-de-marbre"
+  ]
+ },
+ {
+  "slug": "borghese-gladiator",
+  "title": "Borghese Gladiator",
+  "artist": "Agasias, son of Dositheos, of Ephesus",
+  "date": "c. 100 BC",
+  "height_m": 1.66,
+  "length_m": 1.99,
+  "includes_base": true,
+  "tris": 300000,
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ubekendt,_Den_borghesiske_F%C3%A6gter,_,_KAS499,_Statens_Museum_for_Kunst,_3D_model.stl",
+  "author": "Statens Museum for Kunst (SMK), Royal Cast Collection, plaster cast KAS499",
+  "license": "Public domain (CC0, SMK open data via Wikimedia Commons)",
+  "blurb": "A nude warrior caught mid-lunge, shield arm raised against an attacker above; this is a scan of SMK's full-size plaster cast of the Louvre marble.",
+  "facts": [
+   "Despite the name, he is not a gladiator. His pose shows a warrior fighting a mounted opponent, defending himself against an attack from above.",
+   "The statue is signed by 'Agasias, son of Dositheos' of Ephesus, a sculptor otherwise unknown, and dates to around 100 before Christ.",
+   "It was found at Anzio, south of Rome, in the early 1600s, among the ruins of a seaside palace of the emperor Nero.",
+   "It was reassembled from 17 fragments by the sculptor and restorer Nicolas Cordier.",
+   "It is carved from Pentelic marble and stands about 1.99 metres tall.",
+   "Prince Camillo Borghese was pressured to sell it to his brother-in-law Napoleon in 1807. It has been displayed at the Louvre since 1808.",
+   "It was among the most admired and copied antiquities of the 18th century, giving sculptors a canon of ideal proportions.",
+   "A bronze cast was made for King Charles the First of England and is now at Windsor.",
+   "Painters quoted the pose: it reappears in Rubens and in the figure of Brook Watson in John Singleton Copley's 'Watson and the Shark'."
+  ],
+  "narration": "Walk around this figure and you will see he is one long diagonal, from the back heel planted on the ground all the way to the raised arm. Every muscle is working, one arm thrown up in defence, the other drawn back, ready to strike. For centuries people called him a gladiator, but look at where he is facing. He is guarding against a blow from above, which tells us he is really a foot soldier fighting someone on horseback. The sculptor even signed his name, Agasias, son of Dositheos, from the city of Ephesus, around one hundred years before Christ. We know nothing else about him, only this masterpiece. The statue was dug up in the early sixteen hundreds at Anzio, near Rome, in the ruins of a seaside palace that once belonged to the emperor Nero. It was pieced together from seventeen fragments and became a star of the Borghese family collection. Then, in eighteen oh seven, Prince Camillo Borghese was pressured into selling it to his brother in law, Napoleon. And for two centuries artists studied this body so closely that he became a textbook of ideal anatomy.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Borghese_Gladiator",
+   "https://ancientrome.ru/art/artworken/img.htm?id=5092"
+  ]
+ },
+ {
+  "slug": "diana-of-versailles",
+  "title": "Diana of Versailles (Artemis with a Hind)",
+  "artist": "Unknown Roman sculptor, after a Greek original attributed to Leochares",
+  "date": "1st–2nd century AD (original c. 325 BC)",
+  "height_m": 2.0,
+  "includes_base": true,
+  "tris": 300000,
+  "source_url": "https://zenodo.org/records/21172016",
+  "author": "Scan The World (MyMiniFactory), via Europeana/Zenodo ScanTheWorld dataset; scan of the copy in the Jardin des Tuileries",
+  "license": "CC BY-NC-SA 4.0",
+  "blurb": "The huntress reaches for an arrow as a young deer leaps beside her; this scan is of the full-size copy in the Tuileries Garden.",
+  "facts": [
+   "She is a Roman marble copy, made in the first or second century after Christ, of a lost Greek bronze attributed to Leochares, from around 325 before Christ.",
+   "Pope Paul the Fourth gave the statue to King Henry the Second of France in 1556, making it one of the first Roman sculptures seen in France.",
+   "Henry placed her as the centrepiece of the Queen's Garden at Fontainebleau.",
+   "In 1602 Henri the Fourth moved her to the Louvre, into a gallery designed for her, and sculptor Barthélemy Prieur revised her restorations.",
+   "Prieur cast a bronze copy in 1605 to replace her at Fontainebleau, where it stood on a fountain designed by Tommaso Francini.",
+   "In 1696 Louis the Fourteenth installed her in the Hall of Mirrors at Versailles, which is how she got her name. She returned to the Louvre in 1798.",
+   "Her left arm is a restoration, and the deer at her feet was added by restorers, although a hunting dog might have been expected.",
+   "Her raised right hand reaches toward the quiver on her back to draw an arrow. The fragment in her left hand may be part of a bow.",
+   "She stands about two metres tall, slightly larger than life.",
+   "Hubert Le Sueur cast a full-size bronze copy for King Charles the First of England in 1634."
+  ],
+  "narration": "Catch her in mid stride. Diana, the goddess of the hunt, is moving fast, her short tunic swinging, her right hand reaching over her shoulder to pull an arrow from the quiver on her back. Beside her a young deer leaps along. She seems about to vanish into the forest. The Greek original was a bronze, attributed to the sculptor Leochares, and it is long lost. What you see is a Roman marble copy carved centuries later. But this statue's adventures really begin in fifteen fifty six, when Pope Paul the Fourth sent her as a gift to King Henry the Second of France. She became the centrepiece of the queen's garden at Fontainebleau, one of the very first Roman statues ever seen in France. Henri the Fourth brought her to the Louvre. Then Louis the Fourteenth moved her to Versailles and placed her in the famous Hall of Mirrors, which is where her name comes from. She came back here in seventeen ninety eight. Before you go, take a second look at that deer. It was added by restorers. An ancient sculptor might well have given her a hunting dog instead, so her loyal companion is something of a newcomer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diana_of_Versailles",
+   "https://www.theoi.com/Gallery/S6.1.html"
+  ]
+ },
+ {
+  "slug": "sleeping-hermaphroditus",
+  "title": "Sleeping Hermaphroditus",
+  "artist": "Unknown Roman sculptor (mattress by Gian Lorenzo Bernini)",
+  "date": "2nd century AD (mattress 1620)",
+  "height_m": 0.44,
+  "length_m": 1.69,
+  "includes_base": true,
+  "tris": 299999,
+  "source_url": "https://zenodo.org/records/21691621",
+  "author": "Scan The World (MyMiniFactory), via Europeana/Zenodo ScanTheWorld dataset",
+  "license": "CC BY-NC-SA 4.0",
+  "blurb": "A Roman copy of a Hellenistic figure that reads as a sleeping woman from behind and reveals itself only from the other side.",
+  "facts": [
+   "The figure was unearthed in Rome in 1618, in the grounds of Santa Maria della Vittoria near the Baths of Diocletian, and presented to Cardinal Scipione Borghese.",
+   "Bernini carved the buttoned mattress and pillow in 1620, and was paid sixty scudi for the mattress.",
+   "Also in 1620, sculptor David Larique remade the tip of the nose, the left foot and part of the right foot in marble.",
+   "The Louvre dates the marble to the first half of the second century after Christ, copying a bronze original attributed to Polycles from around 150 to 140 before Christ.",
+   "It is 173.5 centimetres long, life size. All the fingers of the left hand and the right index finger are still missing.",
+   "France bought it from Prince Camillo Borghese in 1807 as part of the Borghese purchase; it was moved to the Louvre in 1809.",
+   "Another ancient copy found in 1781 has taken its place at the Galleria Borghese in Rome.",
+   "A full-size bronze cast made in 1652 by Matteo Bonuccelli for Velázquez and King Philip the Fourth is in the Prado.",
+   "Walk around: from one side the sleeper reads as a woman; from the other side, a male body is revealed."
+  ],
+  "narration": "Approach from this side first. You see a graceful figure asleep on a soft mattress, back to you, hair tied up, legs restlessly twisted. It looks like a sleeping woman. Now walk slowly around to the other side, and the story changes. This is Hermaphroditus, child of Hermes and Aphrodite, whose body joined male and female into one. The surprise you just felt was exactly what the ancient sculptor intended. The figure itself is Roman, carved in the second century after Christ after a lost Greek bronze. It was dug up in Rome in sixteen eighteen and given to Cardinal Scipione Borghese, a passionate collector. He turned to a young sculptor who would become the greatest of his age, Gian Lorenzo Bernini, and asked him to make a bed for it. Bernini carved this mattress and pillow in sixteen twenty and was paid sixty scudi for the job. In eighteen oh seven Napoleon's France bought it from the Borghese family, and it reached the Louvre two years later. Before you leave, look closely at the mattress. Bernini made solid marble look so soft that you can almost see it sink, puckered around its buttons, under the sleeper's weight.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sleeping_Hermaphroditus",
+   "https://collections.louvre.fr/en/ark:/53355/cl010250571"
+  ]
+ },
+ {
+  "slug": "code-of-hammurabi",
+  "title": "Code of Hammurabi",
+  "artist": "Babylonian, made for King Hammurabi of Babylon",
+  "date": "c. 1792–1750 BC",
+  "height_m": 2.25,
+  "includes_base": false,
+  "tris": 299000,
+  "source_url": "https://zenodo.org/records/21671378",
+  "author": "Scan The World (MyMiniFactory), via Europeana/Zenodo ScanTheWorld dataset",
+  "license": "CC BY-NC-SA 4.0",
+  "blurb": "A basalt stele carved with Hammurabi's laws, crowned by the king standing before the sun god of justice.",
+  "facts": [
+   "The stele is 2.25 metres tall and carved from a single block of dark basalt.",
+   "The relief at the top shows Hammurabi standing before Shamash, the Babylonian sun god and god of justice, who is seated on a throne and holds out a rod and a ring, symbols of kingship.",
+   "Below the relief run about 4,130 lines of cuneiform in Old Babylonian Akkadian: a poetic prologue and epilogue framing the laws, which modern scholars number at 282.",
+   "The laws are written as 'if ... then' cases, covering theft, trade, wages, marriage, inheritance and injury, including the 'eye for an eye' principle graded by social rank.",
+   "It was found by the French mission of Jacques de Morgan at Susa, in present-day Iran, between December 1901 and January 1902, broken into three large fragments.",
+   "Susa lay far from Babylon: the stele had been carried off as plunder about six hundred years after it was made, probably by the Elamite king Shutruk-Nakhunte.",
+   "Near the bottom, several columns of laws were polished away in antiquity, perhaps to make room for an Elamite inscription that was never carved.",
+   "Father Jean-Vincent Scheil published the first transliteration and French translation in 1902, only months after the discovery.",
+   "The text was copied by Mesopotamian scribes for more than a thousand years; over fifty other manuscripts of the laws are known.",
+   "It stands in Room 227 of the Richelieu wing; casts are displayed at the United Nations in New York and the Pergamon Museum in Berlin."
+  ],
+  "narration": "Stand in front of this black stone and look up to the very top. A king stands with his hand raised to his mouth in a gesture of respect. Facing him, seated on a throne, is Shamash, the sun god and the god of justice, with rays rising from his shoulders. The god holds out a rod and a ring, the tools of a builder and the symbols of royal power. The king is Hammurabi of Babylon, and everything carved below the picture is his law. More than four thousand lines of tiny wedge shaped writing wrap all the way around the stone, case after case, each one starting with the word if. If a builder makes a house and it falls and kills the owner, the builder shall die. Here is a detail most visitors walk straight past. Near the bottom on the front, the surface turns smooth. Several columns of laws were polished away in antiquity, probably by an Elamite king who carried this stone off to Susa as war booty. He meant to carve his own boast there, but the space stayed empty for more than three thousand years.",
+  "sources": [
+   "https://collections.louvre.fr/en/ark:/53355/cl010174436",
+   "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+   "https://zenodo.org/records/21671378"
+  ]
+ },
+ {
+  "slug": "lamassu-khorsabad",
+  "title": "Human-Headed Winged Bull (Lamassu) from Khorsabad",
+  "artist": "Assyrian sculptors working for King Sargon II",
+  "date": "721–705 BC",
+  "height_m": 4.2,
+  "length_m": 4.3,
+  "includes_base": true,
+  "tris": 119998,
+  "source_url": "https://sketchfab.com/3d-models/3da20a3aa0f34563a0245b9d1feeed08",
+  "author": "Azad Balabanian (Sketchfab: azadbal), scan of the Metropolitan Museum's human-headed winged bull from Nimrud (32.143.1), shown here as a stand-in for the Louvre's Khorsabad bulls; via the Objaverse 1.0 mirror on Hugging Face",
+  "license": "CC BY 4.0",
+  "blurb": "A colossal guardian with a bull's body, eagle's wings and a crowned human head, from the gate of Sargon II's palace.",
+  "facts": [
+   "Lamassu guarded the gates of the palace of the Assyrian king Sargon II at Dur-Sharrukin, the city he founded at modern Khorsabad in northern Iraq.",
+   "The Louvre's bull AO 19857 is 4.20 metres high and 4.36 metres long, carved in high relief from gypsum alabaster.",
+   "It has five legs: seen from the front it stands still on two, seen from the side it strides on four, so the sculptor carved one extra leg.",
+   "Its tall tiara carries two pairs of horns, a sign that the creature belonged to the world of the gods.",
+   "The face wears a long curled beard and earrings with pendants, the same style as the Assyrian king himself.",
+   "Cuneiform inscriptions run between the legs, and the Louvre records a further inscription of 28 lines carved on the back.",
+   "The block was sawn into six pieces so it could be shipped to France; joins are still visible on close inspection.",
+   "French archaeologists Paul-Émile Botta and later Victor Place excavated Khorsabad; the Louvre opened Europe's first Assyrian museum in 1847.",
+   "Not every bull reached Paris: in 1855 boats and rafts carrying Victor Place's finds sank near Qurnah in southern Iraq, and many pieces were lost.",
+   "The Louvre's Khorsabad Court (Room 229, Richelieu wing) recreates a palace gateway with original bulls and plaster casts."
+  ],
+  "narration": "Imagine walking toward the palace of an Assyrian king nearly three thousand years ago. At the gate, creatures like this one stood watching you, taller than two people, with the body of a bull, the wings of an eagle, and the calm, bearded face of a man. They were called lamassu, protective spirits that kept chaos and evil from entering the king's house. Now count the legs. Stand directly in front and you see two, planted firmly, as if the guardian is blocking your way. Step to the side and you see four, striding forward. Together that makes five legs, a clever trick so the bull looks complete from both angles. Look up at the crown. It carries two pairs of horns, the mark of a divine being, and the earrings and curled beard copy the fashion of King Sargon himself. Between the legs, lines of cuneiform praise the king and his new city. This giant was sawn into six blocks to be shipped down the river to France, and if you look closely you can still find the joins where the pieces meet.",
+  "sources": [
+   "https://collections.louvre.fr/en/ark:/53355/cl010122557",
+   "https://fr.wikipedia.org/wiki/Lamassus_du_palais_de_Khorsabad_(Louvre)",
+   "https://en.wikipedia.org/wiki/Lamassu",
+   "https://sketchfab.com/3d-models/3da20a3aa0f34563a0245b9d1feeed08",
+   "https://huggingface.co/datasets/allenai/objaverse"
+  ]
+ },
+ {
+  "slug": "gudea-seated",
+  "title": "Gudea, Prince of Lagash, Seated Statue Dedicated to Ningishzida",
+  "artist": "Neo-Sumerian sculptor of Lagash",
+  "date": "c. 2120 BC",
+  "height_m": 0.46,
+  "includes_base": true,
+  "tris": 256978,
+  "source_url": "https://zenodo.org/records/10237516",
+  "author": "Paul Marxx (Sketchfab: PaulMarxx), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "A small, dense portrait in dark gabbro of the Sumerian ruler Gudea, seated with hands clasped in prayer before his personal god.",
+  "facts": [
+   "Gudea ruled the Sumerian city-state of Lagash in the late twenty-second century BC, though dates vary between chronologies. More portrait statues survive of him than of any Mesopotamian ruler of his time.",
+   "Nicknamed the 'Petit Gudea assis', it is 46 centimetres high. It is often called diorite, but analysis identifies the hard dark stone as gabbro.",
+   "Its Sumerian cuneiform inscription dedicates it to Ningishzida, Gudea's personal god.",
+   "Gudea wears the royal brimmed cap, its surface carved with rows of tiny curls, and a long robe that leaves the right shoulder bare.",
+   "His hands are clasped at the chest in a gesture of prayer: the statue was meant to stand in a temple and pray for him forever.",
+   "Gudea's own inscriptions say he brought the hard black stone for his statues from Magan, probably modern Oman.",
+   "It comes from Tello, ancient Girsu, excavated by the French from 1877; scholars call it Statue I of the Gudea series.",
+   "It entered the Louvre in 1901 as a gift of the Ottoman government. Its body and head were found separately, by the missions of Ernest de Sarzec and Gaston Cros, hence two inventory numbers.",
+   "The head is large compared with the body; one inscription says Ningishzida gave Gudea a 'rightful head' to stand out among his people.",
+   "It is displayed in Room 228 of the Richelieu wing, near larger statues of Gudea found in the same excavations."
+  ],
+  "narration": "This little figure is shorter than your arm, yet it feels heavy and solid, as if nothing could move it. That was the point. He is Gudea, ruler of the Sumerian city of Lagash more than four thousand years ago, and he chose the hardest stone he could find, brought from a distant land, so that his statue would last forever. Look at his hands, folded tightly at his chest. Gudea placed statues like this inside temples so they could pray on his behalf, day and night, long after he was gone. The writing carved into the stone tells us which god he was speaking to: Ningishzida, his own personal god. Now look at his hat. What seems like a plain cap is covered in rows of tiny raised circles, each one a carved curl of wool. Notice too how big his head is compared with his body. One of his inscriptions says his god gave him a rightful head, so that he would stand out among his people. Even at this small size, he still does.",
+  "sources": [
+   "https://collections.louvre.fr/en/ark:/53355/cl010119623",
+   "https://en.wikipedia.org/wiki/Statues_of_Gudea",
+   "https://sketchfab.com/3d-models/gudea-ba44026b775549bc9d3e0de523876fe5",
+   "https://zenodo.org/records/10237516"
+  ]
+ },
+ {
+  "slug": "marly-horse",
+  "title": "Horse Restrained by a Groom (Marly Horse)",
+  "artist": "Guillaume Coustou",
+  "date": "1743–1745",
+  "height_m": 3.4,
+  "includes_base": true,
+  "tris": 157288,
+  "source_url": "https://zenodo.org/records/10318988",
+  "author": "Benjamin Bardou (Sketchfab: meryon), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "A rearing Carrara-marble horse fighting the groom who grips its mane, one of the pair carved for Louis XV's horse trough at Marly.",
+  "facts": [
+   "Guillaume Coustou carved the two Marly Horses in Carrara marble between 1743 and 1745; they were his last major works.",
+   "Louis XV commissioned them for the Abreuvoir, the horse trough at the entrance to the park of the Château de Marly.",
+   "They replaced Antoine Coysevox's winged horses Fame and Mercury, which had been moved to the Tuileries Gardens in 1719; Coysevox was Coustou's uncle.",
+   "Each group is about 3.40 metres high; the Louvre lists one at 2.84 metres wide and 1.27 metres deep.",
+   "The rock is signed 'G. COUSTOU FECIT 1745'; on the north horse the words 'VANDON / COMPAGNON' are carved under the saddle cloth.",
+   "In 1794 the horses were moved to the Place de la Concorde, where they framed the entrance to the Champs-Élysées for nearly two centuries.",
+   "In 1984, after damage blamed on traffic and the annual 14 July military parades, they were replaced on the Concorde by marble copies made by Michel Bourbon.",
+   "The originals were brought into a glazed former courtyard of the Richelieu wing, renamed the Cour Marly in their honour (Room 102).",
+   "The groups reinterpret the ancient Horse Tamers of the Quirinal in Rome, but swap classical calm for wild, windswept movement.",
+   "From 1953 to 1983 a Marly Horse was the central image of the French 819-line television test card."
+  ],
+  "narration": "Here the struggle is frozen at its peak. A wild horse rears up on its hind legs, mane flying, nostrils flared, while a nearly naked groom braces himself against the rock and hauls on its mane with all his weight. Neither has won yet. Guillaume Coustou carved this and its twin for King Louis the Fifteenth, to stand beside the horse trough at the royal park of Marly, where riders watered their mounts on the way in. Walk around it and notice how the composition works from every side: the curve of the horse's neck answers the stretch of the man's back, and the saddle cloth whips away as if caught in a gust of wind. These are not tame royal horses but untamed ones, a symbol of nature being mastered. After the Revolution the pair was moved to the Place de la Concorde in Paris, and for almost two hundred years traffic swirled around them. Today the ones outside are copies. The originals came indoors, into this glass covered courtyard, which was renamed the Cour Marly in their honour.",
+  "sources": [
+   "https://collections.louvre.fr/en/ark:/53355/cl010091993",
+   "https://en.wikipedia.org/wiki/Marly_Horses",
+   "https://en.wikipedia.org/wiki/Guillaume_Coustou_the_Elder",
+   "https://sketchfab.com/3d-models/marly-louvre-museum-low-definition-864497a206024c8e832b5127e9e23f2f",
+   "https://zenodo.org/records/10318988"
+  ]
+ },
+ {
+  "slug": "seated-scribe",
+  "title": "The Seated Scribe",
+  "artist": "Unknown Egyptian sculptor, Old Kingdom",
+  "date": "c. 2600–2350 BC",
+  "height_m": 0.537,
+  "includes_base": true,
+  "tris": 149994,
+  "source_url": "https://sketchfab.com/3d-models/8fb85585fa4444fd91bf746391d5e7cb",
+  "author": "shadows44 (Sketchfab)",
+  "license": "CC BY-NC-SA 4.0",
+  "blurb": "A cross-legged scribe in painted limestone whose inlaid eyes seem to follow you around the room, one of the most lifelike portraits to survive from the Old Kingdom.",
+  "facts": [
+   "It was excavated at Saqqara in 1850 by the French archaeologist Auguste Mariette, during the dig that uncovered the Serapeum.",
+   "The statue stands only about 53.7 centimetres tall, far smaller than most visitors expect after seeing photographs.",
+   "His eyes are inlaid: white magnesite set in copper, with polished rock crystal for the cornea and a dark pupil behind it.",
+   "Because of how light passes through the rock-crystal inlay, the gaze appears to follow viewers as they move around the case.",
+   "He holds a partly unrolled papyrus on his taut kilt; his right hand once held a brush or reed pen that is now lost.",
+   "The skin is painted in red ochre, the conventional colour for men in Egyptian art, and much of the original paint survives.",
+   "Nobody knows who he was: the base that would have carried his name and titles was never found.",
+   "He is usually dated to the Fourth or Fifth Dynasty, though scholars still debate the exact date.",
+   "The soft belly and folded flesh are deliberate: plumpness signalled a prosperous official who did not need to labour.",
+   "It is displayed in the Sully wing of the Louvre, in the Egyptian galleries devoted to the Old Kingdom."
+  ],
+  "narration": "Look closely at this small, quiet figure. He sits cross-legged on the ground, a papyrus scroll stretched across his lap, his right hand poised as if the reed pen were still between his fingers. He is the Seated Scribe, carved in limestone and painted more than four thousand years ago, and found at Saqqara by Auguste Mariette in the middle of the nineteenth century. Now meet his eyes. They are not painted on. Each one is a tiny assembly of white stone, copper and polished rock crystal, and the crystal bends the light so that his gaze seems to follow you as you walk past. Try it. Step to one side, then the other. Notice too how honestly the sculptor treated the body: the soft folds of the belly, the slightly sagging chest. In ancient Egypt that comfortable figure was a sign of success, the look of an official who worked with his mind rather than his back. And yet, for all this vivid detail, we do not know his name. The base that should have recorded it was never found, so he remains, fittingly, an anonymous servant of the written word.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Seated_Scribe",
+   "https://sketchfab.com/3d-models/8fb85585fa4444fd91bf746391d5e7cb"
+  ]
+ },
+ {
+  "slug": "great-sphinx-of-tanis",
+  "title": "Great Sphinx of Tanis",
+  "artist": "Unknown Egyptian sculptor",
+  "date": "Possibly 26th century BC (4th Dynasty) or 12th Dynasty",
+  "height_m": 1.83,
+  "includes_base": true,
+  "tris": 199000,
+  "source_url": "https://sketchfab.com/3d-models/d8993c32fab9429ab76a0ece0c16d3ed",
+  "author": "artfletch (Sketchfab), scan of the 1850s Crystal Palace copy",
+  "license": "CC BY 4.0",
+  "blurb": "A lion with a pharaoh's head, carved from one block of pink granite and re-signed by kings across some 1,500 years. The 3D model here is a scan of the Victorian copy made from this sphinx for London's Crystal Palace; the original has not been scanned under an open licence.",
+  "facts": [
+   "It is carved from pink granite and measures 1.83 m high and 4.80 m long, one of the largest sphinxes outside Egypt.",
+   "It was found in the ruins of the Temple of Amun-Ra at Tanis, Egypt's capital under the 21st and 22nd Dynasties.",
+   "Nobody agrees on its age: scholars argue for the 4th Dynasty (26th century BC) or the 12th Dynasty.",
+   "The oldest surviving inscription names Amenemhat II of the 12th Dynasty.",
+   "Later kings added their own names: possibly Apophis of the 15th Dynasty, then Merneptah of the 19th and Shoshenq I of the 22nd.",
+   "Merneptah's royal titles are carved on its right shoulder.",
+   "The Louvre bought it in 1826 with Henry Salt's second Egyptian collection, a purchase led by Jean-François Champollion.",
+   "There were plans to set it in the middle of the Cour Carrée, but they were dropped.",
+   "From 1828 to 1848 it stood in a courtyard that is still called the Cour du Sphinx.",
+   "It moved to this crypt in the mid-1930s, built by architect Albert Ferran to link the two halves of the Cour Carrée's south wing.",
+   "In the 1850s six copies of it guarded the terraces of the Crystal Palace in London; the 3D model you see is a scan of one of them."
+  ],
+  "narration": "You have come down into the Crypt of the Sphinx. In front of you lies a lion with a king's head, cut from a single block of pink granite almost five metres long. It was found in the ruins of the temple of Amun at Tanis, in the Nile Delta, and no one is sure how old it is. Some say the age of the pyramids, others a few centuries later. What we do know is that it kept being reused. The earliest name left on it is Amenemhat the Second. Later, Merneptah carved his titles on its shoulder, and Shoshenq the First added his too. Champollion, the man who cracked hieroglyphs, helped bring it to Paris in 1826. One more thing: the model you are looking at is a scan of a Victorian copy of this very sphinx, made for London's Crystal Palace.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Sphinx_of_Tanis",
+   "https://collections.louvre.fr/en/ark:/53355/cl010010062",
+   "https://sketchfab.com/3d-models/d8993c32fab9429ab76a0ece0c16d3ed"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery from photographs (not a scan)",
+  "license": "Original model",
+  "slug": "crown-of-louis-xv",
+  "proc": "crown",
+  "title": "Crown of Louis XV",
+  "artist": "Laurent Rondé, Crown Jeweller",
+  "date": "1722",
+  "height_m": 0.24,
+  "blurb": "The only crown of France's old monarchy to survive the Revolution. It once carried the Regent diamond at the front and the Sancy at the top; since 1885 its stones have been glass copies.",
+  "facts": [
+   "It was made in 1722 for the coronation of Louis XV by the Crown Jeweller Laurent Rondé.",
+   "The Regent diamond was set at the front of the band, and the Sancy diamond sat in the fleur-de-lis at the top of the arches.",
+   "Hundreds of other diamonds, rubies, emeralds and sapphires from the royal collection were set into it.",
+   "France had about twenty crowns of the old monarchy, kept at the abbey of Saint-Denis; all the others were destroyed in 1793.",
+   "Charles X wore it in Reims Cathedral in 1825, the last time a French king was crowned.",
+   "When the Third Republic sold off the Crown Jewels in 1885, this crown was kept for its history, but its real stones were replaced by glass.",
+   "It is one of only six French crowns that still exist.",
+   "The Galerie d'Apollon has held what remains of the Crown Jewels since 1887."
+  ],
+  "narration": "This is the crown of Louis the Fifteenth, made in 1722 for his coronation. It is the only crown of the old French monarchy that survived the Revolution. Imagine it as it was: the Regent diamond blazing at the front, the Sancy at the very top, and hundreds of gems in between. Charles the Tenth wore it in 1825, the last coronation France ever had. When the Republic sold the Crown Jewels in 1885, it kept this crown, but swapped every real stone for glass. So what you are looking at is the real crown, wearing costume jewellery.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crown_of_Louis_XV_of_France",
+   "https://en.wikipedia.org/wiki/French_Crown_Jewels"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery from photographs (not a scan)",
+  "license": "Original model",
+  "slug": "regent-diamond",
+  "proc": "brilliant",
+  "title": "The Regent Diamond",
+  "artist": "Cut in London by Harris",
+  "date": "Found c. 1698–1701, cut 1704–1706",
+  "height_m": 0.12,
+  "blurb": "A 140.64-carat diamond from India, bought for the French crown in 1717, worn in Louis XV's crown and still one of the finest diamonds in the world.",
+  "facts": [
+   "It weighs 140.64 carats, about 28 grams.",
+   "It came from the Kollur mine near the Krishna River in India.",
+   "Legend says an enslaved miner hid it in a wound in his leg, and was then murdered by the sea captain who promised him safe passage.",
+   "Thomas Pitt, the English governor of Madras, bought it around 1701; it is also called the Pitt diamond.",
+   "Pitt sent it to London hidden in the heel of his son's shoe.",
+   "Cutting it in London took two years, from 1704 to 1706, and cost about £5,000.",
+   "Philippe d'Orléans, Regent of France, bought it for the crown in 1717, which gave it its name.",
+   "It was set at the front of Louis XV's crown for his coronation in 1722.",
+   "For all its fame, the stone is only about 3 cm across."
+  ],
+  "narration": "This little stone is the Regent, one hundred and forty carats of diamond from India. Its story starts with a legend: an enslaved miner hid it in a wound on his leg, and was killed by the captain who promised to smuggle him out. Whatever the truth, Thomas Pitt, the English governor of Madras, bought it, and sent it home hidden in the heel of his son's shoe. Cutting it took two years. In 1717 the Regent of France bought it for the crown, and that is the name it kept.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Regent_Diamond"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery from photographs (not a scan)",
+  "license": "Original model",
+  "slug": "sancy-diamond",
+  "proc": "sancy",
+  "title": "The Sancy Diamond",
+  "artist": "Probably cut in India",
+  "date": "Known in Europe from the 16th century",
+  "height_m": 0.12,
+  "blurb": "A pale yellow, shield-shaped diamond of 55.23 carats with two crowns and no pavilion, passed between Valois kings, a Stuart king and the Astor family.",
+  "facts": [
+   "It is a pale yellow diamond of 55.23 carats.",
+   "Its shape is unusual: two crowns back to back, with no pointed pavilion underneath, which suggests it was cut in India.",
+   "It takes its name from Nicolas de Harlay, seigneur de Sancy, a French diplomat and gem collector.",
+   "Henry III of France, who was going bald, wore it on the cap he used to hide it.",
+   "Henry IV borrowed it too, as security to pay for an army.",
+   "It later belonged to James VI and I of England and Scotland, and much later to the Astor family.",
+   "On Louis XV's crown it sat in the fleur-de-lis at the very top.",
+   "Some historians think it began as part of a larger stone lost by Charles the Bold of Burgundy at the Battle of Grandson in 1476."
+  ],
+  "narration": "The Sancy is a pale yellow diamond with a strange cut: two tops back to back and no point underneath, a sign it was probably cut in India. It is named after a French diplomat who owned it, and kings kept borrowing it. Henry the Third, going bald, wore it on the cap he used to cover his head. Henry the Fourth pledged it to pay for an army. Later it passed to James the First of England, and in the twentieth century to the Astor family.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sancy"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery from photographs (not a scan)",
+  "license": "Original model",
+  "slug": "cote-de-bretagne",
+  "proc": "dragon",
+  "title": "Côte-de-Bretagne Spinel",
+  "artist": "Carved into a dragon in the 18th century",
+  "date": "In the Crown Jewels since 1530",
+  "height_m": 0.12,
+  "blurb": "A 105-carat red spinel, long believed to be a ruby, carved into the shape of a dragon. It is the oldest stone in the French Crown Jewels.",
+  "facts": [
+   "It is a red spinel of about 105 carats, carved into the form of a dragon.",
+   "For centuries, red spinels like this were called rubies; the two minerals were only told apart in the 18th and 19th centuries.",
+   "It was already one of the eight main Crown Jewels when Francis I declared the jewels inalienable on 15 June 1530.",
+   "Its name refers to Brittany: it came to the French crown through Anne of Brittany.",
+   "It was carved into a dragon for an insignia of the Order of the Golden Fleece made for Louis XV.",
+   "It is displayed in the Galerie d'Apollon alongside the Regent and the Sancy."
+  ],
+  "narration": "This red stone is the Côte-de-Bretagne, a spinel of about one hundred and five carats, carved into a little dragon. For most of its life everyone called it a ruby. It came to the crown from the dukes of Brittany, and in 1530 it was already one of the eight great jewels that Francis the First declared could never be sold. In the 18th century it was carved into a dragon for a jewel of the Order of the Golden Fleece made for Louis the Fifteenth.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/French_Crown_Jewels",
+   "https://en.wikipedia.org/wiki/C%C3%B4te_de_Bretagne"
+  ]
+ }
+]
