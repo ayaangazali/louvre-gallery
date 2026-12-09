@@ -9,8 +9,8 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { mergeVertices, mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { ROOMS, DOORS, START, EYE, RAMPS, PLATFORMS, LIFTS, DECOR, HALL, LEVELS, DETAILS } from './layout.js';
-import { makeFeatures, sign, ESC_V, jewel } from './features.js';
+import { ROOMS, DOORS, START, EYE, RAMPS, PLATFORMS, LIFTS, DECOR, HALL, LEVELS, DETAILS, COURT } from './layout.js';
+import { makeFeatures, sign, ESC_V, jewel, grow } from './features.js';
 import * as T from './textures.js';
 
 const V3 = THREE.Vector3;
@@ -160,8 +160,8 @@ async function loadSurfaces() {
     glass: new THREE.MeshStandardMaterial({ color: '#ffffff', transparent: true, opacity: 0.07, roughness: 0.02, metalness: 0.2, depthWrite: false }),
     caseGlass: new THREE.MeshStandardMaterial({ color: '#ffffff', transparent: true, opacity: 0.1, roughness: 0.02, metalness: 0.3, depthWrite: false, envMapIntensity: 2.5 }),
     paving: pbr('ashlar', { color: '#a39784', metalness: 0 }),
-    rubble: new THREE.MeshStandardMaterial({ map: rep(med.map, 4), normalMap: rep(med.normalMap, 4), roughness: 0.92, normalScale: new THREE.Vector2(2.5, 2.5) }),
-    earth: pbr('stucco', { color: '#6e6150', metalness: 0, normalScale: new THREE.Vector2(2, 2) }),
+    rubble: new THREE.MeshStandardMaterial({ map: rep(med.map, 4), normalMap: rep(med.normalMap, 4), roughness: 0.92, normalScale: new THREE.Vector2(1.4, 1.4) }),
+    earth: pbr('stucco', { color: '#9c8b70', metalness: 0, normalScale: new THREE.Vector2(2, 2) }),
     deck: pbr('darkwood', { color: '#f0c896', metalness: 0, roughness: 1.3 }),
     peiStone: pbr('ashlar', { color: new THREE.Color('#efe3cc').multiplyScalar(1.12), map: null, metalness: 0, normalScale: new THREE.Vector2(0.5, 0.5) }),
     peiCeil: new THREE.MeshStandardMaterial({ map: rep(cofP.map, 1.5), normalMap: rep(cofP.normalMap, 1.5), color: '#e2d8c5', roughness: 0.9, emissive: '#5e574c' }),
@@ -357,6 +357,7 @@ function shell(r) {
     : (u, v) => (0.22 + 0.78 * (1 - ss(Math.abs(u - 0.5), fx - 0.05, fx + 0.34)) * (1 - ss(Math.abs(v - 0.5), fz - 0.05, fz + 0.24))) * (0.8 + 0.2 * ss(Math.min(u, 1 - u, v, 1 - v), 0, 0.08));
   const floor = M[r.floor].clone();
   Object.assign(floor, { lightMap: T.light(tint(r), floorLight, 0.06), lightMapIntensity: LM });
+  if (r.floor === 'earth') Object.assign(floor, { map: T.granite(512, ANISO), color: new THREE.Color('#8f9ba3') }).map.repeat.setScalar(1 / 1.5);
   floor.onBeforeCompile = M[r.floor].onBeforeCompile;
   add(fg, floor, cx, 0, cz, 0, true).userData.floor = true;
   if (r.border) {
@@ -440,7 +441,12 @@ function flatCeiling(r) {
   ceil(hx1, r.x1, r.z0, r.z1);
   ceil(hx0, hx1, r.z0, hz0);
   ceil(hx0, hx1, hz1, r.z1);
-  band({ x0: hx0, x1: hx1, z0: hz0, z1: hz1 }, [[0, r.h], [0, r.h + 0.6]], M.trim);
+  const cb = (xa, xb, za, zb) => add(boxM(xb - xa, 0.6, za - zb), M.trim, (xa + xb) / 2, r.h + 0.303, (za + zb) / 2);
+  cb(hx0 - 0.2, p.door?.x0 ?? hx1 + 0.2, hz0 + 0.2, hz0);
+  if (p.door) cb(p.door.x1, hx1 + 0.2, hz0 + 0.2, hz0);
+  cb(hx0 - 0.2, hx1 + 0.2, hz1, hz1 - 0.2);
+  cb(hx0 - 0.2, hx0, hz0, hz1);
+  cb(hx1, hx1 + 0.2, hz0, hz1);
   lamps(spots, 0.05, r.h);
   if (touch) return;
   const l2 = new THREE.RectAreaLight(0xf4f8ff, 1.2, p.size, p.size);
@@ -481,7 +487,7 @@ function buildWall(r, wl, mat, dado, deco) {
       const sh = r.modern ? 0.08 : 0.28, q = at((a + b) / 2, sh / 2, 0.03);
       add(boxM(b - a, sh, 0.04), r.stone ? M[r.wallMat] ?? M.stone : r.modern ? (r.skirt ??= M.wall(r, 0.6)) : M.base, q.x, q.y, q.z, rotY);
       if (dado) {
-        const dq = at((a + b) / 2, DADO, 0.025);
+        const dq = at((a + b) / 2, DADO, 0.035);
         add(boxM(b - a, 0.07, 0.05), dado, dq.x, dq.y, dq.z, rotY);
       }
       if (deco) slab(deco.grey, (a + b) / 2, 0.5, 0.035, b - a, 1.0, 0.04);
@@ -518,7 +524,7 @@ function buildWall(r, wl, mat, dado, deco) {
     a = d.c + d.w / 2 + 0.9;
   }
   spans.push([a, wl.L - 0.9]);
-  return spans;
+  return spans.filter(([a, b]) => b > a + 0.5);
 }
 
 const lathe = (pts) => new THREE.LatheGeometry(pts.map(([x, y]) => new THREE.Vector2(x, y)), 32);
@@ -528,6 +534,7 @@ const COLBASE = lathe([[0, 0], [0.38, 0], [0.38, 0.06], [0.36, 0.09], [0.34, 0.1
 function columns(r) {
   for (const z of r.bays) for (const s of [-1, 1]) {
     const xw = s < 0 ? r.x0 : r.x1, xc = xw - s * 0.75;
+    if (DOORS.some((d) => d.wall === 'x' && Math.abs(d.x - xw) < 0.01 && Math.abs(d.z - z) < d.w / 2 + 0.6 && d.y >= r.y - 0.01 && d.y < r.y + r.h - 1)) continue;
     if (!r.columns) {
       add(boxM(0.36, r.h - 0.9, 1.1), r.gilt ? M.gold : M.stone, xw - s * 0.195, (r.h - 0.9) / 2, z);
       if (r.gilt) add(boxM(0.5, 0.35, 1.3), M.gilt, xw - s * 0.265, r.h - 1.08, z);
@@ -601,7 +608,8 @@ function bench(b) {
   obstacle(b.x, b.z, 0.62, 2.6);
 }
 
-let pistonTick = null;
+let pistonTick = null, courtTick = null;
+const court = new THREE.Group();
 function skyAndCourt(r) {
   const c = document.createElement('canvas');
   c.width = 8;
@@ -631,6 +639,10 @@ function skyAndCourt(r) {
     fg.fillRect(x, y, 48, h);
     fg.fillStyle = '#c7b99f';
     fg.fillRect(x - 10, y - 14, 68, 10);
+    fg.fillRect(x - 6, y + h, 60, 7);
+    fg.fillStyle = '#8f8472';
+    fg.fillRect(x - 3, y, 3, h);
+    fg.fillRect(x + 48, y, 3, h);
   }
   const ft = new THREE.CanvasTexture(fc);
   ft.colorSpace = THREE.SRGBColorSpace;
@@ -641,10 +653,31 @@ function skyAndCourt(r) {
   for (const [x, z, w, d, y0] of [[-48.1, -20, 83.8, 5, y], [48.1, -20, 83.8, 5, y], [0, -20, 12.4, 5, 4.6], [0, 70, 180, 10, y], [80, 25, 10, 90, y], [-80, 25, 10, 90, y]]) {
     const tex = ft.clone();
     tex.repeat.set(Math.max(w, d) / 10, (top - y0) / 24);
-    tex.offset.y = 1 - tex.repeat.y;
+    tex.offset.set(w > d ? (x - w / 2) / 10 : 0, 1 - tex.repeat.y);
     const m = new THREE.Mesh(new THREE.BoxGeometry(w, top - y0, d), Object.assign(fm.clone(), { map: tex }));
     m.position.set(x, (y0 + top) / 2, z);
     world.add(m);
+  }
+  world.add(court);
+  const p = r.pyramid, h = p.size / 2, V = (x, z) => new THREE.Vector2(x, -z);
+  const sh = new THREE.Shape([[-75, -17.5], [-6.2, -17.5], [-6.2, -15], [6.2, -15], [6.2, -17.5], [75, -17.5], [75, 65], [-75, 65]].map(([x, z]) => V(x, z)));
+  sh.holes.push(new THREE.Path([[-h, -h], [h, -h], [h, h], [-h, h]].map(([x, z]) => V(p.cx + x, p.cz + z))));
+  const pg = new THREE.ShapeGeometry(sh).rotateX(-Math.PI / 2);
+  pg.setAttribute('uv1', pg.attributes.uv.clone());
+  const pave = Object.assign(M.lime.clone(), { color: new THREE.Color('#d3cfc7'), lightMap: T.light(new THREE.Color(1, 0.97, 0.92), () => 1), lightMapIntensity: 2.3, onBeforeCompile: M.lime.onBeforeCompile });
+  const pm = new THREE.Mesh(pg, pave);
+  pm.position.y = COURT.y + 0.01;
+  pm.receiveShadow = pm.userData.floor = true;
+  court.add(pm);
+  pickables.push(pm);
+  const ct = ft.clone();
+  ct.repeat.set(1.24, 0.06);
+  const cm = Object.assign(fm.clone(), { map: ct });
+  for (const [w, x, z, ry] of [[12.4, 0, -14.98, 0], [2.52, 6.2, -16.24, Math.PI / 2], [2.52, -6.2, -16.24, -Math.PI / 2]]) {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, 5.6), cm);
+    m.position.set(x, y + 2.8, z);
+    m.rotation.y = ry;
+    court.add(m);
   }
 }
 
@@ -673,6 +706,7 @@ function buildExtras() {
   curY = hall.y;
   F.pyramid(hall);
   skyAndCourt(hall);
+  courtTick = F.court(COURT, court);
   F.spiral(HALL.spiral, hall.y);
   pistonTick = F.piston(HALL.spiral, hall.y, hall.y + HALL.spiral.rise);
   for (const p of HALL.info) {
@@ -732,10 +766,10 @@ function frameGeo(w, h, f) {
   return g;
 }
 
-function painting(a, room, pos, n, rotY) {
-  const w = a.w_m, h = a.h_m, f = room.bare || a.frame === false ? 0 : clamp(0.05 + 0.03 * Math.max(w, h), 0.06, 0.32);
+function painting(a, room, pos, n, rotY, k = 1) {
+  const w = a.w_m * k, h = a.h_m * k, f = room.bare || a.frame === false || a.kind === 'relief' ? 0 : clamp(0.05 + 0.03 * Math.max(w, h), 0.06, 0.32), own = room.steles?.some((s) => s.a === a);
   const g = new THREE.Group();
-  g.position.copy(pos);
+  g.position.copy(pos).addScaledVector(n, 0.01);
   g.rotation.set(n.y ? Math.PI / 2 : 0, rotY, 0);
   parent.add(g);
   const mat = new THREE.MeshBasicMaterial({ map: a.lo, color: '#f2f2f2', toneMapped: false });
@@ -748,17 +782,25 @@ function painting(a, room, pos, n, rotY) {
   if (f) g.add(frame);
   const ps = clamp(0.18 + 0.03 * Math.max(w, h), 0.2, 0.34);
   const pl = new THREE.Mesh(new THREE.PlaneGeometry(ps, ps * 0.39), new THREE.MeshStandardMaterial({ map: T.plaque(a, ANISO), roughness: 0.8 }));
-  pl.position.set(w / 2 + f + 0.15 + ps / 2, Math.min(0, 1.4 - pos.y), 0.012);
+  pl.position.set(w / 2 + f + 0.15 + ps / 2, Math.max(0.2 * ps - h / 2, Math.min(0, 1.4 - pos.y)), 0.012);
   if (!n.y) g.add(pl);
   if (a.mask) loadTex(`art/${a.slug}-mask.png`).then((t) => Object.assign(mat, { alphaMap: t, alphaTest: 0.5, alphaToCoverage: true, needsUpdate: true }));
-  if (room.slab && !n.y && Math.max(w, h) >= 0.8) {
+  if ((room.slab || (a.kind === 'relief' && !room.masonry)) && !own && !n.y && Math.max(w, h) >= 0.8) {
     const sl = new THREE.Mesh(boxM(w + 0.06, h + 0.06, 0.28), (M.relief ??= Object.assign(M.trim.clone(), { color: new THREE.Color('#cdb994') })));
     sl.position.z = 0.14;
     sl.castShadow = sl.receiveShadow = true;
     canvas.position.z = 0.29;
     g.add(sl);
+    if (pos.y - h / 2 < 0.3) {
+      const base = new THREE.Mesh(boxM(w + 0.2, pos.y - h / 2 - 0.03, 0.4), M.paving);
+      base.position.set(0, -(pos.y + h / 2 + 0.03) / 2, 0.2);
+      base.castShadow = true;
+      g.add(base);
+      const along = Math.abs(n.x) > 0.5;
+      obstacle(pos.x + n.x * 0.2, pos.z + n.z * 0.2, along ? 0.4 : w + 0.2, along ? w + 0.2 : 0.4);
+    }
   }
-  if (room.masonry && !n.y && Math.max(w, h) >= 0.8 && !room.steles?.some((s) => s.a === a)) {
+  if (room.masonry && !n.y && Math.max(w, h) >= 0.8 && !own) {
     const br = new THREE.Mesh(boxM(w + 0.04, h + 0.04, 0.12), (M.brick ??= new THREE.MeshStandardMaterial({ color: '#b99a72', roughness: 0.9 })));
     br.position.z = 0.06;
     const base = new THREE.Mesh(boxM(w + 0.24, 0.27, 0.3), M.paving);
@@ -769,7 +811,7 @@ function painting(a, room, pos, n, rotY) {
     const along = Math.abs(n.x) > 0.5;
     obstacle(pos.x + n.x * 0.15, pos.z + n.z * 0.15, along ? 0.3 : w + 0.24, along ? w + 0.24 : 0.3);
   }
-  if (room.bare && !n.y && Math.max(w, h) < 0.8) {
+  if ((room.bare || a.kind === 'relief') && !own && !n.y && Math.max(w, h) < 0.8) {
     const v = new THREE.Mesh(new THREE.BoxGeometry(w + 0.24, h + 0.44, 0.22), M.glass);
     v.position.z = 0.12;
     const sill = new THREE.Mesh(boxM(w + 0.3, 0.05, 0.28), M.base);
@@ -785,20 +827,33 @@ function painting(a, room, pos, n, rotY) {
 
 function hangSpan(room, wl, span, list) {
   if (!list.length) return;
-  const widths = list.map((a) => a.w_m + 2 * clamp(0.05 + 0.03 * Math.max(a.w_m, a.h_m), 0.06, 0.32) + 0.9);
+  const fr = (w, h) => clamp(0.05 + 0.03 * Math.max(w, h), 0.06, 0.32);
+  const grow = room.bare || room.masonry ? 0 : 1, top = room.h - 1.45 - (room.cimaise ? 0.7 : 0), g0 = room.h >= 7 ? 0.6 : 0.35;
+  const scale = (a, t, m) => {
+    const s = 1 + t * (a.kind === 'relief' ? 0 : grow) * (g0 - (g0 - 0.1) * ss(Math.max(a.w_m, a.h_m), 0.8, 2.5));
+    return Math.max(1, Math.min(s, ((top - DADO + 0.22) / m - 0.3 - 2 * fr(a.w_m * s, a.h_m * s)) / a.h_m));
+  };
+  const width = (a, k) => a.w_m * k + 2 * fr(a.w_m * k, a.h_m * k) + 0.9;
+  let t = 1, ks, widths;
+  while ((ks = list.map((c) => [c].flat().map((a, _, m) => scale(a, t, m.length))), widths = list.map((c, i) => Math.max(...[c].flat().map((a, j) => width(a, ks[i][j]))))), t > 0 && widths.reduce((s, w) => s + w, 0) + 0.45 * (list.length + 1) > span[1] - span[0]) t -= 0.125;
   const free = span[1] - span[0] - widths.reduce((s, w) => s + w, 0);
   const gap = clamp(free / (list.length + 1), 0.45, 1.05);
   let along = span[0] + Math.max(gap, (free - gap * (list.length - 1)) / 2);
   const rotY = Math.atan2(wl.n.x, wl.n.z);
-  return list.map((a, i) => {
+  return list.flatMap((c, i) => {
     const mid = along + widths[i] / 2 - 0.45;
-    const y = room.masonry && Math.max(a.w_m, a.h_m) >= 0.8 ? 0.29 + a.h_m / 2 : Math.max(1.6, DADO + 0.08 + clamp(0.05 + 0.03 * Math.max(a.w_m, a.h_m), 0.06, 0.32) + a.h_m / 2);
     along += widths[i] + gap;
-    const pos = wl.p0.clone().addScaledVector(wl.u, mid).setY(y);
-    if (!room.cimaise) return painting(a, room, pos, wl.n, rotY);
-    const f = clamp(0.05 + 0.03 * Math.max(a.w_m, a.h_m), 0.06, 0.32), q = pos.clone().addScaledVector(wl.n, 0.15);
-    add(boxM(a.w_m + 2 * f + 1.2, a.h_m + 2 * f + 1.4, 0.06), (room.cimaiseMat ??= M.wall(room, 0.72)), q.x, y, q.z, rotY).castShadow = true;
-    return painting(a, room, pos.addScaledVector(wl.n, 0.19), wl.n, rotY);
+    let below = 0;
+    return [c].flat().map((a, j) => {
+      const k = ks[i][j], w = a.w_m * k, h = a.h_m * k, f = fr(w, h);
+      const y = j ? below + 0.3 + f + h / 2 : room.masonry && Math.max(w, h) >= 0.8 ? 0.29 + h / 2 : a.kind === 'relief' && h > 2.5 ? 0.12 + h / 2 : Math.max(1.6, DADO + 0.08 + f + h / 2);
+      below = y + h / 2 + f;
+      const pos = wl.p0.clone().addScaledVector(wl.u, mid).setY(y);
+      if (!room.cimaise) return painting(a, room, pos, wl.n, rotY, k);
+      const q = pos.clone().addScaledVector(wl.n, 0.15);
+      add(boxM(w + 2 * f + 1.2, h + 2 * f + 1.4, 0.06), (room.cimaiseMat ??= M.wall(room, 0.72)), q.x, y, q.z, rotY).castShadow = true;
+      return painting(a, room, pos.addScaledVector(wl.n, 0.19), wl.n, rotY, k);
+    });
   });
 }
 
@@ -840,11 +895,12 @@ function buildRoom(r) {
       for (const [a, b] of spans) {
         if (b - a < 1) continue;
         const c = (a + b) / 2, w = b - a - 0.2, y0 = 1.15, hh = bo.top - y0;
-        for (const y of [y0, bo.top]) put(bois.frame, boxM(w + 0.08, 0.08, 0.05), c, y, 0.025);
-        for (const k of [-1, 1]) put(bois.frame, boxM(0.08, hh, 0.05), c + (k * w) / 2, y0 + hh / 2, 0.025);
+        for (const y of [y0, bo.top]) put(bois.frame, boxM(w + 0.08, 0.08, 0.05), c, y, 0.035);
+        for (const k of [-1, 1]) put(bois.frame, boxM(0.08, hh, 0.05), c + (k * w) / 2, y0 + hh / 2, 0.035);
       }
     }
-    let rest = (r.hang?.[side] ?? []).map((k) => { const a = find(k); if (a) a.used = true; return a; }).filter(Boolean);
+    const pick = (k) => { const a = find(k); if (a) a.used = true; return a; };
+    let rest = (r.hang?.[side] ?? []).map((k) => (Array.isArray(k) ? k.map(pick).filter(Boolean) : pick(k))).filter((c) => c && c.length !== 0);
     const hung = [];
     spans.forEach((sp, i) => {
       const left = spans.slice(i).reduce((s, q) => s + q[1] - q[0], 0);
@@ -884,11 +940,12 @@ function buildRoom(r) {
     if (!a) continue;
     a.used = true;
     s.a = a;
-    const n = new V3(Math.sin(s.rot), 0, Math.cos(s.rot)), side = new V3(n.z, 0, -n.x), t = 0.25, b = 0.15, w = a.w_m, h = a.h_m;
+    const n = new V3(Math.sin(s.rot), 0, Math.cos(s.rot)), side = new V3(n.z, 0, -n.x), t = s.t ?? 0.25, b = s.b ?? 0.15, w = a.w_m, h = a.h_m;
     painting(a, r, new V3(s.x, b + h / 2 + 0.01, s.z).addScaledVector(n, t / 2 + 0.01), n, s.rot);
-    const shape = new THREE.Shape(s.outline.map(([u, v]) => new THREE.Vector2((u - 0.5) * w * 0.98, v * h * 0.99)));
-    add(new THREE.ExtrudeGeometry(shape, { depth: t, bevelEnabled: true, bevelSize: 0.015, bevelThickness: 0.015, bevelSegments: 2 }).translate(0, 0, -t / 2), (M.stele ??= new THREE.MeshStandardMaterial({ color: '#a8806b', roughness: 0.9 })), s.x, b + 0.01, s.z, s.rot).castShadow = true;
+    const shape = new THREE.Shape((s.outline ?? [[0, 0], [1, 0], [1, 1], [0, 1]]).map(([u, v]) => new THREE.Vector2((u - 0.5) * w * 0.98, v * h * 0.99)));
+    add(new THREE.ExtrudeGeometry(shape, { depth: t, bevelEnabled: true, bevelSize: 0.015, bevelThickness: 0.015, bevelSegments: 2 }).translate(0, 0, -t / 2), (M[`stele${s.color ?? ''}`] ??= new THREE.MeshStandardMaterial({ color: s.color ?? '#a8806b', roughness: 0.9 })), s.x, b + 0.01, s.z, s.rot).castShadow = true;
     add(boxM(w + 0.3, b, t + 0.3), M.basalt, s.x, b / 2, s.z, s.rot);
+    if (s.glass) add(boxM(w + 0.24, h + 0.3, t + 0.24), M.caseGlass, s.x, b + (h + 0.3) / 2, s.z, s.rot);
     const ps = clamp(0.18 + 0.03 * Math.max(w, h), 0.2, 0.34), q = new V3(s.x, 0, s.z).addScaledVector(side, w / 2 + 0.15 + ps / 2).addScaledVector(n, 0.12);
     add(boxM(0.05, b + h / 2 - 0.04, 0.05), M.steel, q.x, (b + h / 2 - 0.04) / 2, q.z, s.rot);
     add(boxM(0.3, 0.02, 0.3), M.steel, q.x, 0.01, q.z, s.rot);
@@ -897,7 +954,14 @@ function buildRoom(r) {
     const sp = new THREE.SpotLight(0xfff0da, 140, 0, 0.32, 0.6, 2);
     sp.position.set(s.x, r.h - 0.4, s.z).addScaledVector(n, 2.6).addScaledVector(side, -2.2);
     sp.target.position.set(s.x, b + h * 0.55, s.z);
-    parent.add(sp, sp.target);
+    if (s.spot !== 0) parent.add(sp, sp.target);
+  }
+  for (const o of r.overhead ?? []) {
+    const a = find(o.k);
+    if (!a) continue;
+    a.used = true;
+    painting(a, r, new V3(o.x, o.y, o.z), new V3(0, -1, 0), 0);
+    add(boxM(a.w_m + 0.16, 0.3, a.h_m + 0.16), (M[`stele${o.color}`] ??= new THREE.MeshStandardMaterial({ color: o.color, roughness: 0.9 })), o.x, o.y + 0.16, o.z);
   }
   for (const b of r.benches ?? []) bench(b);
   for (const c of r.cases ?? []) {
@@ -941,19 +1005,56 @@ const roomOf = (p) => ROOMS.find((r) => p.x >= r.x0 && p.x <= r.x1 && p.z <= r.z
 const inRect = (s, x, z, m = 0) => x > s.x0 + m && x < s.x1 - m && z < s.z0 - m && z > s.z1 + m;
 const SURF = [...RAMPS, ...PLATFORMS, ...LIFTS];
 const surfH = (s, x, z) => s.y0 + (s.y1 - s.y0) * (s.axis === 'x' ? (x - s.x0) / (s.x1 - s.x0) : (s.z0 - z) / (s.z0 - s.z1));
+const HALLR = ROOMS.find((r) => r.pyramid), SP = HALL.spiral, SPT = SP.turns * 2 * Math.PI, SPN = Math.round(SP.rise / 0.17);
+function spiralAt(x, z) {
+  const r = Math.hypot(x - SP.cx, z - SP.cz);
+  if (r > SP.r1 + 0.6) return undefined;
+  const th = (Math.atan2(z - SP.cz, x - SP.cx) + 2 * Math.PI) % (2 * Math.PI), hs = [];
+  for (let A = th - 2 * Math.PI; A <= SPT + 0.06; A += 2 * Math.PI) {
+    if (A < 0) { if (A > -0.9 && r > SP.r0 + 0.2 && (A < -0.12 || r < SP.r1 - 0.2)) hs.push(HALLR.y); }
+    else if (r > SP.r0 + 0.2 && r < SP.r1 - 0.2) hs.push(HALLR.y + Math.min(SP.rise, SP.rise * (A / SPT + 0.5 / SPN)));
+  }
+  return hs;
+}
+const BASINS = COURT.basins.map((t) => grow(t, 0.8));
+const inTri = (t, x, z) => { const s = (p, q) => (q[0] - p[0]) * (z - p[1]) - (q[1] - p[1]) * (x - p[0]), d = [s(t[0], t[1]), s(t[1], t[2]), s(t[2], t[0])]; return d.every((v) => v >= 0) || d.every((v) => v <= 0); };
+function inCourt(x, z) {
+  const P = HALLR.pyramid, h = P.size / 2 + 0.45;
+  return inRect(COURT, x, z, 0.45) && (Math.abs(x - P.cx) > h || Math.abs(z - P.cz) > h || (z > P.cz + P.size / 2 && x > P.door.x0 + 0.45 && x < P.door.x1 - 0.45)) && !BASINS.some((t) => inTri(t, x, z));
+}
+
+const OG = new Map();
+let OGn = -1;
+function obsNear(x, z) {
+  if (OGn !== obstacles.length) {
+    OG.clear();
+    OGn = obstacles.length;
+    for (const o of obstacles) {
+      const c = (v) => Math.floor(v / 4);
+      for (let i = c(Math.min(o.x0, o.x1) - 0.5); i <= c(Math.max(o.x0, o.x1) + 0.5); i++) for (let j = c(Math.min(o.z0, o.z1) - 0.5); j <= c(Math.max(o.z0, o.z1) + 0.5); j++) {
+        const k = i * 1000 + j;
+        if (!OG.has(k)) OG.set(k, []);
+        OG.get(k).push(o);
+      }
+    }
+  }
+  return OG.get(Math.floor(x / 4) * 1000 + Math.floor(z / 4)) ?? [];
+}
 
 function heightAt(x, z, foot) {
   const m = 0.45;
   let best = null;
   const take = (h) => { if (Math.abs(h - foot) < 0.75 && (best === null || Math.abs(h - foot) < Math.abs(best - foot))) best = h; };
-  const surf = SURF.filter((s) => inRect(s, x, z));
+  const surf = SURF.filter((s) => inRect(s, x, z) && (s.stops || (foot > (s.base ?? Math.min(s.y0, s.y1)) - 0.75 && foot < Math.max(s.y0, s.y1) + 0.75))), sp = spiralAt(x, z), out = inCourt(x, z);
   for (const s of surf) take(surfH(s, x, z));
-  if (!surf.length) for (const r of ROOMS) if (inRect(r, x, z, m)) take(r.y);
+  sp?.forEach(take);
+  if (!surf.length && !sp) for (const r of ROOMS) if (inRect(r, x, z, m)) take(r.y);
+  if (out) take(COURT.y);
   const inDoor = (d) => (d.wall === 'x' ? Math.abs(z - d.z) < d.w / 2 - 0.5 && Math.abs(x - d.x) < m + 0.05 : Math.abs(x - d.x) < d.w / 2 - 0.5 && Math.abs(z - d.z) < m + 0.05);
   for (const d of DOORS) if (inDoor(d)) take(d.y);
   if (best === null) return null;
-  const inside = DOORS.some((d) => inDoor(d) && Math.abs(d.y - best) < 0.1) || ROOMS.some((r) => inRect(r, x, z, m) && best >= r.y - 0.01 && best < r.y + r.h - 1);
-  if (!inside || obstacles.some((o) => Math.abs(o.y - best) < 1.6 && x > o.x0 - m && x < o.x1 + m && z > o.z0 - m && z < o.z1 + m)) return null;
+  const inside = sp?.includes(best) || (out && best === COURT.y) || surf.some((s) => s.open && surfH(s, x, z) === best) || DOORS.some((d) => inDoor(d) && Math.abs(d.y - best) < 0.1) || ROOMS.some((r) => inRect(r, x, z, m) && best >= r.y - 0.01 && best < r.y + r.h - 1);
+  if (!inside || obsNear(x, z).some((o) => Math.abs(o.y - best) < 1.6 && x > o.x0 - m && x < o.x1 + m && z > o.z0 - m && z < o.z1 + m)) return null;
   return best;
 }
 const walkable = (x, z, foot = state.pos.y - EYE) => heightAt(x, z, foot) !== null;
@@ -1097,7 +1198,7 @@ function roomDepth(it, c, dir) {
   const free = (d) => {
     const x = c.x + dir.x * d, z = c.z + dir.z * d;
     return inRect(it.room, x, z, 0.3) && c.y + dir.y * d > it.foot + 0.6 && !(it.room.partitions ?? []).some((p) => Math.abs(x - p.cx) < p.w / 2 + 0.3 && Math.abs(z - p.cz) < p.d / 2 + 0.3)
-      && (it.kind !== 'statue' || !obstacles.some((o) => Math.abs(o.y - it.foot) < 1.6 && x > o.x0 - 0.3 && x < o.x1 + 0.3 && z > o.z0 - 0.3 && z < o.z1 + 0.3));
+      && (it.kind !== 'statue' || !obsNear(x, z).some((o) => Math.abs(o.y - it.foot) < 1.6 && x > o.x0 - 0.3 && x < o.x1 + 0.3 && z > o.z0 - 0.3 && z < o.z1 + 0.3));
   };
   let d = 0.5;
   while (d < 8 && !free(d)) d += 0.25;
@@ -1279,7 +1380,13 @@ function route(from, goal) {
     }
     return top;
   };
-  const sx = kx(from.x), sz = kx(from.z), sk = key(sx, sz, from.y);
+  let sx = kx(from.x), sz = kx(from.z), sd = Infinity;
+  const cx = sx, cz = sz;
+  if (footAt(at(cx), at(cz), from.y) === null) for (const i of [cx - 1, cx, cx + 1]) for (const j of [cz - 1, cz, cz + 1]) {
+    const d = Math.hypot(at(i) - from.x, at(j) - from.z);
+    if (d < sd && footAt(at(i), at(j), from.y) !== null) { sd = d; sx = i; sz = j; }
+  }
+  const sk = key(sx, sz, from.y);
   g.set(sk, 0);
   node.set(sk, { ix: sx, iz: sz, y: from.y });
   push({ k: sk, f: h(sx, sz, from.y) });
@@ -1397,7 +1504,7 @@ function nearestIndex() {
   let best = 0, bd = Infinity;
   items.forEach((it, i) => {
     const d = (it.center ?? it.target).distanceTo(state.pos);
-    if (d < bd) { bd = d; best = i; }
+    if (it.room === roomNow && d < bd) { bd = d; best = i; }
   });
   return best;
 }
@@ -1775,13 +1882,18 @@ function pad() {
   while (spare.spots.length < spare.n - c) scene.add(spare.spots[spare.spots.push(new THREE.SpotLight(0, 0)) - 1]);
   spare.spots.forEach((l, i) => (l.visible = i < spare.n - c));
 }
+const nearOf = (r) => (r.near ??= new Set([r, ...ROOMS.filter((o) => DOORS.some((d) => onEdge(d, r) && onEdge(d, o)))]));
 const cull = (foot, here = roomNow, boxed = ride?.rider && !ride.L.door) => {
+  const far = here && (here.far ??= new Set([...nearOf(here)].flatMap((r) => [...nearOf(r)])));
   for (const rm of ROOMS) {
-    rm.group.visible = !boxed && rm.y < foot + 10.5 && rm.y + rm.h > foot - 8;
+    const level = rm.y < foot + 4 && rm.y + rm.h > foot - 1;
+    rm.group.visible = !boxed && (here === COURT || (here === HALLR && foot > -2.5) ? rm === HALLR : (level && rm.y > foot - 4) || (far ? far.has(rm) : rm.y < foot + 10.5 && rm.y + rm.h > foot - 8));
     if (!rm.lights) { rm.lights = []; rm.group.traverse((o) => o.isLight && rm.lights.push(o)); }
-    rm.lit = here ? (here.near ??= new Set([here, ...ROOMS.filter((o) => DOORS.some((d) => onEdge(d, here) && onEdge(d, o)))])).has(rm) : rm.y < foot + 4 && rm.y + rm.h > foot - 1;
+    rm.lit = here ? nearOf(here).has(rm) : level;
   }
+  court.visible = !boxed && (here === COURT || here === HALLR || (foot > -2.5 && foot < -0.5));
 };
+COURT.near = new Set([COURT, HALLR]);
 const fwd = new V3(), right = new V3(), vel = new V3(), want = new V3();
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let camY = null, camVy = 0, stride = 0;
@@ -1790,6 +1902,7 @@ function frame() {
   const dt = Math.min(clock.getDelta(), 0.05);
   const k = 1 - Math.exp(-dt * 9);
   pistonTick?.(clock.elapsedTime);
+  if (court.visible) courtTick?.(clock.elapsedTime);
   for (const e of ESC) e.tick?.(clock.elapsedTime);
   for (const L of LIFTS) {
     const foot = state.pos.y - EYE, dx = L.face === 'W' ? L.x0 : L.face === 'E' ? L.x1 : (L.x0 + L.x1) / 2, dz = L.face === 'N' ? L.z0 : L.face === 'S' ? L.z1 : (L.z0 + L.z1) / 2;
@@ -1843,7 +1956,7 @@ function frame() {
   } else if (state.mode === 'travel' && trip) {
     const foot = state.pos.y - EYE, esc = RAMPS.find((r) => inRect(r, state.pos.x, state.pos.z)), last = trip.pts.at(-1);
     const left = Math.hypot(last.x - state.pos.x, last.z - state.pos.z) + trip.pts.slice(trip.i).reduce((a, p, j, arr) => a + (j ? Math.hypot(p.x - arr[j - 1].x, p.z - arr[j - 1].z) : 0), 0);
-    const esc2 = esc ?? DECOR.find((d) => inRect(d, state.pos.x, state.pos.z)), top = esc2 ? (esc2.kind === 'escalator' ? ESC_V : 1.8) : clamp(left / 6, 4.2, 7);
+    const esc2 = esc ?? DECOR.find((d) => inRect(d, state.pos.x, state.pos.z)) ?? (spiralAt(state.pos.x, state.pos.z)?.length ? HALL.spiral : undefined), top = esc2 ? (esc2.kind === 'escalator' ? ESC_V : 1.8) : clamp(left / 6, 4.2, 7);
     trip.v = Math.min(top, trip.v + dt * 3, 0.5 + 2 * Math.sqrt(left));
     let go = trip.v * dt;
     const x0 = state.pos.x, z0 = state.pos.z;
@@ -1918,7 +2031,7 @@ function frame() {
     }
     liftUI();
     cull(state.pos.y - EYE);
-    const r = roomOf(state.pos);
+    const r = roomOf(state.pos) ?? (Math.abs(state.pos.y - EYE - COURT.y) < 0.3 ? (inCourt(state.pos.x, state.pos.z) ? COURT : inRect(HALLR, state.pos.x, state.pos.z) ? HALLR : null) : null);
     if (r && r !== roomNow && !ride) {
       roomNow = r;
       $('#roomName').textContent = `Level ${r.level < 0 ? '−' : ''}${Math.abs(r.level)} · ${r.name}`;
@@ -1959,9 +2072,9 @@ function frame() {
   else renderer.render(scene, camera);
 }
 
-const TOUR = ['michelange', 'venus', 'caryatides', 'daru', 'salon', 'galerie', 'etats', 'denon-room', 'mollien', 'daru-room', 'apollon', 'scribe', 'north1', 'north2', 'khorsabad', 'susa', 'marly', 'hammurabi', 'moat', 'sphinx', 'funerary'];
+const TOUR = ['michelange', 'venus', 'caryatides', 'daru', 'salon', 'galerie', 'etats', 'denon-room', 'mollien', 'daru-room', 'apollon', 'scribe', 'north1', 'north2', 'medicis', 'rembrandt', 'latour', 'rococo', 'khorsabad', 'susa', 'marly', 'hammurabi', 'moat', 'sphinx', 'funerary'];
 const rank = (r) => TOUR.indexOf(r.id) + 1 || 99;
-const WING = { moat: 'Sully', sphinx: 'Sully', funerary: 'Sully', venus: 'Sully', caryatides: 'Sully', susa: 'Sully', scribe: 'Sully', khorsabad: 'Richelieu', hammurabi: 'Richelieu', marly: 'Richelieu', north1: 'Richelieu', north2: 'Richelieu' };
+const WING = { moat: 'Sully', sphinx: 'Sully', funerary: 'Sully', venus: 'Sully', caryatides: 'Sully', susa: 'Sully', scribe: 'Sully', khorsabad: 'Richelieu', hammurabi: 'Richelieu', marly: 'Richelieu', north1: 'Richelieu', north2: 'Richelieu', medicis: 'Richelieu', rembrandt: 'Richelieu', latour: 'Sully', rococo: 'Sully' };
 
 async function main() {
   const bar = $('#loader i');
@@ -2035,7 +2148,7 @@ async function fetchStatues() {
     const s = list.find((x) => !x.used && hit(x)) ?? (spec.mirror && list.find(hit));
     if (!s) return null;
     s.used = true;
-    if (s.proc) return { s, spec, room, obj: jewel(s.proc) };
+    if (s.proc) return { s, spec, room, get obj() { return jewel(s.proc, M); } };
     return gltf.loadAsync(`statues/${s.slug}.glb`).then((g) => ({ s, spec, room, obj: g.scene }), (err) => {
       console.warn('statue failed', s.slug, err);
       return null;

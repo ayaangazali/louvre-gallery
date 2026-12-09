@@ -514,5 +514,114 @@
    "https://collections.louvre.fr/en/ark:/53355/cl010117029",
    "https://www.louvre.fr/en/explore/the-palace/sun-gold-and-diamonds"
   ]
+ },
+ {
+  "slug": "fame-riding-pegasus",
+  "title": "Fame Riding Pegasus",
+  "artist": "Antoine Coysevox",
+  "date": "1701–1702",
+  "height_m": 3.15,
+  "includes_base": true,
+  "tris": 119999,
+  "source_url": "https://zenodo.org/records/10348155",
+  "author": "Benjamin Bardou (Sketchfab: meryon), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "The King's Fame on the winged horse Pegasus, one of the two Carrara-marble groups Coysevox carved for the horse trough at Marly.",
+  "facts": [
+   "Louis XIV commissioned the group in 1699 for the park of the Château de Marly; Coysevox carved it in Carrara marble in 1701–1702.",
+   "It is also called 'La Renommée du roi', the King's Fame, and is inventoried at the Louvre as MR 1824.",
+   "In 1702 it and its pendant, Mercury Riding Pegasus, were set at the southern corners of the Abreuvoir, the horse trough at the entrance to the park.",
+   "In 1719 the two groups were moved to the entrance of the Tuileries Gardens; at Marly they were replaced in 1745 by Guillaume Coustou's Marly Horses.",
+   "In 1986 copies took their place at the Tuileries and the marbles came into the Louvre, where they now stand in the Cour Marly.",
+   "The group is 3.15 metres high, 2.84 metres wide and 1.27 metres deep.",
+   "The group was the centre of the RTF television test card in France."
+  ],
+  "narration": "Here is Fame, the fame of King Louis the Fourteenth, riding the winged horse Pegasus. Antoine Coysevox carved her in Carrara marble in 1701 and 1702 for the horse trough at Marly, with Mercury as her partner. In 1719 both groups went to the entrance of the Tuileries Gardens, and Coysevox's nephew Guillaume Coustou carved the Marly Horses to take their place. They stood at the Tuileries until 1986, when copies replaced them and the originals came in here.",
+  "sources": [
+   "https://zenodo.org/records/10348155",
+   "https://commons.wikimedia.org/wiki/File:Fame_riding_Pegasus_Coysevox_Louvre_MR1824.jpg",
+   "https://fr.wikipedia.org/wiki/Abreuvoir_de_Marly",
+   "https://fr.wikipedia.org/wiki/Chevaux_de_Marly",
+   "https://data.bnf.fr/14868322/antoine_coysevox_la_renommee_montee_sur_pegase/"
+  ]
+ },
+ {
+  "slug": "mercury-riding-pegasus",
+  "title": "Mercury Riding Pegasus",
+  "artist": "Antoine Coysevox",
+  "date": "1701–1702",
+  "height_m": 3.15,
+  "includes_base": true,
+  "tris": 119974,
+  "source_url": "https://zenodo.org/records/10270884",
+  "author": "Benjamin Bardou (Sketchfab: meryon), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "Mercury, messenger of the gods, on the winged horse Pegasus: the pendant to Coysevox's Fame, carved for Louis XIV's horse trough at Marly.",
+  "facts": [
+   "Louis XIV commissioned the group in 1699 for the park of the Château de Marly; Coysevox carved it in Carrara marble in 1701–1702.",
+   "It is inventoried at the Louvre as MR 1822.",
+   "It and Fame Riding Pegasus were installed in 1702 at the southern corners of the Abreuvoir, the horse trough at the entrance to the park.",
+   "Both groups were moved to the entrance of the Tuileries Gardens in 1719, and copies replaced them there in 1986.",
+   "The group is 3.15 metres high, 2.91 metres wide and 1.28 metres deep."
+  ],
+  "narration": "Mercury, the messenger of the gods, rides Pegasus beside his partner, Fame. Coysevox carved both in Carrara marble in 1701 and 1702 for Louis the Fourteenth's horse trough at Marly. Seventeen years later they were taken to Paris to guard the entrance of the Tuileries Gardens, and they stayed outdoors there until copies replaced them in 1986.",
+  "sources": [
+   "https://zenodo.org/records/10270884",
+   "https://commons.wikimedia.org/wiki/File:Mercury_riding_Pegasus_Coysevox_Louvre_MR1822.jpg",
+   "https://fr.wikipedia.org/wiki/Abreuvoir_de_Marly",
+   "https://fr.wikipedia.org/wiki/Chevaux_de_Marly"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as a simplified form (not a scan)",
+  "license": "Original model",
+  "slug": "sarcophagus-of-ramesses-iii",
+  "proc": "sarcophagus",
+  "title": "Sarcophagus of Ramesses III",
+  "artist": "Egypt, New Kingdom, 20th Dynasty",
+  "date": "About 1150 BC",
+  "height_m": 1.8,
+  "blurb": "The granite box of Ramesses III's sarcophagus, brought from his tomb in the Valley of the Kings. Its lid is in Cambridge.",
+  "facts": [
+   "It comes from KV11, the tomb of Ramesses III in the Valley of the Kings, also called the Harper's Tomb after its paintings of two blind harpers.",
+   "Only the box is in the Louvre; its lid is in the Fitzwilliam Museum in Cambridge.",
+   "The outside is decorated with scenes from the Amduat, the royal guide to the sun's night journey through the underworld.",
+   "It was removed from the tomb by Giovanni Battista Belzoni and came to the Louvre in 1826 with the collection of the British consul Henry Salt.",
+   "The box is about 3 metres long, with one rounded end in the shape of a cartouche.",
+   "It is shown in the Louvre's crypt of Osiris; the model here is simplified and its inscriptions are invented patterns, not real texts."
+  ],
+  "narration": "This great box of granite once held the coffins of Ramesses the Third, in his tomb in the Valley of the Kings. One end is rounded like a cartouche, the oval that encloses a king's name. The outside carries scenes from the Amduat, the book of the sun's night journey. The adventurer Belzoni took it from the tomb, and it reached Paris in 1826 with the collection of the British consul Henry Salt. Its lid went the other way: it is in the Fitzwilliam Museum in Cambridge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/KV11",
+   "https://fitzmuseum.cam.ac.uk/work/ramesses-iii",
+   "https://lampmagician.com/2022/09/17/the-eternal-secrets-of-the-xx-dynasty-setnakht-the-founder-the-sarcophagus-of-ramsses-iii-and-its-discovery"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as a simplified form (not a scan)",
+  "license": "Original model",
+  "slug": "helmet-of-charles-vi",
+  "proc": "helmet",
+  "title": "Helmet of Charles VI",
+  "artist": "France, late 14th century",
+  "date": "About 1400",
+  "height_m": 0.35,
+  "blurb": "A gilded parade helmet of King Charles VI, crowned with fleurs-de-lis, rebuilt from fragments found in 1984 in a well of the medieval Louvre.",
+  "facts": [
+   "It was found in 1984, during the Grand Louvre works, in the well of Philippe Auguste's keep under the Cour Carrée.",
+   "The well held about 950 metal objects and fragments, thrown in before 1528, when Francis I had the keep demolished.",
+   "The helmet is thin gilded copper alloy, rebuilt from many fragments; the crushed pieces were moulded in resin for a 3D reconstruction.",
+   "It is crowned with large fleurs-de-lis and decorated with winged stags, the emblem of Charles VI from 1382.",
+   "A ribbon carries the words 'EN BIEN', one of the king's mottoes.",
+   "An inventory of 1411 lists, in the Louvre's Tour de la Terrasse, two gilded iron hats, one with raised fleurs-de-lis, flying stags and the words EN BIEN.",
+   "A crucible found nearby and its missing enamel plaques suggest it was stolen and stripped for its gilding, then lay buried for about 450 years."
+  ],
+  "narration": "This helmet belonged to King Charles the Sixth. Archaeologists found it in pieces in 1984, at the bottom of a well in the keep of the medieval Louvre, among some nine hundred and fifty metal objects. It is thin gilded copper, crowned with fleurs-de-lis and winged stags, the king's emblem, and a ribbon reads En Bien, one of his mottoes. A royal inventory of 1411 seems to describe it, kept right here at the Louvre. Someone probably stole it for its gold before it ended in the well.",
+  "sources": [
+   "https://api-www.louvre.fr/sites/default/files/2022-06/TRANSCRIPTION-podcast-les-enquetes-du-louvre-le-casque-de-charles-vi.pdf",
+   "https://www.louvre.fr/louvreplus/audio-le-casque-de-charles-vi"
+  ]
  }
 ]

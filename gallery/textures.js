@@ -301,9 +301,10 @@ export function plaque(a, aniso) {
   return tex(c, aniso);
 }
 
-const vnoise = (x, y) => {
+const vnoise = (x, y, p = 0) => {
   const i = Math.floor(x), j = Math.floor(y), fx = x - i, fy = y - j, sx = fx * fx * (3 - 2 * fx), sy = fy * fy * (3 - 2 * fy);
-  const a = hash(i, j), b = hash(i + 1, j), c = hash(i, j + 1), d = hash(i + 1, j + 1);
+  const w = (n) => (p ? ((n % p) + p) % p : n), i1 = w(i + 1), j1 = w(j + 1), i0 = w(i), j0 = w(j);
+  const a = hash(i0, j0), b = hash(i1, j0), c = hash(i0, j1), d = hash(i1, j1);
   return a + (b - a) * sx + (c - a) * sy + (a - b - c + d) * sx * sy - 0.5;
 };
 
@@ -361,12 +362,12 @@ export function medieval(S, aniso, tile = 4) {
         let b = 0;
         while (cr.cuts[b] <= xs) b++;
         const dx = Math.min(xs - (b ? cr.cuts[b - 1] : 0), cr.cuts[b] - xs);
-        const u = x / S, v = y / S, ero = 5 + 7 * (0.5 + 0.5 * Math.sin(u * 41 + v * 17 + ci));
+        const u = x / S, v = y / S, ero = 3 + 4 * (0.5 + 0.5 * Math.sin(u * Math.PI * 12 + v * Math.PI * 6 + ci));
         const e = Math.min(1, Math.max(0, (Math.min(dx, dy) - 1.5) / ero));
         const i = y * S + x, [tv, th] = tone[b];
-        H[i] = e * e * (3 - 2 * e) * (0.9 + 0.2 * vnoise(x / 18, y / 18) + 0.08 * vnoise(x / 5, y / 5));
-        const soot = Math.max(0, vnoise(x / 120 + ci, y / 90)) * 0.5;
-        const k = tv * (0.55 + 0.45 * H[i]) * (1 - soot) * (0.96 + 0.1 * vnoise(x / 9, y / 9));
+        H[i] = e * e * (3 - 2 * e) * (0.9 + 0.2 * vnoise(x / 16, y / 16, S / 16) + 0.08 * vnoise(x / 4, y / 4, S / 4));
+        const soot = Math.max(0, vnoise(x / 128 + ci, y / 128, S / 128)) * 0.35;
+        const k = tv * (0.7 + 0.3 * H[i]) * (1 - soot) * (0.94 + 0.12 * vnoise(x / 8, y / 8, S / 8));
         C[i * 3] = 168 * k * (1 + 0.03 * (th - 0.5));
         C[i * 3 + 1] = 154 * k;
         C[i * 3 + 2] = 128 * k * (1 - 0.04 * (th - 0.5));
