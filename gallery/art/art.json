@@ -13,7 +13,7 @@
     ],
     "blurb": "Leonardo's portrait of Lisa Gherardini, wife of the Florentine merchant Francesco del Giocondo.",
     "facts": [
-      "She is painted on a poplar panel only about 77 by 53 centimetres, not on canvas, and the wood has warped over the centuries.",
+      "She is painted on a poplar panel only about 79 by 53 centimetres, not on canvas, and the wood has warped over the centuries.",
       "A crack runs down from the top edge of the panel to the sitter's hairline; butterfly-shaped walnut braces were set into the back to stop it spreading.",
       "A 1503 margin note by Florentine official Agostino Vespucci, found in a Heidelberg library book in 2005, confirms Leonardo was then painting Lisa del Giocondo.",
       "The 1911 thief, Vincenzo Peruggia, was a Louvre worker who had helped build the painting's glass case. He kept it in his apartment for two years.",
@@ -87,7 +87,8 @@
       "A leading 1957 theory holds the two nude women are nymphs, invisible to the clothed young men who keep playing as if they were not there.",
       "Édouard Manet conceived his Le Déjeuner sur l'herbe after looking at this painting in the Louvre.",
       "Delacroix reportedly copied it in 1824; the copy is lost. Dante Gabriel Rossetti wrote a sonnet about it, published in 1870.",
-      "The three seated figures were cut out and reused on the sleeve of the Electric Light Orchestra's 1983 album Secret Messages."
+      "The three seated figures were cut out and reused on the sleeve of the Electric Light Orchestra's 1983 album Secret Messages.",
+      "The Louvre's collection database currently lists it as not on display in Paris; here it hangs in its virtual place."
     ],
     "commons": "https://commons.wikimedia.org/wiki/File:Le_Concert_champ%C3%AAtre,_by_Titian,_from_C2RMF_retouched.jpg",
     "license": "Public domain",
@@ -210,7 +211,7 @@
     "blurb": "The Virgin, the Christ Child, the infant John the Baptist and an angel gather in a rocky grotto.",
     "facts": [
       "Leonardo painted two versions. This Louvre one, around 1483 to 1486, is generally considered the earlier and is accepted as entirely by his hand; the other is in London's National Gallery.",
-      "It stands 199 by 122 centimetres, about 8 centimetres taller than the London version.",
+      "It stands 199 by 122 centimetres, nearly 10 centimetres taller than the London version.",
       "In 1806 the French restorer Hacquin transferred the paint layer from its original wooden panel onto canvas.",
       "Spot the difference: here the angel points a finger at the infant John and looks toward us; in London the angel's hand rests on the knee.",
       "The Louvre version has no haloes and no reed cross for John; the London version adds both, painted in gold.",
@@ -282,7 +283,8 @@
       "X-rays showed this panel did not come from the same board as Leonardo's Lady with an Ermine, which was itself once mistakenly called La Belle Ferronnière.",
       "Its attribution was long disputed; Bernard Berenson gave it to Bernardino de' Conti before scholars settled on Leonardo.",
       "Before its 2015 restoration the varnish was 40 to 60 microns thick, nearly as thick as the paint; thinning it recovered her delicate complexion.",
-      "A copy sparked a 1920s defamation suit when dealer Joseph Duveen called it fake; it settled for 60,000 dollars, and the copy sold in 2010 for 1.5 million dollars."
+      "A copy sparked a 1920s defamation suit when dealer Joseph Duveen called it fake; it settled for 60,000 dollars, and the copy sold in 2010 for 1.5 million dollars.",
+      "The Louvre's collection database currently lists it as not on display in Paris; here it hangs in its virtual place."
     ],
     "commons": "https://commons.wikimedia.org/wiki/File:La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg",
     "license": "Public domain",
@@ -1609,5 +1611,271 @@
       "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"
     ],
     "ceiling": true
+  },
+  {
+    "slug": "intervention-of-the-sabine-women",
+    "room": "daru-room",
+    "title": "The Intervention of the Sabine Women",
+    "artist": "Jacques-Louis David",
+    "date": "1799",
+    "h_m": 3.85,
+    "w_m": 5.22,
+    "px": [
+      4096,
+      3080
+    ],
+    "blurb": "Hersilia throws herself between her husband Romulus and her father Tatius to stop the war between the Romans and the Sabines.",
+    "facts": [
+      "David conceived it while in prison after the fall of Robespierre, and spent nearly four years painting it.",
+      "Hersilia, Romulus's wife and the daughter of the Sabine king Tatius, rushes between the two men with her arms spread wide, babies at her feet.",
+      "Romulus, on the right, holds back his spear; Tatius, on the left, half retreats behind his shield.",
+      "Painted after the Terror, it was read as a plea for the French to reconcile after the bloodshed of the Revolution.",
+      "In February 1796 the government let David work on it in one of the Louvre's own restoration studios.",
+      "Aristocratic Parisian women posed for the central figures; Aurore de Bellegarde is said to have sat for Hersilia.",
+      "David showed it himself from 1799, charging an entry fee, with a large mirror set opposite so visitors could see themselves among the figures.",
+      "The naked warriors caused a stir, and David published a note defending the nudity of his heroes as true to ancient art.",
+      "It is signed on a fragment of stone between Tatius's legs: David fbat anno 1799.",
+      "It measures 3.85 by 5.22 metres and entered the royal collection in 1819."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:The_Intervention_of_the_Sabine_Women_-_David_(Louvre_INV_3691).jpg",
+    "license": "Public domain",
+    "narration": "Find the woman in white at the centre, arms flung wide. She is Hersilia, and she has just run into the middle of a battle. On the left is her father, Tatius, king of the Sabines. On the right is her husband, Romulus, founder of Rome, his spear drawn back. Years earlier the Romans had carried off the Sabine women; now the Sabines have come for revenge, and the women, who are wives and mothers on both sides, refuse to let their families kill each other. Look down at the babies on the ground between the warriors. David began thinking about this picture in prison, after the Revolution had turned on its own leaders, and many saw it as a call for the French to make peace with one another. When it was finished in seventeen ninety-nine he charged people to see it, and set a huge mirror opposite, so that visitors found themselves standing inside the scene.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Intervention_of_the_Sabine_Women",
+      "https://collections.louvre.fr/en/ark:/53355/cl010065426"
+    ]
+  },
+  {
+    "slug": "bonaparte-plague-victims-of-jaffa",
+    "room": "mollien",
+    "title": "Bonaparte Visiting the Plague Victims of Jaffa",
+    "artist": "Antoine-Jean Gros",
+    "date": "1804",
+    "h_m": 5.23,
+    "w_m": 7.15,
+    "px": [
+      4018,
+      2909
+    ],
+    "blurb": "General Bonaparte calmly touches a plague sore in a makeshift hospital in Jaffa, in a huge canvas painted to build his legend.",
+    "facts": [
+      "It shows a visit Bonaparte is said to have made to his plague-stricken soldiers in Jaffa on 11 March 1799, during the Syrian campaign.",
+      "The state commissioned it on Bonaparte's own initiative, partly to counter reports that he had ordered dying plague victims to be poisoned during the retreat.",
+      "It was shown at the Salon of 1804, between Napoleon's proclamation as emperor in May and his coronation in December.",
+      "Bonaparte touches the swelling in a sick man's armpit with his bare hand, a gesture that recalls the healing touch of French kings.",
+      "Behind him an officer holds a cloth to his face against the smell, while a doctor tries to stop the general touching the sick.",
+      "Vivant Denon, who had followed the Egyptian campaign and went on to direct the Louvre, advised Gros as he painted it.",
+      "Gros borrowed the three-arch layout of David's Oath of the Horatii, which hangs nearby in the Louvre.",
+      "It is signed and dated on a step at the left: Gros 1804 à Versailles, where he painted it in the old Jeu de Paume.",
+      "The state paid him 16,000 francs for it in 1805.",
+      "The canvas measures 5.23 by 7.15 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Bonaparte_Visiting_the_Plague_Victims_of_Jaffa.jpeg",
+    "license": "Public domain",
+    "narration": "Under the pointed arches of a makeshift hospital, a young general in a plumed hat reaches out and touches a dying man. This is Bonaparte in Jaffa, in seventeen ninety-nine, visiting soldiers struck down by plague. Look at his bare hand on the swelling in the sick man's armpit. An officer behind him covers his face against the smell; a doctor tries to pull the general back. Bonaparte does not flinch. For viewers in eighteen hundred and four, the gesture would have recalled the old belief that a king's touch could heal. That was the point. Gros painted it on commission, in the very year Napoleon made himself emperor, and it was meant to answer rumours that the sick had in fact been left behind, or even poisoned, during the retreat. Now look at the foreground, where the dying lie in shadow. The light falls only on the general, and that is propaganda at its most beautiful.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bonaparte_Visiting_the_Plague_Victims_of_Jaffa",
+      "https://collections.louvre.fr/en/ark:/53355/cl010062570"
+    ]
+  },
+  {
+    "slug": "women-of-algiers",
+    "room": "mollien",
+    "title": "The Women of Algiers in their Apartment",
+    "artist": "Eugène Delacroix",
+    "date": "1834",
+    "h_m": 1.8,
+    "w_m": 2.29,
+    "px": [
+      4096,
+      3183
+    ],
+    "blurb": "Three women and a servant in a richly tiled room in Algiers, painted after Delacroix's journey to North Africa in 1832.",
+    "facts": [
+      "Delacroix travelled to Morocco and Algeria in 1832 with a French diplomatic mission, filling sketchbooks with notes and watercolours.",
+      "In Algiers he is said to have been allowed a rare glimpse into a private women's apartment, which inspired this scene.",
+      "Three women sit on the carpet; the fourth, a Black servant, turns away over her shoulder as she leaves the room.",
+      "A water pipe stands on the floor, and one woman wears a pink flower in her hair.",
+      "It was shown at the Salon of 1834, and King Louis-Philippe bought it the same year for the Musée du Luxembourg.",
+      "It moved to the Louvre in 1874.",
+      "It is signed and dated at the lower right: Eug. Delacroix F. 1834.",
+      "Delacroix painted a second version fifteen years later; it is now in the Musée Fabre in Montpellier.",
+      "Picasso painted a series of 15 variations on it in 1954 and 1955.",
+      "Cézanne said its colour entered the eye like a glass of wine and made you drunk straight away."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Femmes_d%27Alger_dans_leur_appartement,_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3824.jpg",
+    "license": "Public domain",
+    "narration": "Step into a closed room in Algiers. Three women sit on the carpet among cushions, and a fourth, a servant, glances back over her shoulder as she slips out. Delacroix travelled to North Africa in eighteen thirty-two with a French diplomatic mission, and in Algiers he is said to have been allowed a rare look inside a private women's apartment. He came home with sketchbooks full of colour. Look at the light catching the silk, the tiles on the wall, the pink flower in one woman's hair, the water pipe on the floor. Nothing much happens here. Nobody speaks, and the woman on the left meets your gaze with a cool, steady look, as if you were the intruder, which of course you are. King Louis-Philippe bought the painting at the Salon of eighteen thirty-four. More than a century later Picasso was so taken with it that he painted fifteen versions of his own.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women_of_Algiers",
+      "https://collections.louvre.fr/en/ark:/53355/cl010065869"
+    ]
+  },
+  {
+    "slug": "saint-francis-receiving-the-stigmata",
+    "room": "salon",
+    "title": "Saint Francis of Assisi Receiving the Stigmata",
+    "artist": "Giotto",
+    "date": "c. 1295–1300",
+    "h_m": 3.13,
+    "w_m": 1.63,
+    "px": [
+      2211,
+      4096
+    ],
+    "blurb": "On a gold ground, Saint Francis kneels on a mountainside as a winged Christ marks him with the wounds of the Crucifixion.",
+    "facts": [
+      "It was painted for the church of San Francesco in Pisa, where Vasari described it in 1568.",
+      "It is signed on the frame at the bottom: OPUS IOCTI FLORENTINI, the work of the Florentine Giotto.",
+      "Francis prays on Mount La Verna as a seraph in the form of the crucified Christ sends rays that mark his hands, feet and side.",
+      "The predella below shows three more scenes: the Dream of Innocent III, the Pope approving the Franciscan Rule, and the Sermon to the Birds.",
+      "The same scenes appear in the fresco cycle of the life of Saint Francis in the Upper Church at Assisi.",
+      "Coats of arms of a Pisan family, either the Ughi or the Cinquini, are painted at the corners of the frame.",
+      "It is painted on a single gable-topped poplar panel with a gold ground, and stands 3.13 metres tall.",
+      "It was taken from Pisa in October 1812 under Napoleon and reached the Louvre in 1813, together with Cimabue's Maestà from the same church.",
+      "It was one of the works that stayed in France when looted art was returned after 1815.",
+      "Scholars usually date it around 1295 to 1300; the Louvre catalogue places it in the first quarter of the 14th century."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Saint_Fran%C3%A7ois_d%27Assise_recevant_les_stigmates_-_Giotto_-_Mus%C3%A9e_du_Louvre_Peintures_INV_309_;_MR_253.jpg",
+    "license": "Public domain",
+    "narration": "Look at the small man in a brown habit kneeling on a golden hillside. He is Saint Francis of Assisi, and something extraordinary is happening to him. Above him flies a seraph with six wings, and inside the wings is Christ on the cross. From Christ's wounds, thin golden lines shoot across to Francis's hands, feet and side, and leave the same wounds on him. Giotto painted this panel for the church of San Francesco in Pisa, and he signed it, in capital letters along the bottom of the frame: the work of the Florentine Giotto. Notice how solid Francis looks, how his body turns in space and his face catches the light. That sense of weight was new in Italian painting, and it is why Giotto is often called the father of Western painting. Below, three small scenes finish the story, among them Francis preaching to the birds. Napoleon's agents brought this panel to Paris in eighteen twelve, together with the great Cimabue Maestà that hangs in this room.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saint_Francis_Receiving_the_Stigmata_(Giotto)",
+      "https://collections.louvre.fr/en/ark:/53355/cl010064459"
+    ],
+    "mask": true,
+    "frame": false
+  },
+  {
+    "slug": "coronation-of-the-virgin",
+    "room": "salon",
+    "title": "The Coronation of the Virgin",
+    "artist": "Fra Angelico",
+    "date": "c. 1430–1435",
+    "h_m": 2.81,
+    "w_m": 2.49,
+    "px": [
+      3634,
+      4096
+    ],
+    "blurb": "Christ crowns his mother beneath a Gothic canopy, watched by rows of angels and saints in brilliant blue, pink and gold.",
+    "facts": [
+      "Fra Angelico painted it for the church of San Domenico in Fiesole, the friary near Florence where he lived as a Dominican friar.",
+      "It was in place before 1435, when the church was consecrated.",
+      "Christ sets the crown on the Virgin's head at the top of a flight of coloured marble steps, under a Gothic canopy.",
+      "Golden letters on haloes, collars and books name many of the saints; Saint Catherine of Alexandria kneels at the right beside her wheel.",
+      "The tiled floor is drawn in strict geometric perspective, the new science of Florentine painters in the 1430s.",
+      "Assistants painted much of the right-hand side, where some faces are less expressive.",
+      "The predella shows scenes from the life of Saint Dominic, with Christ standing in his tomb at the centre.",
+      "The mitre-shaped top of the painted surface is original; the main panel measures 209 by 206 centimetres.",
+      "It was taken to Paris with its predella in 1812, and was not returned after Napoleon's fall, officially because of its size.",
+      "Fra Angelico painted an earlier Coronation of the Virgin, with a gold background, that is now in the Uffizi in Florence."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Couronnement_de_la_Vierge_-_Fra_Angelico_-_Mus%C3%A9e_du_Louvre_Peintures_INV_314_;_MR_220.jpg",
+    "license": "Public domain",
+    "narration": "At the top of the marble steps, under a canopy like a little Gothic chapel, Christ leans forward and places a crown on his mother's head. All around, the court of heaven looks on: angels blowing long golden trumpets, saints in blue and pink and green, some of them turned away from us so that we see only their backs. Fra Angelico was a Dominican friar, and he painted this altarpiece for his own friary at Fiesole, on the hill above Florence. Look at the floor. Its tiles shrink toward the centre in careful perspective, the brand-new science of Florentine painters in the fourteen-thirties. And notice the sky: in his earlier version of this subject, now in Florence, the background is solid gold. Here it has become a clear, bright blue. Along the bottom, little scenes tell the life of Saint Dominic, the founder of Angelico's order. Napoleon's agents took the whole altarpiece to Paris in eighteen twelve, and it never went back.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coronation_of_the_Virgin_(Fra_Angelico,_Louvre)",
+      "https://collections.louvre.fr/en/ark:/53355/cl010064473"
+    ],
+    "mask": true,
+    "frame": false
+  },
+  {
+    "slug": "old-man-and-his-grandson",
+    "room": "galerie",
+    "title": "An Old Man and His Grandson",
+    "artist": "Domenico Ghirlandaio",
+    "date": "c. 1490",
+    "h_m": 0.627,
+    "w_m": 0.463,
+    "px": [
+      2949,
+      4000
+    ],
+    "blurb": "An old man with a swollen nose looks down tenderly at a little boy, one of the most human portraits of the Florentine Renaissance.",
+    "facts": [
+      "The old man's nose is deformed by rhinophyma, a skin condition, which Ghirlandaio painted honestly and without mockery.",
+      "The boy rests his hand on the old man's chest and looks up into his face.",
+      "Nobody knows who they were; members of the Ridolfi family and the banker Francesco Sassetti have been suggested.",
+      "It is painted in tempera on a poplar panel only 62.7 by 46.3 centimetres.",
+      "Through the window at the right is a winding road and a sharp mountain, typical of Ghirlandaio's landscapes.",
+      "A drawing by Ghirlandaio of the same man's head, once owned by Giorgio Vasari, may have been made while he slept or after his death.",
+      "The Louvre bought it in 1880 from the Florentine dealer Stefano Bardini, after Berlin's museum had turned it down because of its condition.",
+      "A 1996 restoration removed old scratches and discoloured retouching from the old man's face.",
+      "Bernard Berenson wrote that there is no more human picture in the whole of Quattrocento painting."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Ghirlandaio,_Domenico_-_An_Old_Man_and_His_Grandson_-_Louvre_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "narration": "This is a small picture, so come close. An old man in a red robe looks down at a little boy, and the boy looks up at him, his hand resting on the old man's chest. Now look at the man's nose. It is swollen and lumpy, from a skin condition called rhinophyma. In Ghirlandaio's day many people believed that the face revealed the soul, and an ugly face meant a bad character. Ghirlandaio ignores all that. He paints the nose exactly as it is, and then lets the child's gaze tell us that none of it matters. We do not know who these two were. The man may already have died when it was painted; a drawing of his head by Ghirlandaio may show him asleep, or on his deathbed. The art historian Bernard Berenson said there was no more human picture in all of fifteenth-century painting.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/An_Old_Man_and_his_Grandson",
+      "https://collections.louvre.fr/en/ark:/53355/cl010064987"
+    ]
+  },
+  {
+    "slug": "anne-of-cleves",
+    "room": "north2",
+    "title": "Portrait of Anne of Cleves",
+    "artist": "Hans Holbein the Younger",
+    "date": "1539",
+    "h_m": 0.65,
+    "w_m": 0.48,
+    "px": [
+      2973,
+      4096
+    ],
+    "blurb": "The portrait Henry VIII's painter made of Anne of Cleves so that the king could judge his future fourth wife.",
+    "facts": [
+      "In 1539 Henry VIII sent his court painter Holbein to the Duchy of Cleves to paint Anne, so that he could see her before agreeing to the marriage.",
+      "Anne faces us head-on with her hands folded, a strictly frontal pose that is unusual among Holbein's portraits.",
+      "Her red velvet gown, gold-embroidered bodice and jewelled cap follow the fashion of the Lower Rhine, not the English court.",
+      "It is painted on vellum, a fine parchment, which was mounted on wood and later on canvas.",
+      "Henry married Anne in January 1540, but the marriage was annulled after about six months.",
+      "Thomas Cromwell, who had promoted the match, was executed in July 1540.",
+      "Anne stayed in England, was treated as the king's sister, and outlived Henry and all his other wives, dying in 1557.",
+      "The portrait belonged to the Earl of Arundel, who took it to the Netherlands in 1642; it was later sold to the banker Everhard Jabach.",
+      "Louis XIV acquired it in 1671, and it has been in the French royal collection ever since.",
+      "It measures 65 by 48 centimetres and hangs in the Louvre near Holbein's portrait of Erasmus."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Anne_de_Cl%C3%A8ves_-_Hans_Holbein_le_Jeune_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1348_;_MR_756_-_version_2.jpg",
+    "license": "Public domain",
+    "narration": "In the summer of fifteen thirty-nine, Henry the Eighth of England was looking for a fourth wife, and he sent his best painter, Hans Holbein, to the German duchy of Cleves to paint a candidate: Anne, the duke's sister. This is what Holbein brought back. Anne looks straight at us, perfectly symmetrical, hands folded, in a red velvet gown and a jewelled cap in the fashion of her homeland. There is no landscape, no clever pose, nothing to distract from her face, which is exactly what a king choosing a bride would want. Henry liked it enough to go ahead. But when he met Anne in person, he was disappointed, and the marriage was annulled after about six months. The minister who arranged it, Thomas Cromwell, lost his head. Anne did rather better. She stayed in England, was treated as the king's beloved sister, and outlived Henry and every one of his other wives.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anne_of_Cleves",
+      "https://collections.louvre.fr/en/ark:/53355/cl010062615"
+    ]
+  },
+  {
+    "slug": "pilgrims-at-emmaus",
+    "room": "north1",
+    "title": "The Pilgrims at Emmaus",
+    "artist": "Rembrandt",
+    "date": "1648",
+    "h_m": 0.68,
+    "w_m": 0.65,
+    "px": [
+      1930,
+      2000
+    ],
+    "blurb": "At a simple table, two disciples recognise the risen Christ as he breaks the bread.",
+    "facts": [
+      "It illustrates the Gospel of Luke: two disciples walk to Emmaus with a stranger and only recognise him as the risen Christ when he breaks bread at supper.",
+      "Instead of a halo, a soft light glows around Christ's head, and the young servant bringing a dish has not noticed anything.",
+      "A tall stone niche behind Christ frames him like the apse of a church.",
+      "The calm, symmetrical arrangement shows how much Rembrandt had absorbed from Italian painting, including Leonardo's Last Supper.",
+      "It is painted in oil on a wooden panel and is signed and dated at the lower left: Rembrandt f. 1648.",
+      "Rembrandt returned to this subject again and again: an early painting of about 1628 is at the Musée Jacquemart-André in Paris, and he etched it in 1634 and 1654.",
+      "It may once have belonged to Jan Six, Rembrandt's friend and patron; it was sold with the collection of his nephew Willem Six in Amsterdam in 1734.",
+      "It passed through several Paris sales before it was bought for the French royal collection in 1777.",
+      "The panel measures 68 by 65 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_The_Supper_at_Emmaus.jpg",
+    "license": "Public domain",
+    "narration": "Two travellers have stopped for the night at an inn in Emmaus, and invited the stranger they met on the road to eat with them. Now he takes the bread, gives thanks and breaks it, and in that moment they know him: it is Christ, risen from the dead. Look at the man on the right, his hands parting in surprise, and the one on the left, who has just stopped eating. The boy bringing the food has noticed nothing at all. Rembrandt gives Christ no golden halo, only a soft light that seems to come from inside him, and sets him in front of a tall stone niche, like the apse of a church. Everything is brown and quiet. Rembrandt painted this scene many times over his life. This version, from sixteen forty-eight, is one of the most hushed, and it shows how much he had learned from the Italians, even though he never went to Italy.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Supper_at_Emmaus_(Rembrandt,_Louvre)",
+      "https://collections.louvre.fr/en/ark:/53355/cl010062023"
+    ]
   }
 ]

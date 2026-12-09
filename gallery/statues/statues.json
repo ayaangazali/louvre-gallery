@@ -391,7 +391,7 @@
    "There were plans to set it in the middle of the Cour Carrée, but they were dropped.",
    "From 1828 to 1848 it stood in a courtyard that is still called the Cour du Sphinx.",
    "It moved to this crypt in the mid-1930s, built by architect Albert Ferran to link the two halves of the Cour Carrée's south wing.",
-   "In the 1850s six copies of it guarded the terraces of the Crystal Palace in London; the 3D model you see is a scan of one of them."
+   "Six copies of it still guard the terrace steps of London's Crystal Palace Park; the 3D model you see is a scan of one of them."
   ],
   "narration": "You have come down into the Crypt of the Sphinx. In front of you lies a lion with a king's head, cut from a single block of pink granite almost five metres long. It was found in the ruins of the temple of Amun at Tanis, in the Nile Delta, and no one is sure how old it is. Some say the age of the pyramids, others a few centuries later. What we do know is that it kept being reused. The earliest name left on it is Amenemhat the Second. Later, Merneptah carved his titles on its shoulder, and Shoshenq the First added his too. Champollion, the man who cracked hieroglyphs, helped bring it to Paris in 1826. One more thing: the model you are looking at is a scan of a Victorian copy of this very sphinx, made for London's Crystal Palace.",
   "sources": [
@@ -407,24 +407,26 @@
   "slug": "crown-of-louis-xv",
   "proc": "crown",
   "title": "Crown of Louis XV",
-  "artist": "Laurent Rondé, Crown Jeweller",
+  "artist": "Augustin Duflos, after designs by Laurent Rondé",
   "date": "1722",
   "height_m": 0.24,
-  "blurb": "The only crown of France's old monarchy to survive the Revolution. It once carried the Regent diamond at the front and the Sancy at the top; since 1885 its stones have been glass copies.",
+  "blurb": "The only crown of France's old monarchy to survive the Revolution. It once carried the Regent diamond at the front and the Sancy at the top; today it wears glass and paste copies of its gems.",
   "facts": [
-   "It was made in 1722 for the coronation of Louis XV by the Crown Jeweller Laurent Rondé.",
+   "It was made in 1722 for the coronation of Louis XV by the goldsmith Augustin Duflos, after designs by the Crown Jeweller Laurent Rondé.",
    "The Regent diamond was set at the front of the band, and the Sancy diamond sat in the fleur-de-lis at the top of the arches.",
    "Hundreds of other diamonds, rubies, emeralds and sapphires from the royal collection were set into it.",
    "France had about twenty crowns of the old monarchy, kept at the abbey of Saint-Denis; all the others were destroyed in 1793.",
-   "Charles X wore it in Reims Cathedral in 1825, the last time a French king was crowned.",
-   "When the Third Republic sold off the Crown Jewels in 1885, this crown was kept for its history, but its real stones were replaced by glass.",
+   "Its real gems were taken out and replaced with glass and paste copies, so the crown itself survived while its stones went back to the treasury.",
+   "When the Third Republic auctioned most of the Crown Jewels in 1887, this crown was kept for its historic importance.",
    "It is one of only six French crowns that still exist.",
-   "The Galerie d'Apollon has held what remains of the Crown Jewels since 1887."
+   "It was shown in the Galerie d'Apollon for decades. Since the October 2025 theft, the surviving Crown Jewels are off display; the Galerie d'Apollon reopened in July 2026 without its jewel cases."
   ],
-  "narration": "This is the crown of Louis the Fifteenth, made in 1722 for his coronation. It is the only crown of the old French monarchy that survived the Revolution. Imagine it as it was: the Regent diamond blazing at the front, the Sancy at the very top, and hundreds of gems in between. Charles the Tenth wore it in 1825, the last coronation France ever had. When the Republic sold the Crown Jewels in 1885, it kept this crown, but swapped every real stone for glass. So what you are looking at is the real crown, wearing costume jewellery.",
+  "narration": "This is the crown of Louis the Fifteenth, made in 1722 for his coronation. It is the only crown of the old French monarchy that survived the Revolution. Imagine it as it was: the Regent diamond blazing at the front, the Sancy at the very top, and hundreds of gems in between. Those real stones were later taken out and replaced with copies, and when the Republic auctioned the Crown Jewels in 1887, it kept this crown for its history. So what you are looking at is the real crown, wearing costume jewellery. One more thing: since the theft of October 2025, the real Crown Jewels are no longer on show in the Galerie d'Apollon.",
   "sources": [
    "https://en.wikipedia.org/wiki/Crown_of_Louis_XV_of_France",
-   "https://en.wikipedia.org/wiki/French_Crown_Jewels"
+   "https://fr.wikipedia.org/wiki/Couronne_de_Louis_XV",
+   "https://en.wikipedia.org/wiki/French_Crown_Jewels",
+   "https://www.louvre.fr/en/explore/the-palace/sun-gold-and-diamonds"
   ]
  },
  {
@@ -447,11 +449,13 @@
    "Cutting it in London took two years, from 1704 to 1706, and cost about £5,000.",
    "Philippe d'Orléans, Regent of France, bought it for the crown in 1717, which gave it its name.",
    "It was set at the front of Louis XV's crown for his coronation in 1722.",
-   "For all its fame, the stone is only about 3 cm across."
+   "For all its fame, the stone is only about 3 cm across.",
+   "Since the October 2025 theft, the surviving Crown Jewels are off display; the Galerie d'Apollon reopened in July 2026 without its jewel cases."
   ],
   "narration": "This little stone is the Regent, one hundred and forty carats of diamond from India. Its story starts with a legend: an enslaved miner hid it in a wound on his leg, and was killed by the captain who promised to smuggle him out. Whatever the truth, Thomas Pitt, the English governor of Madras, bought it, and sent it home hidden in the heel of his son's shoe. Cutting it took two years. In 1717 the Regent of France bought it for the crown, and that is the name it kept.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Regent_Diamond"
+   "https://en.wikipedia.org/wiki/Regent_Diamond",
+   "https://www.louvre.fr/en/explore/the-palace/sun-gold-and-diamonds"
   ]
  },
  {
@@ -464,7 +468,7 @@
   "artist": "Probably cut in India",
   "date": "Known in Europe from the 16th century",
   "height_m": 0.12,
-  "blurb": "A pale yellow, shield-shaped diamond of 55.23 carats with two crowns and no pavilion, passed between Valois kings, a Stuart king and the Astor family.",
+  "blurb": "A pale yellow, shield-shaped diamond of 55.23 carats with two crowns and no pavilion, passed between French kings, a Stuart king and the Astor family.",
   "facts": [
    "It is a pale yellow diamond of 55.23 carats.",
    "Its shape is unusual: two crowns back to back, with no pointed pavilion underneath, which suggests it was cut in India.",
@@ -472,12 +476,15 @@
    "Henry III of France, who was going bald, wore it on the cap he used to hide it.",
    "Henry IV borrowed it too, as security to pay for an army.",
    "It later belonged to James VI and I of England and Scotland, and much later to the Astor family.",
+   "The Astor family sold it to the Louvre in 1978.",
    "On Louis XV's crown it sat in the fleur-de-lis at the very top.",
-   "Some historians think it began as part of a larger stone lost by Charles the Bold of Burgundy at the Battle of Grandson in 1476."
+   "Some historians think it began as part of a larger stone lost by Charles the Bold of Burgundy at the Battle of Grandson in 1476.",
+   "Since the October 2025 theft, the surviving Crown Jewels are off display; the Galerie d'Apollon reopened in July 2026 without its jewel cases."
   ],
   "narration": "The Sancy is a pale yellow diamond with a strange cut: two tops back to back and no point underneath, a sign it was probably cut in India. It is named after a French diplomat who owned it, and kings kept borrowing it. Henry the Third, going bald, wore it on the cap he used to cover his head. Henry the Fourth pledged it to pay for an army. Later it passed to James the First of England, and in the twentieth century to the Astor family.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Sancy"
+   "https://en.wikipedia.org/wiki/Sancy",
+   "https://www.louvre.fr/en/explore/the-palace/sun-gold-and-diamonds"
   ]
  },
  {
@@ -487,22 +494,25 @@
   "slug": "cote-de-bretagne",
   "proc": "dragon",
   "title": "Côte-de-Bretagne Spinel",
-  "artist": "Carved into a dragon in the 18th century",
+  "artist": "Jacques Guay (recut 1749)",
   "date": "In the Crown Jewels since 1530",
   "height_m": 0.12,
-  "blurb": "A 105-carat red spinel, long believed to be a ruby, carved into the shape of a dragon. It is the oldest stone in the French Crown Jewels.",
+  "blurb": "A red spinel of about 107 carats, long believed to be a ruby, carved into the shape of a dragon. It is the oldest stone in the French Crown Jewels.",
   "facts": [
-   "It is a red spinel of about 105 carats, carved into the form of a dragon.",
+   "It is a red spinel of about 107 carats, cut down from a stone of about 206 carats and carved into the form of a dragon.",
    "For centuries, red spinels like this were called rubies; the two minerals were only told apart in the 18th and 19th centuries.",
    "It was already one of the eight main Crown Jewels when Francis I declared the jewels inalienable on 15 June 1530.",
    "Its name refers to Brittany: it came to the French crown through Anne of Brittany.",
-   "It was carved into a dragon for an insignia of the Order of the Golden Fleece made for Louis XV.",
-   "It is displayed in the Galerie d'Apollon alongside the Regent and the Sancy."
+   "In 1749 the engraver Jacques Guay carved it into a dragon for an insignia of the Order of the Golden Fleece made for Louis XV.",
+   "It was stolen with the Golden Fleece in the 1792 raid on the Garde-Meuble, recovered, and entered the Louvre in 1887.",
+   "Since the October 2025 theft, the surviving Crown Jewels are off display; the Galerie d'Apollon reopened in July 2026 without its jewel cases."
   ],
-  "narration": "This red stone is the Côte-de-Bretagne, a spinel of about one hundred and five carats, carved into a little dragon. For most of its life everyone called it a ruby. It came to the crown from the dukes of Brittany, and in 1530 it was already one of the eight great jewels that Francis the First declared could never be sold. In the 18th century it was carved into a dragon for a jewel of the Order of the Golden Fleece made for Louis the Fifteenth.",
+  "narration": "This red stone is the Côte-de-Bretagne, a spinel of about one hundred and seven carats, carved into a little dragon. For most of its life everyone called it a ruby. It came to the crown from the dukes of Brittany, and in 1530 it was already one of the eight great jewels that Francis the First declared could never be sold. In 1749 the engraver Jacques Guay carved it into a dragon for a jewel of the Order of the Golden Fleece made for Louis the Fifteenth. Since the theft of October 2025, the surviving Crown Jewels, this one included, are off display.",
   "sources": [
    "https://en.wikipedia.org/wiki/French_Crown_Jewels",
-   "https://en.wikipedia.org/wiki/C%C3%B4te_de_Bretagne"
+   "https://en.wikipedia.org/wiki/C%C3%B4te_de_Bretagne",
+   "https://collections.louvre.fr/en/ark:/53355/cl010117029",
+   "https://www.louvre.fr/en/explore/the-palace/sun-gold-and-diamonds"
   ]
  }
 ]
