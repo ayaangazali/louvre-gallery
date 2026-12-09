@@ -1481,11 +1481,11 @@
     "title": "Frieze of Archers",
     "artist": "Achaemenid Persian workshop, Palace of Darius I, Susa",
     "date": "c. 510 BC",
-    "h_m": 2.63,
+    "h_m": 4.75,
     "w_m": 3.75,
     "px": [
-      3435,
-      2410
+      2076,
+      2560
     ],
     "blurb": "Glazed siliceous-brick relief of Persian royal guardsmen from the palace of Darius I at Susa, excavated by Marcel and Jane Dieulafoy.",
     "facts": [
@@ -1500,14 +1500,15 @@
       "Neighbouring archers wear differently patterned robes, so the colours and motifs alternate down the line instead of repeating exactly.",
       "The two pairs of archers walk toward a panel inscribed in Old Persian, Elamite and Babylonian. Its missing bricks were replaced with modern ones marked by slanting strokes."
     ],
-    "commons": "https://commons.wikimedia.org/wiki/File:Archers_frieze_Louvre_AOD488.jpg",
-    "license": "Public domain (photo by Jastrow, released into the public domain)",
+    "commons": "https://commons.wikimedia.org/wiki/File:Frise_des_archers_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AOD_488.jpg",
+    "license": "Public domain (photo by Shonagon); artwork public domain",
     "narration": "Step back and let the line of archers march toward you. They stand almost life size, robed, bearded, each one gripping a tall spear with a bow slung over his shoulder. Now look closer and notice that they are not carved from stone at all. Every figure is built from small glazed bricks, moulded separately and stacked like a puzzle, so the mortar lines cut right through their faces and sleeves. Those bricks are not even clay. They are made from crushed quartz paste, fired and coated in glaze, which is why the blues and greens still glow after twenty-five centuries. They lined the palace of the Persian king Darius at Susa, in what is now Iran. Darius boasted that his builders came from every corner of his empire, and that the brick makers were Babylonians. Look down at the foot of each spear and you will see a little round knob. The Greek historian Herodotus wrote that the king's elite guards carried golden pomegranates there. One more story. The bricks were dug up in the eighteen eighties by a French couple, Marcel and Jane Dieulafoy. Jane worked the dig in men's clothes, and France gave her the Legion of Honour for it.",
     "sources": [
       "https://en.wikipedia.org/wiki/Palace_of_Darius_in_Susa",
       "https://en.wikipedia.org/wiki/Jane_Dieulafoy",
       "https://en.wikipedia.org/wiki/Immortals_(Achaemenid_Empire)",
       "https://commons.wikimedia.org/wiki/File:Archers_frieze_Louvre_AOD488.jpg",
+      "https://collections.louvre.fr/en/ark:/53355/cl010170854",
       "https://www.wikidata.org/wiki/Q35677588"
     ]
   },
@@ -7515,9 +7516,10 @@
     "h_m": 0.56,
     "w_m": 0.54,
     "px": [
-      1645,
-      1625
+      1720,
+      1670
     ],
+    "mask": true,
     "blurb": "A limestone slab in which the courtier Setib appears twice, face to face, on either side of an offering prayer.",
     "facts": [
       "It is a rectangular limestone stela with a cornice, 56 by 54 centimetres, carved in sunk relief.",
@@ -7530,7 +7532,7 @@
       "It is shown in room 635 of the Sully wing, on Level 1."
     ],
     "commons": "https://commons.wikimedia.org/wiki/File:P1060249_Louvre_st%C3%A8le_de_S%C3%A9tibi_C293_rwk.JPG",
-    "license": "CC BY 3.0 (photo by Mbzt); artwork public domain",
+    "license": "CC BY 3.0 (photo by Mbzt, modified: cropped, uneven lighting evened out and background masked); artwork public domain",
     "narration": "Two men face each other across a column of hieroglyphs, but they are the same man. Setib was a courtier, a personal servant of the king and one of his so-called sole friends, in the long reign of Pepi the Second. Compare the two: on the left he wears a short wig of curls, on the right a broader wig falling to his shoulders. Each holds a tall staff and a sceptre. Between them runs an offering prayer that calls on the gods Anubis and Onuris.",
     "sources": [
       "https://collections.louvre.fr/en/ark:/53355/cl010022798"
@@ -7734,6 +7736,611 @@
     "narration": "The kings of Akkad, in the time of Sargon, celebrated their wars in stone. This dark slab is a broken piece of one of those victory monuments. A soldier of Akkad, his hair cut short like a bowl, marches with a weapon on his shoulder and pushes two prisoners ahead of him. Both prisoners are naked. More than a thousand years later, the Elamite king Shutruk-Nahhunte carried it off to Susa. That is where it was dug up again, around the year nineteen hundred.",
     "sources": [
       "https://collections.louvre.fr/en/ark:/53355/cl010123453"
+    ]
+  },
+  {
+    "slug": "frieze-of-archers-five-archers",
+    "room": "susa",
+    "kind": "relief",
+    "title": "Frieze of Archers, Panel of Five Archers",
+    "artist": "Achaemenid Persian, reign of Darius I",
+    "date": "522–486 BC",
+    "h_m": 4.75,
+    "w_m": 3.75,
+    "px": [
+      2076,
+      2560
+    ],
+    "blurb": "Five robed guardsmen in glazed siliceous brick, the second great panel of the archer frieze from the palace of Darius I at Susa.",
+    "facts": [
+      "The panel is 4.75 metres high and 3.75 metres wide, built of moulded bricks of glazed siliceous ceramic.",
+      "Its companion, the panel of four archers flanking a trilingual inscription of Darius, has the same height and width; both stand in room 307 of the Sully wing.",
+      "Marcel Dieulafoy's mission found the bricks in the palace of Darius at Susa between 1884 and 1886.",
+      "The bricks were shipped to France aboard the cruiser Sané, together with the great column capitals from the palace.",
+      "Each archer stands about 1.46 metres tall, seventeen bricks of 8.5 centimetres each; that module equals the Persian palm, and the figures are about four-fifths life size.",
+      "Each man carries a bow on his shoulder and a tasselled quiver on his back, and holds a spear in both hands whose butt ends in a ball, read by some as a pomegranate or an apple.",
+      "They wear gold bracelets on both wrists, an earring, and a twisted band in their thick curly hair.",
+      "The alternating robe colours were chosen by Dieulafoy when the frieze was reassembled in Paris; about sixty per cent of the bricks in his reconstruction are original.",
+      "Who the archers are is still debated: Dieulafoy saw the Ten Thousand Immortals, Pierre Amiet the Persian people in arms, Jean Perrot the Susian nobility guarding the palace.",
+      "Glazed relief bricks of siliceous paste were a Mesopotamian technique, used at Susa since the Middle Elamite period."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Frise_des_archers_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AOD_487.jpg",
+    "license": "Public domain (photo by Shonagon); artwork public domain",
+    "narration": "Five guardsmen march in step across this wall, each one nearly the height of a man. They are built from small glazed bricks, moulded in relief and fired again and again, so their colours still shine after twenty-five centuries. Look at their hands. Each grips a tall spear, and at its foot sits a little ball that some have read as a pomegranate. A bow hangs on every shoulder and a tasselled quiver on every back, and gold glints at their wrists. Who were they? Some say the king's famous Immortals, others the Persian people in arms. Either way, they stood guard in the palace of Darius at Susa.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010170853",
+      "https://collections.louvre.fr/en/ark:/53355/cl010170854",
+      "https://fr.wikipedia.org/wiki/Frise_des_archers"
+    ]
+  },
+  {
+    "slug": "frieze-of-lions-walking-left",
+    "room": "susa",
+    "kind": "relief",
+    "title": "Frieze of Lions, One and a Half Lions Walking Left",
+    "artist": "Achaemenid Persian, reign of Darius I",
+    "date": "522–486 BC",
+    "h_m": 3.6,
+    "w_m": 3.68,
+    "px": [
+      2560,
+      2383
+    ],
+    "blurb": "A second panel of the lion frieze from Darius's palace at Susa: one lion and the forepart of another, striding left between bands of rosettes and palmettes.",
+    "facts": [
+      "The panel is 3.60 metres high and 3.68 metres wide, made of moulded bricks of glazed siliceous ceramic.",
+      "The Louvre describes it as one and a half lions walking to the left.",
+      "It comes from the eastern court of the palace of Darius I at Susa, excavated by Marcel Dieulafoy's mission between 1884 and 1886.",
+      "The Lion Frieze is among the best-known finds of Jane and Marcel Dieulafoy; France made Jane a knight of the Legion of Honour in 1886 for her work.",
+      "Because the original position of the lion frieze was known, it served as the model when the archer frieze was reassembled in Paris.",
+      "The glaze was fired on in a third firing; time and damp have since dulled its shine.",
+      "The brick workshops were probably close to the building site, since Susa had no stone quarries, unlike Persepolis, where the reliefs were carved in stone.",
+      "Darius's foundation charter says the men who made the baked brick were Babylonians, and the men who adorned the wall were Medes and Egyptians.",
+      "It is shown in room 308 of the Sully wing."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Frise_des_Lions,_un_lion_et_demi_passant_%C3%A0_gauche_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AOD_489_B.jpg",
+    "license": "CC0 1.0 (photo by Shonagon); artwork public domain",
+    "narration": "Here the lions are on the move. One strides across the whole panel, jaws open and tail curled high over its back, while the front half of a second lion steps into view behind it. Every part of them, from the ruff of the mane to the claws, was moulded into separate bricks and glazed before the wall went up, so the joints run straight through their bodies. Above and below, bands of rosettes, palmettes and triangles frame the parade. Beasts like these lined a courtyard of Darius at Susa, and a French couple, Marcel and Jane Dieulafoy, brought them to Paris in the eighteen eighties.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010170856",
+      "https://en.wikipedia.org/wiki/Jane_Dieulafoy",
+      "https://fr.wikipedia.org/wiki/Frise_des_archers",
+      "https://en.wikipedia.org/wiki/Palace_of_Darius_in_Susa"
+    ]
+  },
+  {
+    "slug": "moulded-brick-lion-panel",
+    "room": "susa",
+    "kind": "relief",
+    "title": "Panel with a Lion in Moulded Bricks",
+    "artist": "Achaemenid Persian, reign of Darius I",
+    "date": "522–486 BC",
+    "h_m": 1.63,
+    "w_m": 2.11,
+    "px": [
+      1262,
+      980
+    ],
+    "blurb": "An unglazed terracotta brick panel with a striding lion in relief, from the palace of Darius I at Susa.",
+    "facts": [
+      "It is 1.63 metres high and 2.11 metres wide, made of moulded bricks.",
+      "The Louvre lists it as moulded terracotta, not the glazed siliceous ceramic of the coloured friezes.",
+      "It was found at the apadana, the audience hall of Darius's palace, to the north-east of the palace.",
+      "Bricks for it came from the French missions of Marcel Dieulafoy, Jacques de Morgan and Roland de Mecquenem.",
+      "The Louvre records it as restored.",
+      "It came to the Louvre through a division of the finds after the excavations.",
+      "Darius's foundation charter for the palace says the men who made the baked brick were Babylonians.",
+      "The palace at Susa was built at the same time as Persepolis, and its apadana used the Persian column crowned by two bulls.",
+      "It is shown in room 308 of the Sully wing."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Lion_Darius_Palace_Louvre_Sb3298.jpg",
+    "license": "Public domain (photo by Jastrow, released into the public domain)",
+    "narration": "Without any glaze, this lion shows you how the palace friezes were made. Every brick was pressed into a mould, so that when the rows were stacked the raised pieces lined up into a single animal: the open jaws, the curling mane, the long ribbed flank and the heavy paws. Here the clay is bare, the colour of sand, and the mortar lines cross the body like a grid. Darius built his palace at Susa with workers drawn from every corner of his empire, and his own charter says that the brick makers were Babylonians, heirs to a long tradition of brick relief.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010177269",
+      "https://commons.wikimedia.org/wiki/File:Lion_Darius_Palace_Louvre_Sb3298.jpg",
+      "https://en.wikipedia.org/wiki/Palace_of_Darius_in_Susa"
+    ]
+  },
+  {
+    "slug": "offering-bearers-relief-susa",
+    "room": "susa",
+    "kind": "relief",
+    "title": "Offering Bearers from a Palace Staircase",
+    "artist": "Achaemenid Persian, Susa",
+    "date": "539–330 BC",
+    "h_m": 0.454,
+    "w_m": 0.545,
+    "px": [
+      2560,
+      1944
+    ],
+    "mask": true,
+    "blurb": "A limestone fragment from a staircase at Susa, carved with a servant carrying a covered vessel.",
+    "facts": [
+      "It is a limestone relief fragment, 45.4 centimetres high, 54.5 wide and 16 thick.",
+      "It decorated a stone staircase of the small palace on the part of Susa called the Donjon.",
+      "Roland de Mecquenem's mission excavated it in 1932.",
+      "The Louvre describes two offering bearers: one in a short tunic, a Mede, the other in a long robe, a Persian.",
+      "The Louvre dates it to the Achaemenid period, between 539 and 330 BC.",
+      "At Susa most walls were decorated with glazed brick, since there were no stone quarries nearby; at Persepolis the palace reliefs were carved in stone.",
+      "Darius's foundation charter says the stone-cutters who worked stone at Susa were Ionians and Sardians.",
+      "It came to the Louvre through a division of the finds after the excavation.",
+      "It is shown in room 307 of the Sully wing, in a showcase of staircase decoration with offering bearers from Susa."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Porteurs_d%27offrandes_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_SB_8835.jpg",
+    "license": "CC0 1.0 (photo by Shonagon); artwork public domain",
+    "narration": "Climb the steps of a Persian palace and you would have passed a procession like this one, carved along the side of the staircase. Only a fragment survives. The figure on the right holds a round covered pot in both hands, an offering, and his long robe falls in deep, neat pleats. The Louvre identifies him as a Persian, and the man in a short tunic beside him, now mostly broken away, as a Mede. At Susa most walls were dressed in glazed brick, because there was no stone close at hand. At Persepolis, long processions like this were carved in stone.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010181588",
+      "https://fr.wikipedia.org/wiki/Frise_des_archers",
+      "https://en.wikipedia.org/wiki/Palace_of_Darius_in_Susa"
+    ]
+  },
+  {
+    "slug": "akhethetep-chapel-desert-animals",
+    "room": "scribe",
+    "kind": "relief",
+    "title": "Herdsmen with Desert Animals, Chapel of Akhethetep",
+    "artist": "Ancient Egyptian, 5th Dynasty",
+    "date": "c. 2490–2432 BC",
+    "h_m": 0.53,
+    "w_m": 1.02,
+    "px": [
+      2560,
+      1333
+    ],
+    "blurb": "A stretch of one register of the painted tomb chapel of Akhethetep from Saqqara: herdsmen lead a long-horned antelope.",
+    "facts": [
+      "This is one stretch of the relief covering the walls of the chapel of Akhethetep's mastaba tomb; the whole chapel stands in room 333 of the Sully wing.",
+      "The chapel is limestone carved in raised relief and painted; it is 4.32 metres high, 4.83 long and 3.8 wide.",
+      "The Louvre dates it by style to the reigns of Niuserre and Djedkare Isesi, around 2490 to 2432 BC.",
+      "The register shows livestock being presented; the Louvre lists antelope, ibex and oryx in this part of the procession.",
+      "Georges Bénédite found the chapel at Saqqara in 1903, and Egypt's Antiquities Service sold it to France the same year.",
+      "Only the decorated parts of the mastaba were taken down and shipped to the Louvre.",
+      "Akhethetep was a lector priest and a priest of Heka; his son Rekhuef was chief physician of Upper and Lower Egypt.",
+      "Other scenes in the chapel show ploughing, harvest, boat jousting, hunting in the marshes, and his funerary meal with harpist, flautist and dancers.",
+      "A Louvre mission led by Christiane Ziegler excavated at Saqqara from 1991 to 2007 and found the original site of the mastaba.",
+      "A public appeal in 2016 and 2017 raised 600,700 euros, and the restoration of the chapel was completed in spring 2021."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Limestone_Bas-relief_from_Saqqara_Tomb,_5th_Dynasty,_c._2400_BC_(28296128486).jpg",
+    "license": "CC0 1.0 (photo by Gary Todd, modified: cropped, brightened and contrast enhanced); artwork public domain",
+    "narration": "This scene comes from a tomb chapel that was taken apart in Egypt and put back together in Paris. It belonged to Akhethetep, a priest who lived in the age of the pyramids. Along its walls, rows of servants bring him everything he will need for ever. Here herdsmen lead a long-horned desert antelope toward him, one man holding it by the muzzle, another walking behind with his arm outstretched. Above them runs a line of hieroglyphs. Elsewhere in the chapel his people plough, reap, fish, joust in boats and dance, all carved in fine low relief and once brightly painted.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010077681",
+      "https://fr.wikipedia.org/wiki/Mastaba_d%27Akheth%C3%A9tep",
+      "https://commons.wikimedia.org/wiki/Category:Chapel_of_the_tomb_of_Akhethotep-E_10958_(A)"
+    ]
+  },
+  {
+    "slug": "relief-with-fishing-scene",
+    "room": "scribe",
+    "kind": "relief",
+    "title": "Relief with a Fishing Scene",
+    "artist": "Ancient Egyptian, Old Kingdom",
+    "date": "5th or 6th Dynasty, c. 2545–2250 BC",
+    "h_m": 0.69,
+    "w_m": 1.57,
+    "px": [
+      2560,
+      1133
+    ],
+    "mask": true,
+    "blurb": "The painted lower part of a tomb wall: a river full of fish, hippopotamuses and a crocodile beneath the hull of a boat.",
+    "facts": [
+      "It is painted limestone in raised relief; the Louvre gives its size as 55 by 157 centimetres, and 3.5 centimetres thick.",
+      "The Louvre dates it, with a question mark, to the 5th or 6th Dynasty.",
+      "It is the lower part of a scene of fishing with a harpoon.",
+      "The water holds a crocodile, three hippopotamuses and a frog, among plants of shining pondweed.",
+      "The Louvre identifies the fish: Nile perch, tilapia, mullet, eel, mormyrid, synodontis and other catfish, electric catfish, pufferfish and citharinus.",
+      "Its colours are blue, green-black, white, red ochre and yellow ochre.",
+      "Its green pigment was among those analysed in a 2003 study of how Egyptian green was made and how it relates to Egyptian blue.",
+      "The Société des Amis du Louvre gave it to the museum in 1969.",
+      "It is shown in room 336 of the Sully wing, in the gallery devoted to the Nile."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Relief_mural_avec_sc%C3%A8ne_de_p%C3%AAche_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_26092.jpg",
+    "license": "CC0 1.0 (photo by Shonagon, modified: showcase glass joint retouched); artwork public domain",
+    "narration": "Look into the water. The artist drew the river as rows of blue zigzags, and in it swims a whole catalogue of Nile life. Specialists have named the fish one by one: Nile perch, tilapia, mullet, eels, catfish, even a pufferfish. Among them wallow hippopotamuses, and a crocodile glides along the bottom. Above, the yellow hull of a boat cuts across the scene. This was the lower part of a larger picture of fishing with a harpoon, carved on the wall of a tomb more than four thousand years ago, and its blues and greens have survived remarkably well.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010004193"
+    ]
+  },
+  {
+    "slug": "false-door-stela-of-sheshi",
+    "room": "scribe",
+    "kind": "relief",
+    "title": "False Door Stela of Sheshi",
+    "artist": "Ancient Egyptian, 6th Dynasty",
+    "date": "c. 2413–2250 BC",
+    "h_m": 1.3,
+    "w_m": 0.63,
+    "px": [
+      1219,
+      2560
+    ],
+    "mask": true,
+    "blurb": "A painted limestone false door for Sheshi, an archivist attached to the pyramid of Pepi I, with his funerary meal at its centre.",
+    "facts": [
+      "It is limestone, 1.30 metres high, 63 centimetres wide and 7.5 thick, carved in sunk relief and painted.",
+      "The central panel with his funerary meal is carved in raised relief instead.",
+      "Sheshi sits on a lion-legged chair, wearing a broad usekh collar and breathing in the scent of a perfume jar, before a table of offerings.",
+      "His titles include keeper of the archives, inspector of the keepers of the archives, and khenty-she of the pyramid of Pepi I.",
+      "Pepi I named his pyramid Men-nefer-Pepi; its short form, Mennefer, became the name of the nearby capital, Memphis in Greek.",
+      "The offering formula calls on Anubis and Osiris.",
+      "Below, four men stand in kilts with triangular fronts, each holding a staff and a kherep sceptre.",
+      "A false door was the focus of a tomb chapel: Egyptians believed it let the spirit of the dead pass between the worlds to receive offerings laid before it.",
+      "H. Goedicke saw it on the New York art market in 1955; the Louvre bought it in 1973.",
+      "It is shown in room 320 of the Sully wing, in the gallery devoted to tombs."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:St%C3%A8le_fausse-porte_de_Ch%C3%A9chi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_27133.jpg",
+    "license": "CC0 1.0 (photo by Shonagon); artwork public domain",
+    "narration": "This slab is a door that was never meant to open. It was set into the wall of a tomb chapel, and Egyptians believed the dead man's spirit could pass through it to receive the food and drink laid in front. The owner was Sheshi, a keeper of archives who served the pyramid of King Pepi the First. Find him in the square panel at the centre: he sits on a chair with lion's legs and lifts a perfume jar to his nose, before a table of offerings. Below, four men in kilts stand with staffs, and the red paint still glows in the doorway.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010005495",
+      "https://en.wikipedia.org/wiki/False_door",
+      "https://en.wikipedia.org/wiki/Pepi_I"
+    ]
+  },
+  {
+    "slug": "stela-from-the-reign-of-djer",
+    "room": "scribe",
+    "kind": "relief",
+    "title": "Stela from a Subsidiary Tomb of King Djer",
+    "artist": "Ancient Egyptian, 1st Dynasty",
+    "date": "Reign of Djer, c. 3100–2750 BC",
+    "h_m": 0.335,
+    "w_m": 0.185,
+    "px": [
+      1361,
+      2560
+    ],
+    "mask": true,
+    "blurb": "A small rough limestone stela that marked the grave of one of the people buried around the tomb of King Djer at Abydos.",
+    "facts": [
+      "It is limestone carved in raised relief, 33.5 centimetres high, 18.5 wide and 3.5 thick.",
+      "It was found at Umm el-Qaab, the royal cemetery of Abydos, among the subsidiary tombs around the tomb of King Djer.",
+      "The Louvre dates it to Djer's reign from the context of the excavation.",
+      "Its hieroglyphs give a name, read tentatively as Shemeska.",
+      "Émile Amélineau excavated it; Émile Guimet acquired it from him in 1906, and it passed from the Musée Guimet to the Louvre in 1948.",
+      "Djer was the son of Hor-Aha and the grandson of Narmer; his daughter Merneith became the wife of King Djet.",
+      "Djer's tomb at Abydos contains the remains of 318 retainers buried with him, and stelae of several individuals were found in the subsidiary tombs.",
+      "By the Middle Kingdom, Djer's tomb was revered as the tomb of the god Osiris.",
+      "It is shown in room 634 of the Sully wing, devoted to the Thinite period."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:St%C3%A8le_irr%C3%A9guli%C3%A8re_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_21703_;_MG_4204.jpg",
+    "license": "CC0 1.0 (photo by Shonagon); artwork public domain",
+    "narration": "This rough little slab is about five thousand years old. It stood over the grave of one of the many people buried around the tomb of King Djer, one of the very first pharaohs, in the royal cemetery at Abydos. Hundreds of such graves ring the king's tomb. The stone was barely shaped. Only its top was carved, with a few signs in raised relief that give the person's name, perhaps Shemeska. Then compare it with the tall stela of the Serpent King nearby. That king was Djet, who married Djer's daughter Merneith.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010005144",
+      "https://en.wikipedia.org/wiki/Djer"
+    ]
+  },
+  {
+    "slug": "ray-of-light-ruisdael",
+    "room": "north1",
+    "title": "The Ray of Light (Le Coup de soleil)",
+    "artist": "Jacob van Ruisdael",
+    "date": "c. 1660–1670",
+    "h_m": 0.83,
+    "w_m": 0.99,
+    "px": [
+      990,
+      830
+    ],
+    "blurb": "A wide Dutch panorama where a single shaft of sunlight picks out a plain, a river and a ruined castle under a vast sky.",
+    "facts": [
+      "The Louvre dates it to the 1660s, or perhaps the 1670s, the years of Ruisdael's full maturity. It is oil on canvas, 83 by 99 centimetres.",
+      "Its famous title is not Ruisdael's: it goes back to the very beginning of the nineteenth century.",
+      "The Louvre calls it exceptional for its effect of light and its panoramic breadth, which goes beyond any one real place; the Rhine valley or Gelderland have been suggested.",
+      "The small figures, including the bathers, have sometimes been given to Philips Wouwerman, as early as 1784, or to Nicolaes Berchem, or to Ruisdael himself; the scholar Seymour Slive judged all these names uncertain.",
+      "It is signed at lower left with the monogram 'J.V.R.'.",
+      "It belonged to the comte de Vaudreuil in Paris and was sold with his collection on 24–25 November 1784.",
+      "At that sale the Paris dealer A. J. Paillet bought it for King Louis XVI, so it entered the royal collection."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Jacob_Isaacksz._van_Ruisdael_-_The_Ray_of_Sunlight_-_WGA20491.jpg",
+    "license": "Public domain",
+    "narration": "Ruisdael lets the sky do most of the work here. Clouds roll over a broad, flat country, and one break in them sends a beam of sunlight across the plain, lighting a river, a bridge and a ruined castle while everything around stays in shadow. That effect gave the picture its French name, the stroke of sunlight, though the title was invented long after the painter's death. The view looks real, but it is probably a composed landscape rather than one exact place. Look for the tiny bathers and travellers: experts still argue over whether Ruisdael painted them himself. King Louis the Sixteenth bought it.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010060805",
+      "https://www.wikidata.org/wiki/Q20683330"
+    ]
+  },
+  {
+    "slug": "the-thicket-ruisdael",
+    "room": "north1",
+    "title": "The Thicket (Le Buisson)",
+    "artist": "Jacob van Ruisdael",
+    "date": "c. 1649–1650",
+    "h_m": 0.68,
+    "w_m": 0.82,
+    "px": [
+      1071,
+      900
+    ],
+    "blurb": "A sandy path climbs past a dense clump of trees in the dunes outside Haarlem; an early masterpiece by the young Ruisdael.",
+    "facts": [
+      "It is oil on canvas, 68 by 82 centimetres, and dates from about 1649–1650, in Ruisdael's first period of activity, documented from 1646.",
+      "In the distance at the left lie the plain and the town of Haarlem; the path is probably the road from Bloemendaal to Overveen.",
+      "The trees are more likely alders, common in the Dutch dunes, than oaks.",
+      "The title Le Buisson, 'The Thicket', only appears in the nineteenth century, in Théophile Thoré's writing of 1844.",
+      "Charles-François Daubigny engraved it in 1855, and it was admired by Michelet, Viardot, Ménard and Van Gogh.",
+      "It is signed at lower right 'J.V. Ruisdael', with the first three letters interlaced.",
+      "Paillet bought it in Holland in 1783 and sold it the same year to Louis XVI; it was shown when the Louvre first opened as a museum in 1793."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Jacob_Isaacksz._van_Ruisdael_-_The_Thicket_(Path_in_the_Haarlem_Dunes)_-_WGA20475.jpg",
+    "license": "Public domain",
+    "narration": "A sandy track winds up through the dunes past a dense clump of trees, and far away on the left lies the flat country around Haarlem. Ruisdael painted it when he was about twenty. Nothing dramatic happens: a couple of small figures walk the path, clouds drift, the leaves catch the light. Yet in the nineteenth century French critics fell in love with this little thicket, gave it its name and treated it almost like a living character. Its fame grew with the rise of the Barbizon landscape painters: Daubigny made an engraving of it, and Van Gogh admired it. It has hung in the Louvre since the museum first opened.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010060804",
+      "https://www.wikidata.org/wiki/Q20760413"
+    ]
+  },
+  {
+    "slug": "the-duet-ter-brugghen",
+    "room": "north1",
+    "title": "The Duet",
+    "artist": "Hendrick ter Brugghen",
+    "date": "1628",
+    "h_m": 1.065,
+    "w_m": 0.825,
+    "px": [
+      821,
+      1080
+    ],
+    "blurb": "A lutenist and a singer in fanciful theatrical costume share a song, painted in Utrecht a year before ter Brugghen's death.",
+    "facts": [
+      "It is oil on canvas, 106.5 by 82.5 centimetres.",
+      "It is signed and dated on the lute: 'H. T. Brugghen fecit 1628', with the first three letters interlaced.",
+      "The old-fashioned clothes are fanciful and point to the world of the theatre.",
+      "Besides an obvious hint of gallantry, it may also stand for Hearing, as part of a series of the Five Senses.",
+      "A weaker version, probably a studio work, once had a third figure that was painted over; it disappeared in a recent cleaning, and that picture has been on loan to a museum in Jerusalem since 1995.",
+      "It was sold at the Hôtel Drouot in Paris on 5 June 1950 and the Louvre bought it from the dealer Jean Neger in 1954.",
+      "Ter Brugghen was born in 1588 and died in Utrecht in 1629, the year after he painted it."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Hendrick_ter_Brugghen_-_Duet_-_WGA22178.jpg",
+    "license": "Public domain",
+    "narration": "A young man plays his lute, while a woman, the singer of the title, leans over his shoulder with her hand raised. Their clothes are not what anyone in Utrecht wore at the time: the puffed sleeves and feathered hats belong to the theatre. The picture may be a little scene of flirtation, or it may stand for the sense of hearing. Look closely at the body of the lute: the painter wrote his name and the date there. He died the following year, so this is one of his last works. The Louvre bought it after the Second World War.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010064868",
+      "https://www.wikidata.org/wiki/Q27768160"
+    ]
+  },
+  {
+    "slug": "bathsheba-drost",
+    "room": "north1",
+    "title": "Bathsheba Receiving David's Letter",
+    "artist": "Willem Drost",
+    "date": "1654",
+    "h_m": 1.03,
+    "w_m": 0.87,
+    "px": [
+      2096,
+      2497
+    ],
+    "blurb": "A half-length Bathsheba holds King David's letter; painted by Rembrandt's pupil in the same year as Rembrandt's own Bathsheba.",
+    "facts": [
+      "It is oil on canvas, 103 by 87 centimetres, signed and dated at lower left 'Drost F. 1654'.",
+      "The subject comes from the Bible, the Second Book of Samuel, like Rembrandt's Bathsheba in the Louvre, also dated 1654.",
+      "The whole story rests on the letter in which David invites Bathsheba to join him and betray her husband Uriah; the Bible does not mention such a letter.",
+      "Showing her alone and half-length, in the manner of Palma Vecchio, was a real innovation for this subject.",
+      "It is one of the few signed and dated works by Drost, from his Dutch period: he was probably Rembrandt's pupil in Amsterdam around 1648–1650, then worked in Venice around 1655–1659 in a very Italian style.",
+      "In 1848 it was exhibited in Paris as a Rembrandt, 'A courtesan'.",
+      "Count Louis-Alfred Caroillon de Vandeul, a great-grandson of Denis Diderot, gave it to the Louvre in 1902."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Willem_Drost_-_Batsheba_met_de_brief_van_koning_David.jpg",
+    "license": "Public domain",
+    "narration": "Bathsheba sits half undressed, looking down, with a letter in her hand. In the Bible, King David sees her bathing and sends for her, although she is married to one of his soldiers. Painters liked to add a letter to make the story readable, and here it carries the whole drama. Willem Drost was probably a pupil of Rembrandt, and in the same year his master painted his own, very different Bathsheba, which is also in the Louvre. In eighteen forty-eight this picture was even exhibited as a Rembrandt. Soon after painting it, Drost moved to Venice and changed his style completely.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010063531",
+      "https://www.wikidata.org/wiki/Q19863026"
+    ]
+  },
+  {
+    "slug": "perseus-and-andromeda-wtewael",
+    "room": "north2",
+    "title": "Perseus Rescuing Andromeda",
+    "artist": "Joachim Wtewael",
+    "date": "1611",
+    "h_m": 1.8,
+    "w_m": 1.5,
+    "px": [
+      2105,
+      2560
+    ],
+    "blurb": "Perseus swoops in on Pegasus to save Andromeda from the sea monster, in a Mannerist showpiece combining nude, landscape and still life.",
+    "facts": [
+      "It is oil on canvas, 180 by 150 centimetres, signed and dated on the rock near the chain: 'Joachim Wte Wael fecit Anno 1611'.",
+      "The story comes from Ovid's Metamorphoses: Perseus, son of Jupiter and Danaë, is about to strike the monster to which Andromeda was given, chained to a rock by the Nereids.",
+      "Here Perseus rides Pegasus, an old confusion with the hero Bellerophon already found in Boccaccio; in Ovid he arrives on winged feet.",
+      "Andromeda's parents, Cepheus and Cassiopeia, appear in the background towards the left.",
+      "The bones in the foreground are a sign of vanity and of the fate awaiting Andromeda; the shells are symbols of rebirth.",
+      "The Louvre calls it a manifesto picture, three kinds of painting in one: an academic nude, a landscape and a still life of shells and bones.",
+      "It was probably the large Andromeda recorded in 1669 in Utrecht with the painter's granddaughter's family. The Société des Amis du Louvre bought it and gave it to the museum in 1982."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Persus_and_Andromeda_by_Joachim_Wtewael.jpg",
+    "license": "Public domain",
+    "narration": "Andromeda stands chained to a rock, pale against the dark stone, while a sea monster rises from the waves. Above, Perseus plunges down on the winged horse Pegasus to save her. In the old story he actually flew on winged sandals, but painters had long confused him with another hero who rode Pegasus. Now look at the beach: Wtewael has scattered it with beautifully painted shells, and with bones that hint at the fate awaiting her. One canvas offers a heroic nude, a landscape and a still life all at once, a showpiece by an Utrecht master. Far off on the left, her parents watch.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010063414",
+      "https://www.wikidata.org/wiki/Q27557223"
+    ]
+  },
+  {
+    "slug": "venus-in-a-landscape-cranach",
+    "room": "north2",
+    "title": "Venus Standing in a Landscape",
+    "artist": "Lucas Cranach the Elder",
+    "date": "1529",
+    "h_m": 0.38,
+    "w_m": 0.25,
+    "px": [
+      1671,
+      2560
+    ],
+    "blurb": "A slender Venus in a red hat, a necklace and a transparent veil stands before a rocky landscape and a Gothic town reflected in water.",
+    "facts": [
+      "It is painted on a beech panel, 38 by 25 centimetres, and dated 1529.",
+      "Tree-ring dating by Dr Peter Klein in 1981 showed that the tree used for the panel was felled in 1522, which fits the date of 1529.",
+      "Graceful nudes alone in a refined landscape were a speciality of Cranach. This Venus, unusually, is shown without the young Cupid.",
+      "Behind her, at the foot of a rock crowned with buildings, a Gothic town in the distance at right is reflected in the water.",
+      "Cranach's mark, a winged serpent holding a ring in its mouth, is cleverly hidden among the pebbles at lower right, with the date.",
+      "It was taken in the Napoleonic 'conquest of 1806' and recorded in the Musée Napoléon inventory as 'Venus full-length in a landscape, wearing a red hat'.",
+      "The back carries the wax seal of Vivant Denon, director of the Louvre from 1802 to 1815; it was not reclaimed by the German commissioners in 1815."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d._%C3%84._072.jpg",
+    "license": "Public domain",
+    "narration": "This tiny panel holds a whole world. Venus, goddess of love, stands naked except for a wide red hat, a necklace and a veil so fine you can barely see it. Behind her rises a rocky crag with buildings, and far off a Gothic town is mirrored in a lake. Lucas Cranach made a speciality of slender nudes like this in delicate landscapes, and he often added little Cupid at her side, but not this time. Now hunt for his signature: a tiny winged snake holding a ring, almost lost among the pebbles at the bottom right. The picture came to Paris with Napoleon's armies.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010060928",
+      "https://www.wikidata.org/wiki/Q21081454"
+    ]
+  },
+  {
+    "slug": "the-silver-age-cranach",
+    "room": "north2",
+    "title": "The Silver Age",
+    "artist": "Lucas Cranach the Elder",
+    "date": "1535",
+    "h_m": 0.775,
+    "w_m": 0.525,
+    "px": [
+      1688,
+      2560
+    ],
+    "blurb": "Naked men fight with clubs while women and children look on: Cranach's puzzling picture of the age that followed the Golden Age.",
+    "facts": [
+      "It is painted on a beech panel, 77.5 by 52.5 centimetres, and is signed at lower right with Cranach's winged serpent holding a ring, and dated 1535.",
+      "Its subject is a puzzle. The most likely reading is the Silver Age described by Hesiod in Works and Days, or in a Latin adaptation by a Wittenberg poet not yet found.",
+      "In that age, after the Golden Age and before the Bronze Age, men began to fight with sticks but not yet with metal weapons.",
+      "It may be the picture sold at Christie and Manson in London on 2 March 1838 as 'a combat of male figures, witnessed by women and children, in a landscape'.",
+      "The London collector Peter Cooper offered it to the National Gallery in London in 1894 without success.",
+      "The Louvre bought it from him in 1900, as 'Combat of naked men', and inventoried it as a mythological subject.",
+      "A different Silver Age by Cranach is in the National Gallery, London."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Die_Fr%C3%BCchte_der_Eifersucht_(Das_silberne_Zeitalter),_Mus%C3%A9e_du_Louvre.jpg",
+    "license": "Public domain",
+    "narration": "In a stony clearing, naked men attack each other with clubs, while women and small children sit by and watch. What is going on? Nobody is quite sure. The best explanation is a story from the ancient Greek poet Hesiod, who described the ages of humanity: first a golden age, then a silver age when people began to quarrel and fight, though not yet with metal weapons. The Louvre thinks Cranach may have followed a Latin version of the poem by a scholar in Wittenberg. For years the picture had no proper title at all, and the Louvre first listed it simply as a fight between naked men.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010065650",
+      "https://www.wikidata.org/wiki/Q29654731"
+    ]
+  },
+  {
+    "slug": "view-of-an-interior-hoogstraten",
+    "room": "north1",
+    "title": "View of an Interior, or The Slippers (Les Pantoufles)",
+    "artist": "Samuel van Hoogstraten",
+    "date": "c. 1658",
+    "h_m": 1.03,
+    "w_m": 0.7,
+    "px": [
+      1721,
+      2560
+    ],
+    "blurb": "Three doors open one beyond another onto empty Dutch rooms, where a pair of slippers, a broom and a ring of keys hint at the people who have just left.",
+    "facts": [
+      "It is oil on canvas, 103 by 70 centimetres. The Louvre places it in the third quarter of the seventeenth century and suggests a date around 1658.",
+      "In the nineteenth century it was given a false Pieter de Hooch monogram and the date 1658, and it was sold as a de Hooch for decades.",
+      "A dog painted over it was removed in a restoration in 1933. Between 1866 and 1868 the Belgian painter Florent Willems added a little girl, who vanished again, with the false signature, by 1883.",
+      "The attribution to Samuel van Hoogstraten, a specialist in perspective and trompe-l'oeil, was proposed by Plietzsch in a letter to the Louvre in 1955 and is now unanimously accepted.",
+      "Three doors and three rooms in a row suggest a story unfolding in time as well as space. The keys, the abandoned slippers, the unused broom, the candle and the book hint at a household left untended.",
+      "The picture on the far wall is a conversation scene derived from Gerard ter Borch's so-called Paternal Admonition.",
+      "The critic Théophile Thoré lent it to an exhibition in 1866 as a de Hooch. Princess Louis de Croÿ gave it to the Louvre in 1930, as a Vermeer, and it entered the museum in 1932."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:The_slippers,_by_Samuel_van_Hoogstraten.jpg",
+    "license": "Public domain",
+    "narration": "You are standing in a Dutch house, looking through one doorway, then another, then a third. Nobody is home. A broom leans against the wall, a pair of slippers has been kicked off in the middle of the floor, and a bunch of keys hangs in a lock. On the far wall hangs a picture of a gallant courting a young woman. Samuel van Hoogstraten was a master of perspective and visual tricks, and he leaves you to work out what has been going on in these rooms. For a long time the painting carried a fake signature of Pieter de Hooch, and someone even added a dog and a little girl, later removed. It came to the Louvre as a Vermeer; only in the twentieth century did scholars give it back to Hoogstraten.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010064282",
+      "https://www.wikidata.org/wiki/Q15874406"
+    ]
+  },
+  {
+    "slug": "merry-company-leyster",
+    "room": "north1",
+    "title": "The Merry Company, or Carousing Couple (La Joyeuse Compagnie)",
+    "artist": "Judith Leyster",
+    "date": "1630",
+    "h_m": 0.68,
+    "w_m": 0.57,
+    "px": [
+      1576,
+      1856
+    ],
+    "blurb": "A laughing young man plays the fiddle while a woman pours him wine, signed and dated 1630 by the Haarlem painter Judith Leyster.",
+    "facts": [
+      "It is oil on wood, 68 by 57 centimetres, signed and dated at lower left 'J. Ly 1630'. The letters Ly are followed by a star, 'ster' in Dutch, completing her name.",
+      "The Louvre notes the strong influence of Frans Hals and of Jan Miense Molenaer, whom Leyster married in 1636.",
+      "Wine, music and love together distantly recall the Gospel parable of the Prodigal Son among the courtesans.",
+      "For more than a century it passed as a Frans Hals: it was sold in London in 1758 under his name and stayed with the Braybrooke family, still as a Hals, until the late nineteenth century.",
+      "In 1892 two London dealers went to court over the Hals attribution; Lawrie disputed it, and Wertheimer had to lower his price.",
+      "Baron Basile de Schlichting, who owned it as a Leyster by 1906, left it to the Louvre in 1914.",
+      "It hangs in the Louvre's room devoted to Frans Hals and painting in Haarlem."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Judith_Leyster_001.jpg",
+    "license": "Public domain",
+    "narration": "A young man in a big black hat grins out at us as he saws away at a fiddle, and the woman beside him, already flushed, holds up her glass and the jug. This lively pair was painted in Haarlem in 1630 by Judith Leyster. She signed it with her initials followed by a little star, a pun on her name. Her style was so close to Frans Hals that for more than a century this picture was sold as his work, and in 1892 two London art dealers even went to court over it. A baron left it to the Louvre in 1914.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010059447",
+      "https://www.wikidata.org/wiki/Q18981996"
+    ]
+  },
+  {
+    "slug": "the-fish-market-ostade",
+    "room": "north1",
+    "title": "The Fish Market (Le Marché aux poissons)",
+    "artist": "Adriaen van Ostade",
+    "date": "c. 1659",
+    "h_m": 0.415,
+    "w_m": 0.365,
+    "px": [
+      1000,
+      1136
+    ],
+    "blurb": "An old fishmonger lays out his catch on a wooden board under a market awning, with a crowd of buyers behind him.",
+    "facts": [
+      "It is oil on canvas, 41.5 by 36.5 centimetres, signed near the bottom centre 'A.v. Ostade' and dated in the 1650s, probably 1659.",
+      "The Louvre places it at the start of Adriaen van Ostade's mature period, after his early work influenced by Rembrandt.",
+      "Town markets, and fish markets above all, were a very popular theme in Dutch painting.",
+      "It was probably in the estate sale of Pieter Leendert de Neufville in Amsterdam in 1765, and it later belonged to the Amsterdam collector Jan Gildemeester, whose pictures were sold in 1800.",
+      "In 1801 the dealer Jean-Baptiste-Pierre Lebrun bought it for the Louvre, then called the Muséum, at a Paris sale of pictures imported from Holland by Paillet and Coclers.",
+      "It hangs in the Louvre's room of picturesque Dutch genre painting."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_038.jpg",
+    "license": "Public domain",
+    "narration": "An old fishmonger in a battered hat leans over his stall and lays a big silvery fish on the board, next to a row of smaller ones. Behind him, under the wooden awning, a crowd of townspeople jostle and bargain. Adriaen van Ostade of Haarlem painted it around 1659, early in his mature years. Town markets, and fish markets above all, were a very popular theme in Dutch painting. This little canvas reached the Louvre in 1801, bought for the museum at a Paris sale of paintings brought in from Holland.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010059114",
+      "https://www.wikidata.org/wiki/Q3224276"
+    ]
+  },
+  {
+    "slug": "the-three-graces-cranach",
+    "room": "north2",
+    "title": "The Three Graces (Les Trois Grâces)",
+    "artist": "Lucas Cranach the Elder",
+    "date": "1531",
+    "h_m": 0.366,
+    "w_m": 0.244,
+    "px": [
+      1715,
+      2560
+    ],
+    "blurb": "Three slender nudes in gold chains, one in a wide red hat, pose together against a black ground on a panel only 37 centimetres high.",
+    "facts": [
+      "It is painted on a small panel of copper beech, 36.6 by 24.4 centimetres.",
+      "It is one of the rare treatments of the Three Graces in Cranach the Elder's work. The Louvre reads it in a moral and Christian sense: the ancient Graces, Aglaia, Euphrosyne and Thalia, stand for generosity and love of others.",
+      "In 1908 the dealer Jacques Seligmann acquired it, through the Comte de Forceville, from the Marquis de Labriffe at the château de Neuville in Gambais, as 'attributed to Kranach'.",
+      "It was declared a National Treasure when an export licence was requested in July 2009.",
+      "The Louvre bought it in February 2011, completing the price with a public subscription launched in November 2010 that drew more than 7,000 donors besides the main sponsor, the Mazars group.",
+      "A faded old inscription in German on the back seems to give the birth and death dates of Titian, Tiziano Vecellio."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Drei_Grazien,_1531_(Mus%C3%A9e_du_Louvre).jpg",
+    "license": "Public domain",
+    "narration": "Three young women stand on a stony patch of ground against a pitch-black background. They wear nothing but gold necklaces, and the one in the middle has a huge red hat. These are the Three Graces of ancient myth, and Lucas Cranach the Elder painted them on a panel only thirty-seven centimetres high. It is one of the rare times he took on this subject. When its owners wanted to sell it abroad in 2009, France declared it a national treasure, and the Louvre raised the money to buy it partly through a public appeal: more than seven thousand people chipped in.",
+    "sources": [
+      "https://collections.louvre.fr/ark:/53355/cl010067546",
+      "https://www.wikidata.org/wiki/Q3235872"
     ]
   }
 ]

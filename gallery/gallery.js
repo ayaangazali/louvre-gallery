@@ -1106,7 +1106,7 @@ function placeStatue({ s, spec, room, obj }) {
     m.receiveShadow = true;
   });
   const plinthH = spec.plinth ?? 0.8;
-  const px = size.x + 0.5, pz = size.z + 0.5;
+  const pad = spec.pad ?? 0.5, px = size.x + pad, pz = size.z + pad;
   let top = spec.y ?? 0;
   for (let i = spec.steps ?? 0; i > 0; i--) {
     add(boxM(px + i, 0.3, pz + i), M.plinth, spec.x, top + 0.15, spec.z).castShadow = true;
@@ -1127,7 +1127,7 @@ function placeStatue({ s, spec, room, obj }) {
   }
   const blob = add(new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2), M.contact, spec.x, top + 0.004, spec.z);
   blob.scale.set(Math.min(px, size.x * 1.15), 1, Math.min(pz, size.z * 1.15));
-  obj.position.set(spec.x, top - box.min.y, spec.z);
+  obj.position.set(spec.x, top - box.min.y - (spec.sink ?? 0), spec.z);
   parent.add(obj);
   if (spec.paint) paint(obj, spec.paint);
   const st = spec.steps ?? 0;
