@@ -55,7 +55,7 @@ export const ROOMS = [
   {
     id: 'etats', name: 'Salle des États', room: '711', level: 1, x0: -27, x1: -5, z0: -126, z1: -146, y: L[1], h: 11,
     wall: '#2a3550', floor: 'parquet', sky: { w: 12, l: 12, grid: 1 }, cove: 1.8, feature: 'mona lisa',
-    hang: { N: ['cana'], W: ['pastoral', 'glove', 'mirror'], E: ['entombment', 'rabbit', 'tintoretto'], S: ['pardo', 'crowning with thorns', 'supper at emmaus'] },
+    hang: { N: ['cana'], W: ['pastoral', 'francis i, king', 'glove', ['mirror', 'allegory of marriage']], E: ['entombment', ['rabbit', 'tintoretto']], S: ['pardo', 'crowning with thorns', 'emmaus titian', 'supper at emmaus'] },
     partitions: [{ cx: -16, cz: -140, w: 7, h: 6, d: 0.7, hang: ['mona lisa'] }],
     benches: [{ x: -24.6, z: -128.6 }, { x: -7.4, z: -128.6 }, { x: -24.6, z: -143.4 }, { x: -7.4, z: -143.4 }],
   },
@@ -71,7 +71,7 @@ export const ROOMS = [
   {
     id: 'salon', name: 'Salon Carré', room: '708', level: 1, x0: -8, x1: 8, z0: -98, z1: -112, y: L[1], h: 10,
     wall: '#7d2a24', floor: 'parquet', sky: { w: 8, l: 6, grid: 1 }, cove: 1.6, gilt: true, frieze: 'carre', cimaise: true,
-    hang: { W: ['maesta', 'coronation of the virgin'], E: ['san romano'], N: ['stigmata', 'cosmas'], S: ['painted crucifix'] },
+    hang: { W: ['maesta', 'coronation of the virgin', 'young man sandro'], E: ['san romano', 'three graces'], N: ['stigmata', ['filippino', 'cosmas']], S: ['painted crucifix', 'pesellino'] },
     benches: [{ x: -4, z: -105 }, { x: 4, z: -105 }],
   },
   {
@@ -120,13 +120,13 @@ export const ROOMS = [
   {
     id: 'north1', name: 'Dutch Paintings', room: '837–844', level: 2, x0: 16, x1: 36, z0: -66, z1: -90, y: L[2], h: 8,
     wall: '#5d6467', floor: 'parquet', sky: { w: 8, l: 14, grid: 1.4 }, cove: 1.2, plain: true,
-    hang: { N: ['lacemaker', 'astronomer'], E: ['vegetable market', 'dropsical woman'], W: ['gypsy', 'lute player'], S: ['woman drinking with two men', 'bad company'] },
+    hang: { N: ['tossed in a gale', 'lacemaker', 'rhenen', 'astronomer', 'breakwater'], E: ['vegetable market', 'revelry', 'dropsical woman', 'a dessert'], W: ['gypsy', 'beresteyn', 'lute player', 'watermill'], S: [['card players', 'bad company'], 'woman drinking with two men', ['theorbo', 'soldier visiting'], 'gallant soldier'] },
     benches: [{ x: 26, z: -78 }],
   },
   {
     id: 'north2', name: 'Flemish & German Paintings', room: '800–818', level: 2, x0: 16, x1: 36, z0: -90, z1: -114, y: L[2], h: 8,
     wall: '#5d6467', floor: 'parquet', sky: { w: 8, l: 14, grid: 1.4 }, cove: 1.2, plain: true,
-    hang: { S: ['the beggars', 'charles i at the hunt', 'kermesse'], W: ['rolin', 'moneylender'], E: ['thistle', 'erasmus', 'cleves', 'ship of fools'] },
+    hang: { S: ['two of her children', 'carriage', 'kermesse', 'charles i at the hunt', 'the beggars'], W: ['omphale', 'vulcan', 'four evangelists', 'monkeys', 'king drinks'], E: ['annunciation rogier', 'rolin', 'saints james and dominic', 'moneylender', 'tax collectors', 'ship of fools'], N: ['kratzer', 'warham', ['erasmus', 'thistle'], 'cleves'] },
     benches: [{ x: 26, z: -102 }],
   },
   {
@@ -143,19 +143,19 @@ export const ROOMS = [
   {
     id: 'rembrandt', name: 'Rembrandt', room: '844–845', level: 2, x0: 48, x1: 60, z0: -62, z1: -76, y: L[2], h: 7,
     wall: '#3f4a4b', floor: 'parquet', sky: { w: 6, l: 8, grid: 1.4 }, cove: 1.2,
-    hang: { N: ['easel', 'toque'], E: ['bathsheba'], S: ['slaughtered ox', 'emmaus'] },
+    hang: { N: ['easel', 'hendrickje', ['toque', 'landscape with a castle'], 'titus'], E: ['soolmans', 'bathsheba', 'oopjen'], W: ['saint matthew', ['tobias', 'bare-headed']], S: ['slaughtered ox', ['emmaus', 'philosopher in meditation']] },
     benches: [{ x: 55, z: -69 }],
   },
   {
     id: 'latour', name: 'La Tour, Poussin & Claude', room: '825–912', level: 2, x0: 48, x1: 62, z0: -76, z1: -92, y: L[2], h: 7,
     wall: '#2f3337', floor: 'parquet', sky: { w: 6, l: 10, grid: 1.4 }, cove: 1.2,
-    hang: { N: ['seaport at sunset', 'et in arcadia'], W: ['cheat with the ace', 'peasant family in an interior'], E: ['magdalene with the smoking', 'saint joseph the carpenter'] },
+    hang: { W: ['earthly paradise', 'ruth and boaz', 'promised land', 'winter, or the flood'], E: ['cheat with the ace', 'magdalene with the smoking', 'tended by irene', 'saint joseph the carpenter'], N: ['peasant family in an interior', ['peasant meal', 'the cart louis']], S: [['seaport at sunset', 'cleopatra'], ['et in arcadia', 'self-portrait nicolas poussin']] },
     benches: [{ x: 56, z: -84 }],
   },
   {
     id: 'rococo', name: 'French Painting · Watteau to Corot', room: '917–952', level: 2, x0: 48, x1: 66, z0: -92, z1: -114, y: L[2], h: 8,
     wall: '#7f9184', floor: 'parquet', sky: { w: 8, l: 12, grid: 1.4 }, cove: 1.2,
-    hang: { N: ['the ray', 'the bolt'], W: ['pilgrimage to cythera', 'pierrot', 'village bride'], E: ['valpincon', 'turkish bath'], S: ['monsieur bertin', 'mortefontaine'] },
+    hang: { N: ['the ray', 'the bolt', 'the bathers jean-honore', 'saint-non'], W: ['pilgrimage to cythera', 'pierrot', 'village bride', ['saying grace', 'pourvoyeuse'], 'spinning top', 'diana leaving', 'breakfast francois'], E: ['daughter julie', 'valpincon', 'turkish bath', 'two sisters', 'green waistcoat', 'jewish wedding'], S: ['monsieur bertin', 'derby', 'woman with a pearl', 'chartres', 'mortefontaine'] },
     benches: [{ x: 57, z: -101 }, { x: 57, z: -106 }],
   },
   {
@@ -163,7 +163,8 @@ export const ROOMS = [
     wall: '#e8dcc6', floor: 'lime', stone: true, vault: 3, bays: [-48, -56], windows: true, border: 'greyMarble',
     statues: [
       { k: 'psyche', x: 0, z: -46, rot: 0 },
-      { k: 'dying slave', x: 0, z: -58, rot: 0 },
+      { k: 'dying slave', x: -2.6, z: -58, rot: 0 },
+      { k: 'rebellious slave', x: 2.6, z: -58, rot: 0, spot: 0 },
     ],
     benches: [{ x: -4.5, z: -52 }, { x: 4.5, z: -52 }],
   },
@@ -183,7 +184,8 @@ export const ROOMS = [
     statues: [
       { k: 'diana', x: -37, z: -64, rot: 0 },
       { k: 'gladiator', x: -37, z: -76, rot: Math.PI / 2 },
-      { k: 'hermaphrod', x: -37, z: -88, rot: Math.PI / 2 },
+      { k: 'hermaphrod', x: -37, z: -88, rot: Math.PI / 2, plinth: 0 },
+      { k: 'silenus', x: -43.2, z: -70, rot: Math.PI / 2, spot: 0 },
     ],
     benches: [{ x: -42, z: -82 }, { x: -32, z: -82 }],
   },
@@ -203,13 +205,15 @@ export const ROOMS = [
     hang: { S: ['passing lion'], E: ['ur-nanshe'] },
     steles: [
       { k: 'naram', x: 17.6, z: -100, rot: Math.PI / 2, outline: [[0.2, 0.03], [0.05, 0.1], [0, 0.2], [0, 0.4], [0.05, 0.5], [0.15, 0.575], [0.25, 0.675], [0.3, 0.75], [0.3, 0.85], [0.4, 0.925], [0.55, 1], [0.65, 1], [0.75, 0.925], [0.8, 0.85], [0.85, 0.75], [0.9, 0.675], [0.95, 0.575], [0.95, 0.5], [1, 0.2], [0.95, 0.1], [0.9, 0.03]] },
-      { k: 'stele of the vultures', x: 21.8, z: -109.2, rot: 0, t: 0.14, color: '#b7ab95', spot: 0 },
+      { k: 'stele of the vultures', x: 21.8, z: -112.75, rot: 0, t: 0.14, color: '#b7ab95', spot: 0 },
       { k: 'mesha', x: 30.2, z: -109.2, rot: 0, outline: arch(0.1), color: '#2b2927', spot: 0 },
       { k: 'baal with', x: 17.6, z: -107, rot: Math.PI / 2, outline: arch(0.06), color: '#cdbfa4', spot: 0 },
     ],
     statues: [
       { k: 'hammurabi', x: 26, z: -102, rot: 0, plinth: 0.2, mat: 'basalt' },
       { k: 'gudea', x: 31.5, z: -95.5, rot: -Math.PI / 2, plinth: 1.1, mat: 'diorite', glass: true, frame: 'steel', plinthMat: 'basalt' },
+      { k: 'cylinder seals', x: 21, z: -96, rot: Math.PI / 2, plinth: 0.9, glass: true, frame: 'steel', keep: true, spot: 0 },
+      { k: 'clay tablets', x: 31.5, z: -106, rot: -Math.PI / 2, plinth: 0.9, glass: true, frame: 'steel', keep: true, spot: 0 },
     ],
   },
   {
@@ -227,6 +231,10 @@ export const ROOMS = [
       { k: 'marly', x: 50.75, z: -110.7, y: 2.4, rot: 0, plinth: 1.2, pedestal: true, mirror: true, spot: 0 },
       { k: 'fame riding', x: 40.5, z: -96.5, rot: 0, plinth: 1.2, pedestal: true, spot: 0 },
       { k: 'mercury riding', x: 49.5, z: -96.5, rot: 0, plinth: 1.2, pedestal: true, spot: 0 },
+      { k: 'diane', x: 38.4, z: -92.1, rot: 2.45, plinth: 0.8, pedestal: true, spot: 0 },
+      { k: 'resting hunter', x: 51.6, z: -92.1, rot: -2.45, plinth: 0.8, pedestal: true, spot: 0 },
+      { k: 'neptune', x: 39.2, z: -106, y: 1.2, rot: 0, plinth: 0.3, spot: 0 },
+      { k: 'amphitrite', x: 50.8, z: -106, y: 1.2, rot: 0, plinth: 0.3, spot: 0 },
     ],
   },
   { id: 'lift0', name: 'Rotonde · Lifts', level: 0, x0: 10, x1: 16, z0: -66, z1: -98, y: L[0], h: 7, wall: '#d8cdb9', floor: 'lime', flat: true, benches: [{ x: 11.5, z: -78 }] },
@@ -251,7 +259,10 @@ export const ROOMS = [
   {
     id: 'sphinx', name: 'Crypt of the Sphinx', room: '338', level: -2, x0: 47, x1: 56, z0: 6, z1: -14, y: L['-2'], h: 4.4,
     wall: '#cdbf9f', floor: 'lime', stone: true, vault: 2, vaultMat: 'ashlarVault', bays: [-4],
-    statues: [{ k: 'sphinx of tanis', x: 51.5, z: -4, rot: Math.PI, plinth: 0.35, mat: 'granite' }],
+    statues: [
+      { k: 'sphinx of tanis', x: 51.5, z: -4, rot: Math.PI, plinth: 0.35, mat: 'granite' },
+      { k: 'stone vessels', x: 49.3, z: 5, rot: Math.PI, plinth: 0.9, glass: true, frame: 'steel', keep: true, spot: 0 },
+    ],
     hang: { W: ['akhenaten as a sphinx'] },
     steles: [
       { k: 'banishment', x: 49.4, z: -11.6, rot: 0, outline: arch(0.16), color: '#3a3734', spot: 0 },
@@ -263,7 +274,11 @@ export const ROOMS = [
     id: 'funerary', name: 'Egypt · Funerary Rites', room: '319 · 183', level: -2, x0: 56, x1: 66, z0: 6, z1: -8, y: L['-2'], h: 5,
     wall: '#5e5246', floor: 'lime', flat: true, modern: true, bare: true, slab: true, cans: 2.4, ceil: '#5a5048',
     hang: { N: ['nebqed'], E: ['europeenne', 'taperet', 'bearded man', 'harper djedkhonsu'], W: ['seti i'], S: ['papyrus thicket', 'tomb of unsu', 'funeral lamentation'] },
-    statues: [{ k: 'ramesses iii', x: 61, z: -1.5, rot: 0, plinth: 0, keep: true, spot: 120 }],
+    statues: [
+      { k: 'ramesses iii', x: 61, z: -1.5, rot: 0, plinth: 0, keep: true, spot: 120 },
+      { k: 'canopic', x: 64.2, z: -1.5, rot: -Math.PI / 2, plinth: 0.9, glass: true, frame: 'steel', keep: true, spot: 0 },
+      { k: 'ushabti', x: 58.3, z: -1.5, rot: Math.PI / 2, plinth: 0.9, glass: true, frame: 'steel', keep: true, spot: 0 },
+    ],
   },
   {
     id: 'hall', name: 'Hall Napoléon', room: 'Under the Pyramid', level: -2, x0: -15, x1: 15, z0: 15, z1: -15, y: L['-2'], h: 9,
@@ -342,7 +357,7 @@ export const DETAILS = [
   { kind: 'capital', room: 'susa', x: 44.5, z: -78, rot: 0 },
   { kind: 'chair', room: 'khorsabad', x: 16.6, z: -68.4, rot: Math.PI / 2 },
   { kind: 'chair', room: 'hammurabi', x: 35.4, z: -112.6, rot: -Math.PI / 2 },
-  { kind: 'chair', room: 'marly', x: 36.6, z: -92.4, rot: Math.PI / 2 },
+  { kind: 'chair', room: 'marly', x: 36.6, z: -100.5, rot: Math.PI / 2 },
   ...[['genie', 21.8, 2.35, 3.3], ['cedar1', 24.225, 2.3, 2.9], ['cedar2', 27.255, 3.56, 2.9], ['blessing', 30.255, 2.24, 3.3]].map(([src, x, w, h]) => ({ kind: 'relief', room: 'khorsabad', src, x, z: -66.16, w, h, rot: Math.PI })),
   ...[['servants', -76.9, 3.21, 2.5], ['warrior', -80.6, 1.32, 3.3], ['civil', -84.6, 2.44, 3.3]].map(([src, z, w, h]) => ({ kind: 'relief', room: 'khorsabad', src, x: 16.16, z, w, h, rot: Math.PI / 2 })),
   ...[[-70.2, false], [-85.8, true]].map(([z, flip]) => ({ kind: 'relief', room: 'khorsabad', src: 'hero', x: 35.79, z, w: 2.18, h: 5.5, t: 0.4, rot: -Math.PI / 2, flip })),
@@ -353,6 +368,9 @@ export const DETAILS = [
   ...[['lift0', 'Niveau 0 · Richelieu', 'Antiquités orientales · Cour Khorsabad'], ['lift1', 'Niveau 1 · Denon', 'Galerie d’Apollon · Peintures italiennes'], ['lift2', 'Niveau 2 · Richelieu', 'Peintures : Europe du Nord · France']].map(([room, a, b]) => ({ kind: 'plan', room, x: 10.03, z: -84, y: 1.6, rot: Math.PI / 2, w: 1.2, h: 1.8, lines: [a, b] })),
   { kind: 'medallion', room: 'lift1', src: 'icarus', x: 13, z: -69.5, r: 1.9 },
   { kind: 'chair', room: 'funerary', x: 65.4, z: 5.2, rot: -Math.PI / 2 },
+  { kind: 'wallSign', room: 'moat', x: 17.4, z: 5.97, y: 1.8, rot: Math.PI, w: 1.5, h: 1.0, lines: ['The fortress of Philip II', 'Built to reinforce the city wall', 'Philip began around Paris in 1190.', 'Nearly square, 78 m by 72 m, with', 'a 10 m moat fed from the Seine', 'and ten towers on its walls.'] },
+  { kind: 'wallSign', room: 'moat', x: 44.6, z: 5.97, y: 1.8, rot: Math.PI, w: 1.5, h: 1.0, lines: ['The Grosse Tour', 'The round keep, built about 1200,', 'was 15.6 m across and 30 m tall,', 'with walls 4.25 m thick at the base,', 'in a dry ditch 9 m wide and 6 m deep.', 'Francis I had it pulled down in 1528;', 'its base was cleared for the Pyramid.'] },
+  { kind: 'wallSign', room: 'sphinx', x: 55.97, z: -8.4, y: 1.7, rot: -Math.PI / 2, w: 1.4, h: 1.0, lines: ['The Crypt of the Sphinx', 'Pink granite, found at Tanis, capital', 'of the 21st and 22nd Dynasties.', 'Bought in 1826 with Henry Salt’s', 'collection, a purchase led by Champollion.', 'Here since the mid-1930s, in a crypt', 'built by architect Albert Ferran.'] },
   { kind: 'archWindow', room: 'apollon', x: 15.25, z: -23, y: 1.0, w: 2.4, h: 4.6, rot: Math.PI },
   ...[-28.5, -39.1, -49.9].map((z) => ({ kind: 'showcase', room: 'apollon', x: 20.175, z, rot: -Math.PI / 2, w: 2, d: 0.65, h: 2.3, base: 0.6, back: true, shelves: [1.0, 1.45, 1.9], fill: ['lapis', 'agate', 'jade', 'sardonyx'], size: 0.26 })),
   ...[[20.75, -52.5, Math.PI / 2], [20.75, -64.3, Math.PI / 2], [25, -48.25, Math.PI]].map(([x, z, rot]) => ({ kind: 'showcase', room: 'scribe', x, z, rot, w: 3, d: 0.5, h: 2.2, base: 0.5, back: true, frame: 'steel', shelves: [0.5, 1.15], per: 4, fill: ['clay', 'lime', 'ochre'], size: 0.24 })),
@@ -369,7 +387,7 @@ export const HALL = {
   signs: [
     { x: 0, z: -12.5, h: 4.4, w: 5, rot: 0, lines: ['DENON  ↑', 'Mona Lisa · Winged Victory · Italian paintings'] },
     { x: 12.5, z: 0, h: 4.4, w: 5, rot: -Math.PI / 2, lines: ['SULLY  →', 'Medieval Louvre · Sphinx · Egypt'] },
-    { x: 0, z: 12.5, h: 4.4, w: 5, rot: Math.PI, lines: ['RICHELIEU', 'Northern paintings · via lifts, Level 2'] },
+    { x: 0, z: 12.5, h: 4.4, w: 5, rot: Math.PI, lines: ['RICHELIEU', 'Northern & French paintings · via lifts, Level 2'] },
   ],
 };
 

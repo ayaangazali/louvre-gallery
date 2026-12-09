@@ -6,11 +6,11 @@
   "date": "c. 150–125 BC",
   "height_m": 2.02,
   "includes_base": true,
-  "tris": 300000,
-  "source_url": "https://zenodo.org/records/21679221",
-  "author": "Scan The World (MyMiniFactory), via Europeana/Zenodo ScanTheWorld dataset",
-  "license": "CC BY-NC-SA 4.0",
-  "blurb": "A Parian-marble Aphrodite whose missing arms have made her the most recognisable statue of antiquity.",
+  "tris": 149994,
+  "source_url": "https://api.smk.dk/api/v1/art/?object_number=KAS434",
+  "author": "Statens Museum for Kunst (SMK), Royal Cast Collection, plaster cast KAS434",
+  "license": "Public domain (SMK open data)",
+  "blurb": "A Parian-marble Aphrodite whose missing arms have made her the most recognisable statue of antiquity; this is a scan of SMK's plaster cast of the Louvre marble.",
   "facts": [
    "She was found on 8 April 1820 by a farmer on the island of Milos, then part of the Ottoman Empire, while French sailor Olivier Voutier watched and urged him to keep digging.",
    "She is carved from two blocks of Parian marble joined at the hips; the seam is hidden in the folds of the drapery.",
@@ -183,13 +183,13 @@
   "title": "Sleeping Hermaphroditus",
   "artist": "Unknown Roman sculptor (mattress by Gian Lorenzo Bernini)",
   "date": "2nd century AD (mattress 1620)",
-  "height_m": 0.44,
-  "length_m": 1.69,
+  "height_m": 0.465,
+  "length_m": 1.735,
   "includes_base": true,
-  "tris": 299999,
-  "source_url": "https://zenodo.org/records/21691621",
-  "author": "Scan The World (MyMiniFactory), via Europeana/Zenodo ScanTheWorld dataset",
-  "license": "CC BY-NC-SA 4.0",
+  "tris": 149999,
+  "source_url": "https://zenodo.org/records/10387368",
+  "author": "jmch (Sketchfab), photogrammetry of the marble and its pedestal in the Louvre, via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
   "blurb": "A Roman copy of a Hellenistic figure that reads as a sleeping woman from behind and reveals itself only from the other side.",
   "facts": [
    "The figure was unearthed in Rome in 1618, in the grounds of Santa Maria della Vittoria near the Baths of Diocletian, and presented to Cardinal Scipione Borghese.",
@@ -622,6 +622,306 @@
   "sources": [
    "https://api-www.louvre.fr/sites/default/files/2022-06/TRANSCRIPTION-podcast-les-enquetes-du-louvre-le-casque-de-charles-vi.pdf",
    "https://www.louvre.fr/louvreplus/audio-le-casque-de-charles-vi"
+  ]
+ },
+ {
+  "slug": "amphitrite",
+  "title": "Amphitrite",
+  "artist": "Antoine Coysevox",
+  "date": "1703–1705",
+  "height_m": 1.81,
+  "includes_base": true,
+  "tris": 149999,
+  "source_url": "https://zenodo.org/records/10326542",
+  "author": "Benjamin Bardou (Sketchfab: meryon), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "The sea goddess Amphitrite, seated with a child at her side: Coysevox's image of the calm sea, carved for the great cascade at Marly.",
+  "facts": [
+   "Antoine Coysevox carved her in marble between 1703 and 1705. The Louvre gives her as 1.81 metres high, 1.52 metres wide and 1.11 metres deep.",
+   "In 1698 Jules Hardouin-Mansart, superintendent of the King's Buildings, ordered four groups for the Rivière, the great water staircase in the park of Marly: Amphitrite, Neptune, the Seine and the Marne.",
+   "Plaster casts of the models were set up on the planned sites in 1699, before the marbles were carved.",
+   "She is the pendant of Coysevox's Neptune: she stands for the calm sea, he for the raging sea.",
+   "Work on the marble only began once Coysevox had finished Mercury and Fame on their winged horses. He received his final payment on 18 April 1712.",
+   "After the Revolution she went to Paris, then to Brest, where from 1801 she decorated the Caffarelli fountain.",
+   "During the Second World War she was sheltered at the Château de Kerjean in Brittany. She reached the Louvre on 27 September 1966."
+  ],
+  "narration": "This is Amphitrite, queen of the sea and wife of Neptune. Antoine Coysevox carved her for the Rivière at Marly, a long cascade of water in Louis the Fourteenth's park. She was one of four groups at its foot, and her partner Neptune sits nearby. He is the stormy sea, all muscle and movement. She is the calm sea, relaxed and at ease. After the Revolution she travelled a long way: to Paris, then to the port of Brest in Brittany, where she stood on a public fountain for more than a century. She only came to the Louvre in 1966.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010094810",
+   "https://fr.wikipedia.org/wiki/Amphitrite_(sculpture)",
+   "https://zenodo.org/records/10326542"
+  ]
+ },
+ {
+  "slug": "neptune",
+  "title": "Neptune",
+  "artist": "Antoine Coysevox",
+  "date": "1703–1705",
+  "height_m": 1.855,
+  "includes_base": true,
+  "tris": 149990,
+  "source_url": "https://zenodo.org/records/10243373",
+  "author": "Benjamin Bardou (Sketchfab: meryon), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "The sea god brandishing his trident astride a sea horse: Coysevox's raging sea, pendant to his calm Amphitrite.",
+  "facts": [
+   "It is one of the four groups ordered in 1698 by Jules Hardouin-Mansart for the Rivière, the water staircase in the park of Marly, with Amphitrite, the Seine and the Marne.",
+   "Look on the rock under the sea horse's right front leg: Coysevox signed and dated it 'A. COYZEVOX F. 1705'.",
+   "The Louvre gives it as 1.855 metres high, 1.77 metres wide and 1.11 metres deep.",
+   "From 1801 it stood on the Neptune fountain on the Cours Dajot in Brest.",
+   "It was listed as a historic monument on 15 May 1909.",
+   "It was sheltered at the Château de Kerjean from 1940 to 1953 and arrived at the Louvre on 27 September 1966."
+  ],
+  "narration": "Neptune, god of the sea, rides a sea horse with his trident in his hands. Coysevox made him as the pendant of the calm Amphitrite, so here the sea is in a storm. Look on the rock under the horse's right front leg for the sculptor's signature and the date, seventeen oh five. Like Amphitrite, Neptune spent most of the nineteenth and twentieth centuries on a fountain in the port of Brest, before coming to the Louvre in 1966.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010094811",
+   "https://fr.wikipedia.org/wiki/Amphitrite_(sculpture)",
+   "https://zenodo.org/records/10243373"
+  ]
+ },
+ {
+  "slug": "resting-hunter",
+  "title": "Resting Hunter (Chasseur au repos)",
+  "artist": "Nicolas Coustou",
+  "date": "1707–1710",
+  "height_m": 1.77,
+  "includes_base": true,
+  "tris": 150000,
+  "source_url": "https://zenodo.org/records/10347810",
+  "author": "Benjamin Bardou (Sketchfab: meryon), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "A young hunter resting on a tree stump with his hound, also called Adonis resting from the hunt, carved for the park of Marly.",
+  "facts": [
+   "Nicolas Coustou carved it in marble between 1707 and 1710. It is 1.77 metres high.",
+   "It is also known as 'Adonis resting from the hunt'.",
+   "The King's Buildings ordered it in 1707, with Coustou's Nymph of the Hunt and Nymph with a Dove and three statues by Coysevox, for the Demi-Lune du Fer-à-Cheval at the lower end of the Rivière at Marly.",
+   "The plaster models were made in 1707; Coustou was paid in instalments from 4 March 1708 to 1 August 1710, and in full in 1716.",
+   "In 1716–1717 it was moved to the terrace of the Tuileries Palace in Paris. It entered the Louvre on 28 September 1870.",
+   "On the back of the plinth Coustou signed it 'NICOLAUS COUSTOU LGD FECIT 1710'. He was born in Lyon in 1658 and died in Paris in 1733."
+  ],
+  "narration": "A young hunter has stopped to rest. He sits on a tree stump with a staff in his hand, while his hound waits beside him. He is also called Adonis resting from the hunt. Nicolas Coustou carved him for the gardens at Marly, as one of a set of six statues, with nymphs, a faun and a Flora, around the foot of the great water staircase. In 1716 he moved to the terrace of the Tuileries Palace in Paris, and he stayed outdoors until he came inside the Louvre in 1870. Walk round to the back of the plinth to find the sculptor's Latin signature and the date, seventeen ten.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010091987",
+   "https://fr.wikipedia.org/wiki/Nicolas_Coustou",
+   "https://www.wikidata.org/wiki/Q87457758",
+   "https://zenodo.org/records/10347810"
+  ]
+ },
+ {
+  "slug": "diane-flamen",
+  "title": "Diane",
+  "artist": "Anselme Flamen",
+  "date": "1694",
+  "height_m": 1.8,
+  "includes_base": true,
+  "tris": 30766,
+  "source_url": "https://zenodo.org/records/10367601",
+  "author": "Benjamin Bardou (Sketchfab: meryon), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "Diana, goddess of the hunt, holding an arrow as her hound leaps up at her: the centrepiece of the Fountain of Diana at Marly.",
+  "facts": [
+   "The King's Buildings ordered the statue in 1693. It was paid for and set up in the spring of 1694 in the centre of the Fountain of Diana in the park of Marly.",
+   "It is 1.8 metres high, carved in marble by Anselme Flamen, a sculptor born in Saint-Omer in 1647 who died in Paris in 1717.",
+   "On the back of the tree trunk he carved: 'FAICT PAR / ANSELME FLAMEN / NATIF DE St OMER', made by Anselme Flamen, native of Saint-Omer.",
+   "It was seized during the Revolution and inventoried at Marly on 1 December 1793.",
+   "It later passed through private hands, including the collections of Georges Hoentschel and Jacques Seligmann.",
+   "The French state pre-empted it at auction in Paris on 3 June 1970."
+  ],
+  "narration": "Diana, the goddess of the hunt, has an arrow in her hand, and her hound jumps up beside her. Anselme Flamen carved her for a fountain named after her in the park of Marly, and she was put in place in the spring of 1694. After the Revolution she changed hands many times and ended up in private collections, until the French state bought her at an auction in 1970. Walk around behind her: on the tree trunk the sculptor proudly carved his name and his home town, Saint-Omer.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010094785",
+   "https://fr.wikipedia.org/wiki/Anselme_Flamen",
+   "https://zenodo.org/records/10367601"
+  ]
+ },
+ {
+  "slug": "rebellious-slave",
+  "title": "Rebellious Slave",
+  "artist": "Michelangelo Buonarroti",
+  "date": "1513–1515",
+  "height_m": 2.15,
+  "includes_base": true,
+  "tris": 150000,
+  "source_url": "https://api.smk.dk/api/v1/art/?object_number=KAS86",
+  "author": "Statens Museum for Kunst (SMK), Royal Cast Collection, plaster cast KAS86",
+  "license": "Public domain (SMK open data)",
+  "blurb": "A captive twisting against the bonds that tie his arms behind his back; this is a scan of SMK's plaster cast of the Louvre marble.",
+  "facts": [
+   "Pope Julius the Second commissioned it in 1505 for his tomb in St Peter's. Michelangelo carved it in Rome between 1513 and 1515 for the base of the monument.",
+   "It is 2.15 metres high. A letter describes 'a figure of marble, standing four cubits high, which has its hands behind its back'.",
+   "The figure was left out of the final, smaller tomb. In 1546 Michelangelo gave it and the Dying Slave to his friend Roberto Strozzi, who offered them to the King of France.",
+   "Before 1550 King Henri the Second gave them to Constable Anne de Montmorency, who set them in niches on the façade of his château at Écouen.",
+   "On 30 October 1632 Henri the Second de Montmorency gave them to Cardinal Richelieu, who placed them in two niches on the façade of his château in Poitou.",
+   "Seized in 1792 from the Richelieu family as the property of émigrés, they were reserved for the nation and moved to the Louvre on 28 August 1794.",
+   "They were only called 'slaves' in the nineteenth century. Vasari saw them as the provinces ruled by Julius the Second; Condivi as the arts left captive by his death."
+  ],
+  "narration": "Compare him with the Dying Slave beside him. That figure gives way and sinks into sleep. This one fights. His hands are bound behind his back, and he twists his body and his head as he tries to break free. Michelangelo carved both for the tomb of Pope Julius the Second, but the design was cut down again and again, and the two captives were left out. They travelled to France as a gift, stood for two centuries in the niches of the châteaux of Écouen and Richelieu, and reached the Louvre in seventeen ninety four. Nobody knows for sure what these figures mean: the provinces conquered by the pope, perhaps, or the arts left prisoner when he died.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010091871",
+   "https://en.wikipedia.org/wiki/Rebellious_Slave",
+   "https://api.smk.dk/api/v1/art/?object_number=KAS86"
+  ]
+ },
+ {
+  "slug": "silenus-with-infant-dionysus",
+  "title": "Silenus Carrying the Infant Dionysus",
+  "artist": "Unknown Roman sculptor, after a Greek original",
+  "date": "1st–2nd century AD (original c. 300 BC)",
+  "height_m": 1.98,
+  "includes_base": true,
+  "tris": 150000,
+  "source_url": "https://api.smk.dk/api/v1/art/?object_number=KAS350",
+  "author": "Statens Museum for Kunst (SMK), Royal Cast Collection, plaster cast KAS350",
+  "license": "Public domain (SMK open data)",
+  "blurb": "Bearded Silenus, crowned with ivy, holds the infant Dionysus against his chest; this is a scan of SMK's plaster cast of the Louvre marble.",
+  "facts": [
+   "The Louvre dates the marble to the Roman imperial period, the first or second century after Christ. It was made in Rome.",
+   "It copies a Greek Hellenistic composition of about 300 before Christ.",
+   "Silenus wears a crown of ivy leaves and berries and an animal skin, and leans on a tree trunk as he holds the child.",
+   "It was found in the sixteenth century in the Gardens of Sallust in Rome. Notes made by Flaminio Vacca in 1594 say it was found together with the Borghese Vase.",
+   "It belonged to the Borghese family until France bought their antiquities in 1807.",
+   "It stands 198 centimetres high. It has been heavily restored: the child's head, arms and lower legs and Silenus's hands are modern.",
+   "Copenhagen has a plaster cast of the group, scanned for this gallery, and a bronze copy in Ørsted Park."
+  ],
+  "narration": "Bearded Silenus, crowned with ivy and wearing an animal skin, leans on a tree trunk and holds a little boy against his chest. The child is Dionysus, the god the Romans called Bacchus. The composition goes back to a Greek sculpture of about three hundred before Christ; this marble is a Roman copy. It was dug up in Rome in the sixteenth century in the old Gardens of Sallust, reportedly together with the great Borghese Vase, and it entered the Louvre with the Borghese collection, bought by France in 1807. Look closely at the baby: much of him, including his head, was carved by restorers, not by the ancient sculptor.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010279218",
+   "https://api.smk.dk/api/v1/art/?object_number=KAS350",
+   "https://en.wikipedia.org/wiki/Borghese_Vase"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as a simplified group (not a scan, not copies of particular Louvre objects)",
+  "license": "Original model",
+  "slug": "canopic-jars",
+  "proc": "canopic",
+  "title": "Canopic Jars",
+  "artist": "Ancient Egyptian",
+  "date": "Old Kingdom to Ptolemaic period",
+  "height_m": 0.35,
+  "blurb": "Four jars for the organs removed during mummification, their lids carved as the four sons of Horus: baboon, jackal, human and falcon.",
+  "facts": [
+   "During mummification the lungs, liver, stomach and intestines were removed; each was salted in natron and placed in its own jar.",
+   "The heart was left in the body, because the Egyptians believed it was the seat of the soul. No jar was made for it.",
+   "The name is a mistake by early Egyptologists, who linked the jars to Canopus, the helmsman of Menelaus in the Trojan legend.",
+   "Jars were used from the Old Kingdom until the Late and Ptolemaic periods; after that the organs were simply wrapped and placed with the body.",
+   "Lids in the shape of human heads became common in the First Intermediate Period; animal heads became the familiar style in the New Kingdom.",
+   "From the 19th Dynasty each lid showed one of the four sons of Horus: Hapi the baboon for the lungs, Duamutef the jackal for the stomach, Imseti the human for the liver and Qebehsenuef the falcon for the intestines.",
+   "Jars range from about 14 to 50 cm high. Fine New Kingdom sets were carved from alabaster or aragonite; others were of limestone, wood, faience or clay.",
+   "From the Third Intermediate Period, better embalming meant the organs stayed in the body, and solid dummy jars stood in for real ones.",
+   "The jars in this case are a simplified model of the type, not copies of particular Louvre objects."
+  ],
+  "narration": "These four jars held the organs that the embalmers took out of the body: the lungs, the liver, the stomach and the intestines, each one salted and sealed in its own jar. The heart stayed inside, because it was the seat of the soul. Look at the lids. From the New Kingdom on they show the four sons of Horus, each guarding one organ: Hapi the baboon, Duamutef the jackal, Imseti with a human face, and Qebehsenuef the falcon. The name canopic is a mistake: early scholars connected the jars with Canopus, a helmsman in the story of Troy.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Canopic_jar"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as a simplified group (not a scan, not copies of particular Louvre objects)",
+  "license": "Original model",
+  "slug": "ushabti-figurines",
+  "proc": "ushabtis",
+  "title": "Ushabti Figurines",
+  "artist": "Ancient Egyptian",
+  "date": "11th Dynasty to Ptolemaic period",
+  "height_m": 0.27,
+  "blurb": "Rows of small glazed servant figures, buried with the dead to do their field work in the afterlife.",
+  "facts": [
+   "Ushabtis were placed in tombs to work for the dead in the afterlife: to plough the fields, fill the channels with water and carry sand.",
+   "Many hold a hoe on the shoulder and carry a basket on the back, and their legs are inscribed with hieroglyphs.",
+   "The inscription is often Chapter 6 of the Book of the Dead, in which the figure answers the call to work: 'I will do it, verily I am here when thou callest'.",
+   "The spell first appears as spell 472 of the Coffin Texts, and small figurines of this kind were buried from the reign of Mentuhotep II of the 11th Dynasty.",
+   "From the 21st Dynasty they became very numerous: a tomb could hold several hundred, and King Taharqa had more than a thousand.",
+   "Some tombs had overseer figures holding a whip, each in charge of a gang of ten.",
+   "Most are mummiform. The most common material is glazed earthenware, Egyptian faience, and cheap ones were pressed from moulds in batches.",
+   "With scarabs, they are among the most common ancient Egyptian objects in museums.",
+   "The figures in this case are a simplified model of the type, not copies of particular Louvre objects."
+  ],
+  "narration": "These little figures are ushabtis, servants for the afterlife. The Egyptians expected work in the next world: ploughing the fields, filling the channels, carrying sand. So they were buried with figures to answer the call for them. The spell written on many of them makes the figure reply: I will do it, I am here when you call. From the twenty-first dynasty there could be hundreds in one tomb, sometimes with overseers holding whips, one for every gang of ten. King Taharqa had more than a thousand.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ushabti"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as a simplified group (not a scan, not copies of particular Louvre objects)",
+  "license": "Original model",
+  "slug": "egyptian-stone-vessels",
+  "proc": "vessels",
+  "title": "Egyptian Stone Vessels",
+  "artist": "Ancient Egyptian",
+  "date": "From about 5100 BC",
+  "height_m": 0.25,
+  "blurb": "Jars, bowls and a kohl pot in travertine, gneiss, basalt and breccia, the kinds of stone vessel Egyptians made for more than four thousand years.",
+  "facts": [
+   "Stone vessels held oils, perfumes, drinks and cosmetics such as kohl, and they were status objects for display, ritual and burial.",
+   "The earliest date from the Late Neolithic, about 5100 to 4700 BC; from the Predynastic period on, hundreds of thousands were made.",
+   "Most were carved from soft calcareous stone, especially travertine. Hard stone vessels, such as gneiss and basalt, were luxuries for the elite.",
+   "A soft stone vessel could be made in a few days with stone and copper tools; a hard stone one could take more than a year.",
+   "Their insides were drilled out from at least the Naqada II period, about 3500 to 3200 BC, and production peaked in the Early Dynastic period.",
+   "Two galleries under the Step Pyramid of Djoser were packed with at least 30,000 vessels, mostly travertine, including 892 of gneiss.",
+   "In the Old Kingdom effort moved to pyramids, statues and sarcophagi, and stone vessels became fewer and plainer.",
+   "Most were never inscribed; a royal cartouche may mean a vessel came from a royal workshop.",
+   "The vessels in this case are a simplified model of common shapes, not copies of particular Louvre objects."
+  ],
+  "narration": "Long before the pyramids, Egyptians were carving vessels out of stone: jars for oil and perfume, bowls, and little pots for kohl, the black eye paint. Most were cut from soft travertine, which could be shaped in a few days. Hard stones like gneiss or basalt could take more than a year for a single jar, so they were for the elite. Under the Step Pyramid of Djoser, archaeologists found two galleries packed with at least thirty thousand of them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stone_vessels_in_ancient_Egypt"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as a simplified group (not a scan, not copies of particular Louvre objects)",
+  "license": "Original model",
+  "slug": "cylinder-seals",
+  "proc": "seals",
+  "title": "Cylinder Seals",
+  "artist": "Mesopotamian",
+  "date": "From about 3500 BC",
+  "height_m": 0.12,
+  "blurb": "Small engraved stone cylinders, rolled across wet clay to leave a picture or a signature, shown with clay impressions.",
+  "facts": [
+   "A cylinder seal is a small cylinder, typically 2 to 3 cm across, engraved so that rolling it over wet clay leaves a continuous image, text or both.",
+   "According to some sources they were invented around 3500 BC at Uruk in southern Mesopotamia, and slightly later at Susa in south-western Iran.",
+   "They were cut from hardstones such as hematite, obsidian, steatite, amethyst, lapis lazuli and carnelian, and sometimes made of glass or faience.",
+   "Mesopotamia lacked good stone, so much of it was imported, probably from Iran.",
+   "Most are pierced through the middle and were probably worn on a necklace, so the owner always had one at hand.",
+   "Their impressions worked as signatures and administrative marks, and they appear on clay tablets, envelopes, storage jars, doors and bales of goods.",
+   "Seals were also jewellery and amulets, and graves often held one or two.",
+   "Museums often show them next to a modern impression on a small strip of clay, as in this case.",
+   "The seals in this case are a simplified model of the type, not copies of particular Louvre objects."
+  ],
+  "narration": "These small stone cylinders are seals. Each one is carved all the way round, so when you roll it over wet clay it prints a continuous scene, often with a line of writing. People rolled them across tablets, storage jars and doors as a signature or an administrative mark. Most have a hole through the middle, and their owners probably wore them on a cord around the neck. Next to each seal is a modern impression, the way museums often show them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cylinder_seal"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as a simplified group (not a scan, not copies of particular Louvre objects)",
+  "license": "Original model",
+  "slug": "cuneiform-clay-tablets",
+  "proc": "tablets",
+  "title": "Cuneiform Clay Tablets",
+  "artist": "Mesopotamian",
+  "date": "Bronze Age to Iron Age",
+  "height_m": 0.1,
+  "blurb": "Small pillows of clay pressed with wedge-shaped signs, the writing material of the ancient Near East.",
+  "facts": [
+   "In the ancient Near East, clay tablets were the main surface for writing cuneiform, from the Bronze Age well into the Iron Age.",
+   "The signs were pressed into wet clay with a stylus, often made of reed, which gives cuneiform its wedge shapes.",
+   "Many tablets were only dried in the sun or air. Unfired tablets could be soaked in water and recycled into new ones.",
+   "Others were fired in kilns on purpose, or by accident when buildings burned, which made them hard and durable.",
+   "Collections of tablets made up the first archives and were the root of the first libraries.",
+   "Writing grew out of clay tokens used to count goods, from about 9000 BC until writing took over around 3000 BC.",
+   "Tens of thousands of written tablets, including many fragments, have been found in the Middle East.",
+   "The tablets in this case are a simplified model with decorative wedges, not real texts or copies of particular Louvre objects."
+  ],
+  "narration": "These small slabs of clay are how the ancient Near East wrote things down. A scribe pressed a reed stylus into the wet clay, leaving wedge-shaped marks: cuneiform means wedge-shaped. Most tablets were just left to dry, and could be soaked and reused. Others were baked hard, sometimes on purpose in a kiln, sometimes because the building they were kept in burned down, and that fire is what preserved them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clay_tablet"
   ]
  }
 ]

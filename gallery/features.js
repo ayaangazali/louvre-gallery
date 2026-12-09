@@ -115,13 +115,14 @@ export function makeFeatures(ctx) {
 
   function platform(p) {
     const w = p.x1 - p.x0, d = p.z0 - p.z1, hgt = p.y0 - p.base - 0.12;
-    add(boxM(w, hgt, d), M.stone, (p.x0 + p.x1) / 2, p.base + hgt / 2, (p.z0 + p.z1) / 2).castShadow = true;
-    if (p.open) openTop ??= Object.assign(M.plinth.clone(), { color: new THREE.Color('#9c968c') });
+    const sm = p.open ? M.peiStone : M.stone;
+    add(boxM(w, hgt, d), sm, (p.x0 + p.x1) / 2, p.base + hgt / 2, (p.z0 + p.z1) / 2).castShadow = true;
+    if (p.open) openTop ??= Object.assign(M.peiStone.clone(), { color: new THREE.Color('#cdbb9b') });
     add(boxM(w, 0.12, d), p.open ? openTop : M.plinth, (p.x0 + p.x1) / 2, p.y0 - 0.06, (p.z0 + p.z1) / 2, 0, true).userData.floor = true;
     const caps = [];
     for (const [ax, az, bx, bz] of p.rails ?? []) {
       const len = Math.hypot(bx - ax, bz - az), alongX = Math.abs(bx - ax) > 0.01, alongZ = Math.abs(bz - az) > 0.01;
-      add(boxM(alongX ? len : 0.24, 1.0, alongZ ? len : 0.24), M.stone, (ax + bx) / 2, p.y0 + 0.5, (az + bz) / 2);
+      add(boxM(alongX ? len : 0.24, 1.0, alongZ ? len : 0.24), sm, (ax + bx) / 2, p.y0 + 0.5, (az + bz) / 2);
       obstacle((ax + bx) / 2, (az + bz) / 2, alongX ? len : 0.04, alongZ ? len : 0.04, p.y0);
       caps.push(boxM(alongX ? len + 0.08 : 0.34, 0.06, alongZ ? len + 0.08 : 0.34).translate((ax + bx) / 2, p.y0 + 1.03, (az + bz) / 2));
     }
@@ -374,17 +375,21 @@ export function makeFeatures(ctx) {
       for (let j = 0; j < p.count; j++) p.setZ(j, (p.getZ(j) * p.getX(j) * 2) / (r0 + r1));
       geos.push(g.rotateY(-a).translate(cx, 0, cz));
     }
-    const tr = add(mergeGeometries(geos), M.peiStone, 0, 0, 0, 0, true);
+    const tr = add(mergeGeometries(geos), Object.assign(M.peiStone.clone(), { map: null, normalMap: null, color: new THREE.Color('#d9c8a8') }), 0, 0, 0, 0, true);
     tr.castShadow = tr.userData.floor = true;
     const band = (R, h0, h1, R1 = R) => {
-      const seg = 160, pos = [], idx = [];
+      const seg = 160, pos = [], uv = [], idx = [];
       for (let i = 0; i <= seg; i++) {
         const t = i / seg, a = t * turns * Math.PI * 2, yy = y0 + t * rise;
-        for (const [rr, hh] of [[R, h0], [R1, h1]]) pos.push(cx + Math.cos(a) * rr, yy + hh, cz + Math.sin(a) * rr);
+        for (const [rr, hh] of [[R, h0], [R1, h1]]) {
+          pos.push(cx + Math.cos(a) * rr, yy + hh, cz + Math.sin(a) * rr);
+          uv.push(a * R, hh + rr - R);
+        }
         if (i < seg) idx.push(i * 2, i * 2 + 1, i * 2 + 2, i * 2 + 1, i * 2 + 3, i * 2 + 2);
       }
       const g = new THREE.BufferGeometry();
       g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+      g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
       g.setIndex(idx);
       g.computeVertexNormals();
       return g;
@@ -499,7 +504,15 @@ export function makeFeatures(ctx) {
   const bronze = new THREE.MeshStandardMaterial({ color: '#8a6a44', roughness: 0.45, metalness: 0.6, emissive: '#1c140a' });
   const oak = new THREE.MeshStandardMaterial({ color: '#8a6a46', roughness: 0.5 });
   const FIG = [[0, 0], [0.3, 0], [0.3, 0.02], [0.27, 0.15], [0.24, 0.38], [0.25, 0.48], [0.21, 0.6], [0.23, 0.7], [0.22, 0.77], [0.17, 0.8], [0.085, 0.83], [0.1, 0.87], [0.11, 0.92], [0.13, 0.95], [0.13, 1], [0, 1]];
-  const figure = (h, k = 1) => new THREE.LatheGeometry(FIG.map(([r, y]) => new THREE.Vector2(r * k, y * h)), 20).scale(1, 1, 0.72);
+  const figure = (h, k = 1) => {
+    const g = new THREE.LatheGeometry(FIG.map(([r, y]) => new THREE.Vector2(r * k, y * h)), 64), p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) {
+      const f = p.getY(i) / h, s = 1 + 0.08 * THREE.MathUtils.clamp((0.74 - f) / 0.12, 0, 1) * Math.min(1, f / 0.04) * Math.abs(Math.sin(9 * Math.atan2(p.getX(i), p.getZ(i)) + 3 * f));
+      p.setXYZ(i, p.getX(i) * s, p.getY(i), p.getZ(i) * s);
+    }
+    g.computeVertexNormals();
+    return g.scale(1, 1, 0.72);
+  };
 
   function monaCase(d) {
     const W = 1.15, H = 1.35, D = 0.35, z = d.z + D / 2, e = [];
@@ -742,7 +755,7 @@ export function makeFeatures(ctx) {
   const vessel = (k, h) => new THREE.LatheGeometry(VESSELS[k % 3].map(([r, y]) => new THREE.Vector2(r * h * 0.45, y * h)), 20);
 
   function showcase(d) {
-    const fm = d.frame === 'steel' ? M.steel : M.gold, t = d.frame === 'steel' ? 0.02 : 0.08, by = d.base ?? 0.6, top = d.h - (d.frame === 'steel' ? 0.06 : 0.2);
+    const fm = d.frame === 'steel' ? M.steel : M.gilt, t = d.frame === 'steel' ? 0.02 : 0.08, by = d.base ?? 0.6, top = d.h - (d.frame === 'steel' ? 0.06 : 0.2);
     const parts = { frame: [], base: [], glass: [], back: [], shelf: [], lamp: [], gilt: [] }, bag = {};
     const P = (k, w, h, dd, x, y, z) => parts[k].push(boxM(w, h, dd).translate(x, y, z));
     P('base', d.w, by, d.d, 0, by / 2, 0);
@@ -764,7 +777,7 @@ export function makeFeatures(ctx) {
       }
     });
     const place = (arr, mat) => arr.length && add(mergeGeometries(arr.map((g) => (g.index ? g.toNonIndexed() : g))).translate(0, 0, d.back ? 0.04 : 0).rotateY(d.rot ?? 0).translate(d.x, 0, d.z), mat, 0, 0, 0);
-    place(parts.base, d.frame === 'steel' ? M.lartos : M.gold).castShadow = true;
+    place(parts.base, d.frame === 'steel' ? M.lartos : M.gilt).castShadow = true;
     place(parts.frame, fm);
     place(parts.gilt, M.gilt);
     place(parts.back, M[`velvet${d.frame ?? ''}`] ??= new THREE.MeshStandardMaterial({ color: d.frame === 'steel' ? '#4a4038' : '#1e2340', roughness: 0.95 }));
@@ -879,6 +892,10 @@ export function makeFeatures(ctx) {
     P(boxM(0.6, 0.85, 1.0), 0, yb + 0.42, 0);
     for (const s of [-1, 1]) {
       P(new THREE.SphereGeometry(1, 28, 18).scale(0.95, 0.72, 0.55), s * 1.0, yb + 0.72, 0);
+      for (let i = 0; i < 7; i++) for (let j = 0; j < 9; j++) {
+        const b = -0.15 + i * 0.16, a = -1.1 + j * 0.275 + (i % 2) * 0.13;
+        P(new THREE.SphereGeometry(0.06, 7, 5), s * (1.0 + 0.95 * Math.cos(b) * Math.cos(a)), yb + 0.72 + 0.72 * Math.sin(b), 0.55 * Math.cos(b) * Math.sin(a));
+      }
       P(new THREE.CylinderGeometry(0.34, 0.48, 0.8, 18).rotateZ(-s * 0.85), s * 1.72, yb + 1.0, 0);
       P(new THREE.SphereGeometry(1, 22, 14).scale(0.4, 0.34, 0.3), s * 2.12, yb + 1.12, 0);
       P(new THREE.CylinderGeometry(0.19, 0.25, 0.42, 16).rotateZ(-s * 1.8), s * 2.45, yb + 0.98, 0);
@@ -891,7 +908,7 @@ export function makeFeatures(ctx) {
       }
     }
     const geo = mergeGeometries(flat(g)).rotateY(d.rot ?? 0).translate(d.x, 0, d.z);
-    add(geo, (M.susaStone ??= new THREE.MeshStandardMaterial({ color: '#a39c90', roughness: 0.85 })), 0, 0, 0).castShadow = true;
+    add(geo, (M.susaStone ??= Object.assign(M.alabaster.clone(), { color: new THREE.Color('#aaa396'), roughness: 0.82, onBeforeCompile: M.alabaster.onBeforeCompile })), 0, 0, 0).castShadow = true;
     obstacle(d.x, d.z, 2.0, 2.0);
     const sp = new THREE.SpotLight(0xffe6c4, 160, 0, 0.5, 0.6, 2);
     sp.position.set(d.x + 1.5, r.h - 0.3, d.z + 2.5);
@@ -1076,7 +1093,7 @@ export function makeFeatures(ctx) {
 
   function plaques(r, rooms, doors) {
     const has = (o, y) => o.y <= y + 0.01 && y < o.y + o.h - 1;
-    const inside = (o, x, z) => x > o.x0 && x < o.x1 && z < o.z0 && z > o.z1;
+    const inside = (o, x, z) => x > o.x0 && x < o.x1 && z < o.z0 && z > o.z1, sh = { box: [], exit: [], red: [], dark: [], fire: [] };
     for (const d of doors) {
       if (!has(r, d.y)) continue;
       const n = d.wall === 'x'
@@ -1089,12 +1106,72 @@ export function makeFeatures(ctx) {
       const k = inside(r, d.x + u[0] * (off + 0.4) + n[0], d.z + u[1] * (off + 0.4) + n[1]) ? 1 : -1;
       const m = add(new THREE.PlaneGeometry(0.44, 0.22), sign([o.room ?? '', o.name], 384, 192), d.x + k * u[0] * off + n[0] * 0.03, d.y - r.y + 2.1, d.z + k * u[1] * off + n[1] * 0.03, Math.atan2(n[0], n[1]));
       m.receiveShadow = false;
+      const ry = Math.atan2(n[0], n[1]), at = (s, a, y, o2, geo) => geo.rotateY(ry).translate(d.x + s * u[0] * a + n[0] * o2, d.y - r.y + y, d.z + s * u[1] * a + n[1] * o2);
+      if (d.h + 1.1 < r.h - 0.2) {
+        sh.box.push(at(0, 0, d.h + 0.95, 0.04, boxM(0.36, 0.14, 0.07)));
+        sh.exit.push(at(0, 0, d.h + 0.95, 0.076, new THREE.PlaneGeometry(0.33, 0.11)));
+      }
+      const e = d.w / 2 + 0.5;
+      if (!inside(r, d.x - k * u[0] * (e + 0.3) + n[0], d.z - k * u[1] * (e + 0.3) + n[1])) continue;
+      sh.red.push(at(-k, e, 0.58, 0.13, new THREE.CylinderGeometry(0.08, 0.08, 0.5, 20)), at(-k, e, 0.83, 0.13, new THREE.SphereGeometry(0.08, 20, 8, 0, Math.PI * 2, 0, Math.PI / 2)));
+      sh.dark.push(at(-k, e, 0.93, 0.13, new THREE.CylinderGeometry(0.022, 0.026, 0.08, 10)), at(-k, e, 0.97, 0.13, boxM(0.03, 0.02, 0.16)), at(-k, e, 0.7, 0.025, boxM(0.1, 0.5, 0.05)));
+      sh.fire.push(at(-k, e, 1.55, 0.012, new THREE.PlaneGeometry(0.2, 0.2)));
+      obstacle(d.x - k * u[0] * e + n[0] * 0.13, d.z - k * u[1] * e + n[1] * 0.13, 0.26, 0.26);
     }
+    merged(sh.box, M.baes ??= new THREE.MeshStandardMaterial({ color: '#ecebe6', roughness: 0.5 }));
+    merged(sh.exit, M.exitSign ??= new THREE.MeshBasicMaterial({ map: pict(true), toneMapped: false }));
+    merged(sh.red, M.extRed ??= new THREE.MeshStandardMaterial({ color: '#b5161c', roughness: 0.3, metalness: 0.15 }));
+    merged(sh.dark, M.mullion);
+    merged(sh.fire, M.fireSign ??= new THREE.MeshBasicMaterial({ map: pict(false), color: '#d6d6d6' }));
+  }
+
+  function pict(exit) {
+    const c = document.createElement('canvas'), g = c.getContext('2d');
+    c.width = exit ? 384 : 128;
+    c.height = 128;
+    g.fillStyle = exit ? '#138a43' : '#c8161d';
+    g.fillRect(0, 0, c.width, 128);
+    g.strokeStyle = g.fillStyle = '#ffffff';
+    g.lineWidth = 12;
+    g.lineCap = g.lineJoin = 'round';
+    g.beginPath();
+    if (exit) {
+      g.strokeRect(262, 18, 80, 92);
+      g.arc(176, 30, 13, 0, Math.PI * 2);
+      g.fill();
+      g.beginPath();
+      for (const [a, b] of [[[166, 50], [152, 80]], [[152, 80], [182, 96]], [[182, 96], [174, 118]], [[152, 80], [124, 106]], [[164, 54], [194, 66]], [[194, 66], [214, 54]], [[162, 56], [134, 64]], [[40, 64], [100, 64]], [[76, 40], [102, 64]], [[102, 64], [76, 88]]]) { g.moveTo(...a); g.lineTo(...b); }
+    } else {
+      g.fillRect(46, 44, 36, 70);
+      g.fillRect(54, 28, 20, 14);
+      g.moveTo(70, 32);
+      g.lineTo(100, 24);
+      g.moveTo(82, 60);
+      g.quadraticCurveTo(104, 70, 96, 100);
+    }
+    g.stroke();
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    t.anisotropy = 8;
+    return t;
+  }
+
+  function cameras(r) {
+    const y = Math.min(r.h - 0.8, 4.2), white = [], dome = [];
+    for (const [x, z, s] of [[r.x0, r.z0 - 0.7, 1], [r.x1, r.z1 + 0.7, -1]]) {
+      put(white, 0.03, 0.16, 0.12, x + s * 0.015, y, z);
+      put(white, 0.24, 0.035, 0.04, x + s * 0.14, y, z);
+      white.push(new THREE.CylinderGeometry(0.085, 0.085, 0.05, 20).translate(x + s * 0.3, y - 0.02, z));
+      dome.push(new THREE.SphereGeometry(0.075, 20, 8, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2).translate(x + s * 0.3, y - 0.045, z));
+    }
+    merged(white, M.baes ??= new THREE.MeshStandardMaterial({ color: '#ecebe6', roughness: 0.5 }));
+    merged(dome, M.dome ??= new THREE.MeshStandardMaterial({ color: '#121212', roughness: 0.12, metalness: 0.2 }));
   }
 
   function details(r, list, rooms, doors) {
     for (const d of list) ({ monaCase, barrier, lanes, portal, tribune, lunette, fireplace, chair, gate, screen, prow, vitrine, wallSign, showcase, deck, archWindow, tub, relief, capital, facade, tracks, cabinet, pilasters, plan, medallion })[d.kind](d, r, doors, rooms);
     if (r.floor === 'parquet') grilles(r, doors);
+    if (['etats', 'galerie', 'salon', 'apollon', 'denon-room', 'daru-room', 'mollien', 'michelange'].includes(r.id)) cameras(r);
     plaques(r, rooms, doors);
   }
 
@@ -1207,14 +1284,15 @@ export function jewel(kind, M = {}) {
   const put = (geo, mat, x, y, z) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); g.add(m); return m; };
   const stand = (h) => { put(new THREE.CylinderGeometry(0.012, 0.03, h, 24), velvet('#15171c'), 0, h / 2, 0); put(new THREE.CylinderGeometry(0.018, 0.012, 0.006, 24), giltJ, 0, h, 0); return h + 0.003; };
   if (kind === 'sarcophagus') {
-    const hw = 0.75, l = 3.05, H = 1.8, c = l / 2 - hw, t = 0.16, stone = M.granite ? Object.assign(M.granite.clone(), { color: new THREE.Color('#8f8580'), onBeforeCompile: M.granite.onBeforeCompile }) : velvet('#9a6a5c');
+    const hw = 0.75, l = 3.05, H = 1.8, c = l / 2 - hw, t = 0.16, stone = M.graniteSoft ?? velvet('#9a6a5c');
     const off = (d) => { const w = hw + d, sh = new THREE.Shape(); sh.moveTo(-w, -l / 2 - d); sh.lineTo(w, -l / 2 - d); sh.lineTo(w, c); sh.absarc(0, c, w, 0, Math.PI, false); sh.lineTo(-w, -l / 2 - d); return sh; };
     const slab = (o, i, y, d) => { const sh = off(o); if (i !== null) sh.holes.push(off(i)); return new THREE.ExtrudeGeometry(sh, { depth: d, bevelEnabled: false, curveSegments: 40 }).rotateX(-Math.PI / 2).translate(0, y, 0); };
-    put(mergeGeometries([slab(0.05, null, 0, 0.12), slab(0, -t, 0.12, H - 0.2), slab(0.035, -t, H - 0.08, 0.08), slab(-t, null, 0.12, 0.3)]), stone, 0, 0, 0);
+    put(mergeGeometries([slab(0.05, null, 0, 0.12), slab(0, -t, 0.12, H - 0.2), slab(0.035, -t + 0.004, H - 0.086, 0.086), slab(-t, null, 0.12, 0.3)]), stone, 0, 0, 0);
     const ink = (seed) => new THREE.MeshStandardMaterial({ map: glyphs(seed), transparent: true, opacity: 0.5, depthWrite: false, roughness: 0.9, polygonOffset: true, polygonOffsetFactor: -2 });
     const L = l / 2 + c - 0.2, zc = (l / 2 - c) / 2;
     for (const s of [-1, 1]) put(new THREE.PlaneGeometry(L, H - 0.5), ink(s > 0 ? 7 : 19), s * (hw + 0.001), 0.2 + (H - 0.5) / 2, zc).rotation.y = (s * Math.PI) / 2;
     put(new THREE.PlaneGeometry(2 * hw - 0.2, H - 0.5), ink(31), 0, 0.2 + (H - 0.5) / 2, l / 2 + 0.001);
+    put(new THREE.CylinderGeometry(hw + 0.001, hw + 0.001, H - 0.5, 40, 1, true, Math.PI / 2 + 0.08, Math.PI - 0.16), ink(43), 0, 0.2 + (H - 0.5) / 2, -c);
     return g;
   }
   if (kind === 'helmet') {
@@ -1258,6 +1336,107 @@ export function jewel(kind, M = {}) {
     put(new THREE.ConeGeometry(0.014, 0.05, 6), giltJ, 0, top + 0.045, 0);
     for (const sx of [-1, 1]) put(new THREE.ConeGeometry(0.008, 0.03, 6), giltJ, sx * 0.014, top + 0.035, 0).rotation.z = -sx * 0.7;
     put(new THREE.OctahedronGeometry(0.011, 0), gemM('#fff6d8'), 0, top + 0.05, 0.01);
+    return g;
+  }
+  const CASE = {
+    canopic: ['Canopic jars', 'Egypt · lids of the four sons of Horus'],
+    ushabtis: ['Ushabtis', 'Egypt · servant figurines for the afterlife'],
+    vessels: ['Stone vessels', 'Egypt · travertine, gneiss and basalt'],
+    seals: ['Cylinder seals', 'Mesopotamia · with modern impressions'],
+    tablets: ['Clay tablets', 'Mesopotamia · cuneiform script'],
+  };
+  if (CASE[kind]) {
+    const v2 = (pts) => pts.map(([r, y]) => new THREE.Vector2(r, y));
+    const merged = (list, mat) => put(mergeGeometries(list.map(([geo, x, y, z, c]) => {
+      const out = geo.clone().translate(x, y, z);
+      if (c) { const col = new THREE.Color(c), a = new Float32Array(out.attributes.position.count * 3); for (let i = 0; i < a.length; i += 3) col.toArray(a, i); out.setAttribute('color', new THREE.BufferAttribute(a, 3)); }
+      return out;
+    })), mat, 0, 0, 0);
+    const inst = (geo, mat, list) => {
+      const m = new THREE.InstancedMesh(geo, mat, list.length), o = new THREE.Object3D();
+      list.forEach(([x, y, z, s = 1, ry = 0, c], i) => {
+        o.position.set(x, y, z);
+        o.rotation.set(0, ry, 0);
+        o.scale.setScalar(s);
+        o.updateMatrix();
+        m.setMatrixAt(i, o.matrix);
+        if (c) m.setColorAt(i, new THREE.Color(c));
+      });
+      g.add(m);
+      return m;
+    };
+    const base = velvet('#24201c'), W = { canopic: 0.66, ushabtis: 0.6, vessels: 0.92, seals: 0.56, tablets: 0.6 }[kind], D = kind === 'vessels' ? 0.32 : 0.3;
+    put(new THREE.BoxGeometry(W, 0.03, D), base, 0, 0.015, 0);
+    put(new THREE.PlaneGeometry(0.2, 0.05).rotateX(-1.1), sign(CASE[kind], 512, 128), 0, 0.045, D / 2 - 0.03);
+    if (kind === 'canopic') {
+      const jar = new THREE.LatheGeometry(v2([[0, 0], [0.042, 0], [0.05, 0.012], [0.068, 0.08], [0.066, 0.14], [0.05, 0.19], [0.044, 0.2], [0, 0.2]]), 32);
+      const head = new THREE.SphereGeometry(0.046, 24, 16).scale(0.92, 1.05, 0.95), neck = new THREE.CylinderGeometry(0.042, 0.05, 0.02, 24);
+      const wig = new THREE.SphereGeometry(0.05, 20, 12).scale(1, 1.05, 0.9), ear = new THREE.ConeGeometry(0.012, 0.035, 8);
+      const snout = new THREE.CylinderGeometry(0.02, 0.026, 0.04, 16).rotateX(Math.PI / 2), muzzle = new THREE.ConeGeometry(0.018, 0.075, 12).rotateX(Math.PI / 2), beak = new THREE.ConeGeometry(0.012, 0.03, 10).rotateX(Math.PI / 2 + 0.6);
+      const parts = [];
+      [-0.225, -0.075, 0.075, 0.225].forEach((x, i) => {
+        const y = 0.275;
+        parts.push([jar, x, 0.03, 0], [neck, x, 0.24, 0], [head, x, y, 0]);
+        if (i === 0) parts.push([snout, x, y - 0.012, 0.045]);
+        if (i === 1) parts.push([muzzle, x, y - 0.006, 0.065], [ear, x - 0.022, y + 0.052, -0.005], [ear, x + 0.022, y + 0.052, -0.005]);
+        if (i >= 2) parts.push([wig, x, y - 0.004, -0.012]);
+        if (i === 3) parts.push([beak, x, y - 0.012, 0.046]);
+      });
+      merged(parts, new THREE.MeshStandardMaterial({ color: '#e4d9c2', roughness: 0.32 }));
+    } else if (kind === 'ushabtis') {
+      const fig = new THREE.LatheGeometry(v2([[0, 0], [0.016, 0], [0.017, 0.012], [0.02, 0.06], [0.024, 0.1], [0.022, 0.115], [0.016, 0.12], [0.022, 0.128], [0.023, 0.14], [0.016, 0.15], [0, 0.152]]), 12);
+      const cols = ['#3f9c93', '#4aa79b', '#2f8a8a', '#58ad9c'], list = [];
+      for (let r = 0; r < 4; r++) for (let i = 0; i < 10; i++) list.push([(i - 4.5) * 0.052, 0.03 + r * 0.035, 0.07 - r * 0.065, 0.92 + ((i * 7 + r * 3) % 5) * 0.03, 0, cols[(i + r) % 4]]);
+      merged([1, 2, 3].map((r) => [new THREE.BoxGeometry(W - 0.04, r * 0.035, 0.065), 0, 0.03 + (r * 0.035) / 2, 0.07 - r * 0.065]), base);
+      inst(fig, new THREE.MeshStandardMaterial({ roughness: 0.25 }), list);
+    } else if (kind === 'vessels') {
+      const P = [
+        [[0, 0], [0.05, 0], [0.052, 0.01], [0.048, 0.18], [0.056, 0.19], [0.056, 0.2], [0, 0.2]],
+        [[0, 0], [0.03, 0], [0.06, 0.05], [0.075, 0.1], [0.06, 0.13], [0.035, 0.14], [0.038, 0.155], [0, 0.155]],
+        [[0, 0], [0.06, 0], [0.1, 0.03], [0.11, 0.07], [0.1, 0.07], [0.09, 0.035], [0.05, 0.012], [0, 0.012]],
+        [[0, 0], [0.03, 0], [0.042, 0.035], [0.03, 0.065], [0.028, 0.07], [0.034, 0.08], [0, 0.08]],
+        [[0, 0], [0.045, 0], [0.065, 0.06], [0.06, 0.15], [0.035, 0.19], [0.03, 0.2], [0.045, 0.215], [0, 0.215]],
+        [[0, 0], [0.03, 0], [0.07, 0.07], [0.072, 0.11], [0.05, 0.16], [0.04, 0.175], [0, 0.175]],
+      ].map((p) => new THREE.LatheGeometry(v2(p), 32));
+      const lug = new THREE.CylinderGeometry(0.01, 0.01, 0.03, 10).rotateZ(Math.PI / 2), cols = ['#e2d6bd', '#5a5d5c', '#2f2e2c', '#ddd0b4', '#a8665a', '#34332f'], xs = [-0.36, -0.22, -0.04, 0.12, 0.24, 0.36];
+      merged([...P.map((geo, i) => [geo, xs[i], 0.03, i % 2 ? 0.03 : -0.05, cols[i]]), [lug, 0.285, 0.16, 0.03, cols[5]], [lug, 0.435, 0.16, 0.03, cols[5]]], new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.3 }));
+    } else {
+      const c = document.createElement('canvas');
+      c.width = c.height = 256;
+      const x = c.getContext('2d');
+      x.fillStyle = '#b49a78';
+      x.fillRect(0, 0, 256, 256);
+      for (let r = 0; r < 14; r++) for (let k = 0; k < 22; k++) {
+        if ((r * 31 + k * 17) % 9 < 2) continue;
+        const px = 8 + k * 11 + (r % 3), py = 10 + r * 17;
+        x.fillStyle = '#6e5843';
+        x.beginPath();
+        x.moveTo(px, py);
+        x.lineTo(px + 7, py + ((r + k) % 2 ? 3 : -3));
+        x.lineTo(px + 1, py + 6);
+        x.fill();
+      }
+      const tex = new THREE.CanvasTexture(c);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      const clay = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.85 });
+      if (kind === 'seals') {
+        const list = [], strips = [], cols = ['#3b3436', '#2d4f96', '#b0502f', '#7d7a68', '#c8c0b0', '#1d1b20'];
+        for (let i = 0; i < 10; i++) {
+          const back = i >= 5, xx = ((i % 5) - 2) * 0.1, z = back ? -0.06 : 0.06, y = back ? 0.06 : 0.03, s = 0.85 + (i % 3) * 0.2;
+          list.push([xx - 0.03, y + 0.018 * s, z, s, 0, cols[(i * 5) % 6]]);
+          strips.push([xx + 0.02, y + 0.016, z, 1, 0]);
+        }
+        put(new THREE.BoxGeometry(W - 0.04, 0.03, 0.12), base, 0, 0.045, -0.06);
+        inst(new THREE.CylinderGeometry(0.012, 0.012, 0.036, 20), new THREE.MeshStandardMaterial({ roughness: 0.22 }), list);
+        inst(new THREE.BoxGeometry(0.06, 0.032, 0.006).rotateX(-0.3), clay, strips);
+      } else {
+        const tab = new THREE.BoxGeometry(1, 0.24, 0.72, 8, 1, 8), p = tab.attributes.position;
+        for (let i = 0; i < p.count; i++) p.setY(i, p.getY(i) * (1 - 0.5 * (p.getX(i) ** 2 + (p.getZ(i) / 0.72) ** 2)));
+        tab.computeVertexNormals();
+        put(new THREE.BoxGeometry(W - 0.04, 0.03, 0.13), base, 0, 0.045, -0.065);
+        inst(tab, clay, [[-0.2, 0.042, 0.05, 0.08, 0.1], [-0.07, 0.044, 0.05, 0.1, -0.06], [0.07, 0.042, 0.05, 0.075, 0.05], [0.2, 0.046, 0.05, 0.11, -0.08], [-0.17, 0.075, -0.075, 0.12, -0.04], [0, 0.074, -0.075, 0.11, 0.07], [0.17, 0.077, -0.075, 0.13, 0]]);
+      }
+    }
     return g;
   }
   const h = stand(0.035);

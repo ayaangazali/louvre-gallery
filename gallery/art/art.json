@@ -609,6 +609,8 @@
       2716,
       4096
     ],
+    "mask": true,
+    "frame": false,
     "blurb": "The Virgin and Child enthroned on a gold ground, surrounded by six angels.",
     "facts": [
       "Painted around 1280, it is more than four metres tall, about 424 by 276 centimetres.",
@@ -4501,9 +4503,11 @@
     "h_m": 2.77,
     "w_m": 2.25,
     "px": [
-      2268,
-      2831
+      2076,
+      2560
     ],
+    "mask": true,
+    "frame": false,
     "blurb": "A monumental painted cross showing the suffering Christ, with the Virgin and Saint John at the arms and a pelican above.",
     "facts": [
       "It is a large processional crucifix in tempera and gold on wood, about 2.77 metres high, made around 1315 and attributed to Giotto and his assistants.",
@@ -4699,9 +4703,10 @@
     "h_m": 0.377,
     "w_m": 0.525,
     "px": [
-      3072,
-      2304
+      2560,
+      1869
     ],
+    "mask": true,
     "blurb": "A painted limestone slab showing Princess Nefertiabet at her eternal meal, from her tomb beside the Great Pyramid of Giza.",
     "facts": [
       "It is painted limestone in raised relief, 37.7 by 52.5 centimetres and 8.3 centimetres thick.",
@@ -5486,6 +5491,1951 @@
     "sources": [
       "https://collections.louvre.fr/en/ark:/53355/cl010092277",
       "https://en.wikipedia.org/wiki/Pierre_Puget"
+    ]
+  },
+  {
+    "slug": "card-players-in-an-opulent-interior",
+    "room": "north1",
+    "title": "Card Players in an Opulent Interior",
+    "artist": "Pieter de Hooch",
+    "date": "c. 1663–1665",
+    "h_m": 0.67,
+    "w_m": 0.77,
+    "px": [
+      2560,
+      2193
+    ],
+    "blurb": "A rigged card game and a roaring fire in a grand Amsterdam room: de Hooch's game of cards is really a game of love.",
+    "facts": [
+      "De Hooch painted it around 1663–1665, in his first years in Amsterdam, where he had settled in 1660–1661.",
+      "It is signed at lower left \"P. D. Hooch\" in capital letters.",
+      "The woman holds all the aces, which suggests the game is rigged.",
+      "Card playing goes hand in hand with courtship here, and the fire in the hearth stands for the heat of passion and desire.",
+      "A piece of embossed leather identical to the wall covering at the left survives in the Rijksmuseum in Amsterdam, proof that de Hooch copied real objects faithfully.",
+      "He had painted the theme before, in Card Players in a Bright Interior of 1658, now in the Royal Collection at Windsor Castle.",
+      "The museum bought it at the sale of the Lyon collector Claude Tolozan in Paris in 1801, and it hung in the palace of Saint-Cloud from 1802.",
+      "De Hooch was a member of the Delft painters' guild at the same time as Vermeer, and is famous for quiet interiors with open doorways."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Joueurs_de_cartes_dans_un_riche_int%C3%A9rieur_-_Pieter_de_Hooch_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1373_;_MR_767.jpg",
+    "license": "Public domain",
+    "narration": "Look at the woman's hand of cards. According to the Louvre, she is holding every ace in the pack, so this game is almost certainly rigged. And the game is not really about cards at all. The officer leaning in, the glass of wine, the fire blazing in the hearth: everything here hints at courtship and desire. Pieter de Hooch painted it soon after moving from Delft to Amsterdam, and the room is as rich as his new clients. He copied real things with great care. A piece of gilded, embossed leather exactly like the wall covering on the left still survives, in the Rijksmuseum in Amsterdam.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059121",
+      "https://en.wikipedia.org/wiki/Card_Players_in_a_Rich_Interior",
+      "https://en.wikipedia.org/wiki/Pieter_de_Hooch"
+    ]
+  },
+  {
+    "slug": "storm-off-a-sea-coast",
+    "room": "north1",
+    "title": "The Breakwater: Rough Weather off a Dutch Dyke",
+    "artist": "Jacob van Ruisdael",
+    "date": "early 1670s",
+    "h_m": 1.1,
+    "w_m": 1.6,
+    "px": [
+      1234,
+      850
+    ],
+    "blurb": "Waves smash against a timber breakwater under a towering sky: Ruisdael's largest seascape.",
+    "facts": [
+      "It is Ruisdael's largest seascape, 1.10 metres high and 1.60 metres wide.",
+      "The Louvre dates it to the beginning of the 1670s, in the artist's maturity.",
+      "It is signed at lower right \"J.V. Ruisdael\", with the first three letters intertwined.",
+      "The dealer Paillet bought it in Amsterdam in 1783 for Louis XVI, and it was shown when the Louvre opened as a museum in 1793.",
+      "In 1793 the painter and dealer Jean-Baptiste-Pierre Lebrun judged it \"badly repainted\".",
+      "Nineteenth-century admirers included the critics Thoré and Charles Blanc, the historian Michelet and Vincent van Gogh, who called it magnificent.",
+      "It was often copied: Turner made drawings of it, now in the British Museum, and Eugène Boudin painted a version now in Le Havre.",
+      "Hofstede de Groot's 1911 catalogue describes a dyke lined with piles, a fisherman's cottage with trees, and behind them the masts of ships and a stern flying the Dutch flag."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Jacob_Isaacksz._van_Ruisdael_-_The_Breakwater_-_WGA20503.jpg",
+    "license": "Public domain",
+    "narration": "This is weather you can almost hear. Grey-green waves crash against a line of wooden piles that protects a Dutch dyke, while the sky piles up in great banks of cloud. In the distance you can make out masts, and the stern of a ship flying the Dutch flag. Jacob van Ruisdael was the greatest landscape painter of the Dutch Golden Age, and this is the largest seascape he ever made, painted in the early sixteen-seventies. Louis the Sixteenth bought it, and it hung on the day the Louvre first opened as a museum. Vincent van Gogh later called it magnificent, and Turner sketched it.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010060886",
+      "https://en.wikipedia.org/wiki/Storm_Off_a_Sea_Coast",
+      "https://en.wikipedia.org/wiki/Jacob_van_Ruisdael"
+    ]
+  },
+  {
+    "slug": "the-duet-ter-borch",
+    "room": "north1",
+    "title": "The Duet: Singer and Theorbo Player",
+    "artist": "Gerard ter Borch",
+    "date": "c. 1669–1670",
+    "h_m": 0.825,
+    "w_m": 0.72,
+    "px": [
+      2258,
+      2560
+    ],
+    "blurb": "A young woman sings while a man plays the theorbo, a long-necked lute, as an older woman watches from the shadows.",
+    "facts": [
+      "The theorbo is a large lute with an extra-long neck for the bass strings.",
+      "The Louvre calls it a musical duet that is even more a scene of courtship, as the figure in the background, the young woman's mother or chaperone, makes clear.",
+      "It is a late work, dated around 1669–1670.",
+      "The signature and date \"Burg F. 1660\" at the foot of the map are almost illegible and probably replace a genuine signature; the original date was more likely 1669.",
+      "By 1752 it belonged to the Amsterdam collector Gerrit Braamcamp, and it was sold after his death in 1771.",
+      "The Paris dealer Paillet bought it in Holland for Louis XVI in 1785.",
+      "When the Louvre opened in 1793, Lebrun wrongly dismissed it as a copy.",
+      "It is oil on canvas, 82.5 by 72 centimetres.",
+      "Ter Borch influenced Metsu, Dou and Vermeer, and was admired for hinting at the inner lives of his figures."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Duo,_chanteuse_et_joueur_de_luth_th%C3%A9orbe_-_Gerard_ter_Borch_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1900_;_MR_1064.jpg",
+    "license": "Public domain",
+    "narration": "A young woman in a shimmering satin skirt sings from a sheet of music, while a gentleman accompanies her on a theorbo, a lute with an extra-long neck for deep bass strings. It looks like an innocent music lesson. But look into the shadows behind them. An older woman, perhaps her mother, perhaps a chaperone, is keeping an eye on things, because in Dutch painting a duet was very often the beginning of a courtship. Gerard ter Borch was the master of these quiet, ambiguous moments, and Vermeer learned from him. When this arrived at the Louvre, one expert dismissed it as a copy. He was wrong.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062122",
+      "https://en.wikipedia.org/wiki/Gerard_ter_Borch"
+    ]
+  },
+  {
+    "slug": "the-gallant-soldier",
+    "room": "north1",
+    "title": "The Gallant Soldier",
+    "artist": "Gerard ter Borch",
+    "date": "c. 1660–1663",
+    "h_m": 0.68,
+    "w_m": 0.55,
+    "px": [
+      2043,
+      2560
+    ],
+    "blurb": "An officer holds out coins to a young woman in a quiet room: ter Borch's subtle scene of love for sale.",
+    "facts": [
+      "Its full French title is \"The Gallant Soldier, or Young Woman Being Offered Money by a Man\".",
+      "The Louvre describes it as a typical scene of paid love, treated in a subtle way.",
+      "The lemon on the table is a symbol of guilty love.",
+      "It is dated around 1660–1663.",
+      "Ter Borch signed it with his monogram GTB, in a cartouche on the chimneypiece at upper left.",
+      "It passed through collections in Dordrecht, including that of Johan van der Linden van Slingeland, sold in 1785.",
+      "The dealer Lebrun sold it to Louis XVI in 1785, after the comte d'Angiviller had asked the painter Hubert Robert for his opinion.",
+      "It was shown when the Louvre opened as a museum in 1793.",
+      "It is oil on canvas, 68 by 55 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Galant_Militaire_ou_jeune_femme_%C3%A0_laquelle_un_homme_offre_de_l%27argent_-_Gerard_ter_Borch.jpg",
+    "license": "Public domain",
+    "narration": "An officer in a steel breastplate, his hat dropped on the floor, sits beside a young woman and holds out a palm full of coins. She sits at the table, quiet and unreadable. Nothing crude happens, and yet the French title says it plainly: a young woman being offered money by a man. Gerard ter Borch tells this story of paid love entirely through hints. There is the money, of course, and the lemon on the table, which the Louvre reads as a symbol of guilty love. Look for the painter's monogram, G T B, in a little cartouche on the chimneypiece. Louis the Sixteenth bought this canvas in seventeen eighty-five.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066100",
+      "https://en.wikipedia.org/wiki/Gerard_ter_Borch"
+    ]
+  },
+  {
+    "slug": "soldier-visiting-a-young-lady",
+    "room": "north1",
+    "title": "A Soldier Visiting a Young Woman",
+    "artist": "Gabriel Metsu",
+    "date": "c. 1660–1661",
+    "h_m": 0.645,
+    "w_m": 0.475,
+    "px": [
+      952,
+      1300
+    ],
+    "blurb": "A soldier pays a call on a young woman, with wine on the table: a scene of gallantry from Metsu's best years.",
+    "facts": [
+      "The Louvre calls it a typical scene of gallantry, where the business of love mixes with drinking.",
+      "The stemmed glass and the wine jug appear again in two other paintings by Metsu in the Louvre.",
+      "It dates from about 1660–1661, in Metsu's mature period, under the influence of Gerard ter Borch.",
+      "It is painted in oil on a wooden panel, 64.5 by 47.5 centimetres.",
+      "It belonged to Louis XV; the writer Descamps recorded it in the king's collection in 1754.",
+      "When the Louvre opened in 1793, Lebrun called it a masterpiece.",
+      "It was probably sent to the palace of Saint-Cloud in 1802.",
+      "Metsu was a very eclectic painter: only 14 of his 133 known works are dated."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Gabri%C3%ABl_Metsu_-_Soldier_Paying_a_Visit_to_a_Young_Lady_-_WGA15094.jpg",
+    "license": "Public domain",
+    "narration": "A soldier has come calling. He doffs his hat to a young woman seated at a table, where a stemmed wine glass and a jug are waiting. Dutch viewers would have read this at once: a visit, some wine, and a courtship that might not be entirely respectable. Gabriel Metsu painted it around sixteen sixty, at the height of his career, and he had clearly been studying Gerard ter Borch, whose own officer hangs nearby. Compare the two. This little panel once belonged to Louis the Fifteenth, and when the Louvre opened to the public in seventeen ninety-three, the museum's expert called it a masterpiece.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062139",
+      "https://en.wikipedia.org/wiki/Gabri%C3%ABl_Metsu"
+    ]
+  },
+  {
+    "slug": "revelry-at-an-inn",
+    "room": "north1",
+    "title": "Revelry at an Inn",
+    "artist": "Jan Steen",
+    "date": "1674",
+    "h_m": 1.17,
+    "w_m": 1.61,
+    "px": [
+      1079,
+      770
+    ],
+    "blurb": "A crowded, noisy feast in a tavern hall, with the painter himself among the drinkers in the front row.",
+    "facts": [
+      "It is signed \"Jan Stien\" on the coat of arms at upper left; the date 1674 given by old catalogues is now barely legible.",
+      "The coat of arms on the balcony is that of Emperor Charles V, with his motto, perhaps painted over the arms of a chamber of rhetoric whose members stand in the gallery.",
+      "In the foreground, Steen painted himself as a drinker beside his second wife, whom he married in 1673, looking straight out at us.",
+      "One scholar suggested the feast commemorates the lifting of the Spanish siege of Leiden in 1574; others reject this, and the scene remains hard to interpret.",
+      "There is a parrot's cage in the room, a symbolic motif Steen also used in his Festive Family Meal in the Louvre.",
+      "It belonged to Johan van der Marck, burgomaster of Leiden, and was sold in Amsterdam in 1773.",
+      "The Louvre bought it in 1817 from the dealer Quatresols de La Hante, as part of a group costing 100,000 francs.",
+      "It is oil on canvas, 1.17 by 1.61 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_Revelry_at_an_Inn_-_WGA21761.jpg",
+    "license": "Public domain",
+    "narration": "Jan Steen loved to poke fun at his fellow Dutch citizens, and he filled his pictures with colour and noise. Here the whole town seems to have crowded into a tavern hall: people eat, drink, dance and flirt, branches of greenery hang from the walls, and a gallery above holds yet more guests. Now find the painter. In the front row, a man raises his glass and turns towards us. That is Jan Steen himself, and the woman beside him, also looking our way, is his new second wife. Nobody is quite sure what this feast celebrates. Steen, as usual, enjoys keeping us guessing.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010064895",
+      "https://en.wikipedia.org/wiki/Jan_Steen"
+    ]
+  },
+  {
+    "slug": "the-watermill-hobbema",
+    "room": "north1",
+    "title": "The Watermill",
+    "artist": "Meindert Hobbema",
+    "date": "late 1660s",
+    "h_m": 0.8,
+    "w_m": 0.66,
+    "px": [
+      1576,
+      2006
+    ],
+    "blurb": "A timber watermill among sunlit trees, painted by the pupil of Jacob van Ruisdael.",
+    "facts": [
+      "The mills have been identified as those that Gerhard Sloet built or renovated from 1652 at Singraven, in the Dutch province of Overijssel near the German border.",
+      "The Louvre's picture is more faithful to the real site than related versions in London, Ottawa and Minneapolis.",
+      "It is signed at lower right, on the fence, \"m. Hobbema\".",
+      "It is dated to the end of the 1660s.",
+      "It once had a companion picture, recorded with it until 1833 and now in Washington.",
+      "Its owners included Sir George Watson Taylor in London; the Louvre bought it in 1861 from the baron de Witzleben.",
+      "Hobbema was the only registered pupil of Jacob van Ruisdael, and he painted more than 30 pictures of water mills.",
+      "After he married and took a job as an exciseman in 1668, he painted much less."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Meindert_Hobbema_004.jpg",
+    "license": "Public domain",
+    "narration": "Water pours over the wheel of a timber mill, sunlight breaks through a screen of trees, and in the distance you can see more mill buildings. This looks like an invented idyll, but it is a real place. Scholars have identified these mills at Singraven, in the eastern Netherlands near the German border, rebuilt by a local lord in the sixteen-fifties. Meindert Hobbema was the only registered pupil of Jacob van Ruisdael, whose stormy breakwater hangs in this room, and he painted water mills more than thirty times. Look at the bottom right: he signed his name on the wooden fence.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066254",
+      "https://en.wikipedia.org/wiki/Meindert_Hobbema"
+    ]
+  },
+  {
+    "slug": "heda-a-dessert",
+    "room": "north1",
+    "title": "A Dessert",
+    "artist": "Willem Claesz. Heda",
+    "date": "1637",
+    "h_m": 0.44,
+    "w_m": 0.55,
+    "px": [
+      2560,
+      2042
+    ],
+    "blurb": "Silver, pewter and glass catch the light at the end of a meal: a still life by the Haarlem specialist Heda.",
+    "facts": [
+      "It is signed and dated on the pewter tankard: \"Heda 1637\".",
+      "Its French title, \"Fin de collation\", means the end of a light meal.",
+      "It comes from the middle of Heda's career, when his spaces grew deeper and were built on strong contrasts of horizontals and verticals.",
+      "It is oil on a wooden panel, 44 by 55 centimetres.",
+      "It came to France as a war seizure in 1809 and was recorded at the palace of Compiègne in 1824.",
+      "Heda worked in Haarlem and painted nothing but still lifes.",
+      "He is known for developing the \"late breakfast\" type of still life."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Fin_de_collation_-_Willem_Claeszoon_Hedan_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1319.jpg",
+    "license": "Public domain",
+    "narration": "The meal is over. A tall glass, a silver cup, a pewter jug and a few plates stand on a white cloth, and everything is painted in shades of silver, grey and pearl. Willem Claesz Heda of Haarlem painted nothing but still lifes like this, and he became famous for these quiet late breakfasts. Notice how few colours he uses, and how much he gets out of them: reflections inside the glass, the dull gleam of pewter, the crisp folds of linen. He signed and dated it on the pewter tankard, sixteen thirty-seven.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066609",
+      "https://en.wikipedia.org/wiki/Willem_Claesz._Heda"
+    ]
+  },
+  {
+    "slug": "ships-tossed-in-a-gale",
+    "room": "north1",
+    "title": "Ships Tossed in a Gale",
+    "artist": "Aelbert Cuyp",
+    "date": "c. 1640–1650",
+    "h_m": 1.07,
+    "w_m": 1.46,
+    "px": [
+      1400,
+      988
+    ],
+    "blurb": "Sailing boats heel over in a storm under a flash of lightning: one of Cuyp's rare seascapes.",
+    "facts": [
+      "It is one of Cuyp's rare seascapes, painted fairly early in his career, around 1640–1650.",
+      "It is signed \"A.C.\" on the boat at the bottom centre.",
+      "It belonged to Johan van der Linden van Slingeland of Dordrecht, whose collection was sold in 1785.",
+      "It was bought for Louis XVI from the dealer Lebrun, after the painters Pierre and Hubert Robert had examined it for the comte d'Angiviller.",
+      "When the Louvre opened in 1793 it was catalogued as a work by Backhuysen, but Lebrun immediately gave it back to Cuyp.",
+      "It is oil on canvas, 1.07 by 1.46 metres.",
+      "Cuyp was born and died in Dordrecht and is best known for riverside views bathed in golden light."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Ships_Tossed_in_a_Gale_1640s_Aelbert_Cuyp.jpg",
+    "license": "Public domain",
+    "narration": "Aelbert Cuyp is famous for calm, golden evenings on Dutch rivers, with cows standing in the shallows. This is the other Cuyp. A sudden gale has hit the water, boats heel over in the swell, and the sky is torn open. It is one of very few seascapes he ever painted, made early in his career. For a while nobody even believed it was his: when the Louvre first opened, it was listed as the work of another marine painter, Backhuysen, until the museum's expert corrected the label. Look for Cuyp's initials, A C, painted on the boat at the bottom.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062118",
+      "https://en.wikipedia.org/wiki/Aelbert_Cuyp"
+    ]
+  },
+  {
+    "slug": "landscape-near-rhenen",
+    "room": "north1",
+    "title": "Landscape near Rhenen",
+    "artist": "Aelbert Cuyp",
+    "date": "c. 1650–1655",
+    "h_m": 1.7,
+    "w_m": 2.29,
+    "px": [
+      1086,
+      790
+    ],
+    "blurb": "Cows at pasture and a shepherd playing the flute in warm evening light, with the church of Rhenen on the horizon.",
+    "facts": [
+      "Its full French title is \"Landscape near the town of Rhenen: cows at pasture and a shepherd playing the flute\".",
+      "The church on the skyline is that of Rhenen, not Utrecht Cathedral as was once thought.",
+      "At 1.70 by 2.29 metres, it is one of the largest paintings by Cuyp known.",
+      "It dates from about 1650–1655, the start of his mature period.",
+      "It is signed at lower left \"A. Cuyp\".",
+      "In 1783 the dealer Paillet bought it for Louis XVI from a man named Deroy, probably a dealer in Brussels.",
+      "It was shown when the Louvre opened as a museum in 1793.",
+      "Cuyp learned to paint from his father, Jacob Gerritsz. Cuyp, and spent his whole life in Dordrecht."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Aelbert_Cuyp_-_Landscape_near_Rhenen_-_WGA5838.jpg",
+    "license": "Public domain",
+    "narration": "This is the Aelbert Cuyp people fell in love with. Cows rest on a rise in the foreground, a shepherd plays his flute, and the whole Dutch river landscape glows in warm, hazy light. On the horizon stands the church tower of Rhenen, a little town on the Rhine, although it was long mistaken for Utrecht Cathedral. At more than two metres wide, it is one of the biggest pictures Cuyp ever painted. He hardly ever left his home town of Dordrecht, but he gave the flat Dutch countryside the golden air of Italy. Louis the Sixteenth bought it in seventeen eighty-three.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010061936",
+      "https://en.wikipedia.org/wiki/Aelbert_Cuyp"
+    ]
+  },
+  {
+    "slug": "paulus-van-beresteyn",
+    "room": "north1",
+    "title": "Paulus van Beresteyn",
+    "artist": "Frans Hals",
+    "date": "c. 1619–1620",
+    "h_m": 1.395,
+    "w_m": 1.025,
+    "px": [
+      1058,
+      1434
+    ],
+    "blurb": "A Haarlem lawyer in black silk and a vast lace ruff, painted by Frans Hals, probably for his wedding.",
+    "facts": [
+      "Paulus van Beresteyn was a lawyer in Haarlem, born in 1588.",
+      "It was probably painted for his third marriage, in December 1619, to Catharina Both van der Eem, as a pendant to her portrait, which is also in the Louvre.",
+      "He looks about thirty here, and the still Flemish touch of Hals's brush supports a date of around 1618–1620.",
+      "The inscription under his coat of arms at upper right, \"Aetat. suae 40 1629\", may have been added after the portrait was painted.",
+      "It probably passed to his son Nicolaas, who founded the Hofje van Beresteyn, a charitable almshouse in Haarlem.",
+      "The almshouse put the family portraits up for sale in 1876; a Dutch national subscription to keep them failed.",
+      "The Louvre bought it in 1885 from the almshouse regents, with two companion portraits.",
+      "Hals spent his career in Haarlem and was famous for a loose, lively, painterly style."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Hals,_Frans_-_Paulus_van_Beresteyn_-_Louvre_RF_424.jpg",
+    "license": "Public domain",
+    "narration": "Paulus van Beresteyn, a lawyer from Haarlem, stands before us in black silk with an enormous starched lace collar and lace cuffs, one hand on his hip. Frans Hals probably painted him around sixteen-nineteen, for his third wedding, and his bride's portrait was made as a matching pair. This is early Hals, and his brushwork still keeps a Flemish polish, but the face already has his famous liveliness. The painting stayed in the family for centuries, ending up in an almshouse founded by Paulus's son. When it was sold in eighteen eighty-five, the Dutch tried and failed to raise the money to keep it.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010064887",
+      "https://en.wikipedia.org/wiki/Frans_Hals"
+    ]
+  },
+  {
+    "slug": "helena-fourment-with-a-carriage",
+    "room": "north2",
+    "title": "Helena Fourment with a Carriage",
+    "artist": "Peter Paul Rubens",
+    "date": "c. 1639",
+    "h_m": 1.95,
+    "w_m": 1.32,
+    "px": [
+      800,
+      1185
+    ],
+    "blurb": "Rubens's young second wife steps out of their Antwerp house in black silk, with their son Frans dressed as a page.",
+    "facts": [
+      "It is practically the last known portrait of Helena Fourment, whom Rubens married in 1630.",
+      "The boy is their son Frans, born in 1633, not a page and not Rubens's older son Nicolaas, as was once claimed.",
+      "Helena wears rich black clothes in the Spanish fashion, not mourning, and a tufted hairstyle popular in the Netherlands and Germany in the early 1630s.",
+      "The Louvre describes her as a living statue, stepping out of her palatial Antwerp home.",
+      "It is painted on a wooden panel, 1.95 by 1.32 metres.",
+      "According to tradition the city of Brussels gave it to John Churchill, 1st Duke of Marlborough, perhaps in 1706, and it hung at Blenheim for over a century.",
+      "The 8th Duke of Marlborough sold it to Baron Alphonse de Rothschild in Paris in 1884.",
+      "The Germans seized it in 1940 for Hitler's planned museum in Linz; it was returned to Baron Édouard de Rothschild in 1946.",
+      "It entered the Louvre in 1977 in lieu of inheritance tax."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Helena_Fourment_with_a_Carriage_-_WGA20391.jpg",
+    "license": "Public domain",
+    "narration": "Helena Fourment was sixteen when she married Peter Paul Rubens, who was then a widower of fifty-three. Here, about nine years later, she steps out of their grand house in Antwerp, dressed in black silk and white lace, with a carriage waiting behind her. The little boy in red at her side is their son Frans. This is practically the last portrait Rubens made of her: he died the following year. The picture has had a dramatic life. It hung for generations at Blenheim Palace in England, was sold to the Rothschilds in Paris, and was seized by the Nazis in nineteen forty for Hitler's planned museum. It came to the Louvre in nineteen seventy-seven.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010061244",
+      "https://en.wikipedia.org/wiki/Helena_Fourment_with_a_Carriage",
+      "https://en.wikipedia.org/wiki/Helena_Fourment_with_Children"
+    ]
+  },
+  {
+    "slug": "helena-fourment-with-two-children",
+    "room": "north2",
+    "title": "Helena Fourment and Two of Her Children",
+    "artist": "Peter Paul Rubens",
+    "date": "c. 1636",
+    "h_m": 1.15,
+    "w_m": 0.85,
+    "px": [
+      1861,
+      2560
+    ],
+    "blurb": "Rubens's wife Helena holds their son Frans on her lap while their daughter Clara Johanna leans in: an intimate, unfinished family portrait.",
+    "facts": [
+      "The children are Clara Johanna, born in 1632, standing at the left, and Frans, born in 1633, on his mother's lap.",
+      "Helena Fourment was the daughter of a wealthy tapestry merchant and married Rubens in 1630 at the age of 16; he was 53.",
+      "A third child, Isabella Helena, born in 1635, was begun and then abandoned: her sketched arms have resurfaced at the right beneath the glazes.",
+      "A preparatory drawing by Rubens in the Louvre shows little Isabella with her arms stretched out, held up by leading strings.",
+      "Frans was meant to hold a cord tied to a little bird, which is only sketched between the two children.",
+      "Some colours were never finished, such as the streaky blue at the upper right.",
+      "It stayed with Rubens's children after his death, then passed through Paris collections before Paillet bought it for Louis XVI in 1784.",
+      "It was shown when the Louvre opened as a museum in 1793.",
+      "It is painted on a wooden panel, 1.15 by 0.85 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:H%C3%A9l%C3%A8ne_Fourment_et_deux_de_ses_enfants_-_Pierre_Paul_Rubens_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1795_;_MR_996.jpg",
+    "license": "Public domain",
+    "narration": "This is Rubens at home. His young wife Helena sits in a simple white dress and a wide feathered hat, hugging their son Frans, who looks straight out at us. Their daughter Clara Johanna leans in from the left. The painting was never quite finished, and that is part of its charm. Look closely at the right-hand edge: you can just make out a pair of small arms reaching in. They belong to a third child, baby Isabella, whom Rubens began to add and then abandoned. Between the two children there is also a faint little bird that Frans was supposed to hold on a string. This was a family picture, and it stayed in the family after Rubens died.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010060851",
+      "https://en.wikipedia.org/wiki/Helena_Fourment_with_Children"
+    ]
+  },
+  {
+    "slug": "hercules-and-omphale",
+    "room": "north2",
+    "title": "Hercules and Omphale",
+    "artist": "Peter Paul Rubens",
+    "date": "c. 1606–1607",
+    "h_m": 2.78,
+    "w_m": 2.15,
+    "px": [
+      1313,
+      1694
+    ],
+    "blurb": "The mightiest hero of myth spins wool for the queen he loves, while she wears his lion skin.",
+    "facts": [
+      "Its full French title is \"Hercules and Omphale: Hercules spinning wool beside Omphale\".",
+      "The theme is the reversal of male and female roles under the power of love: Hercules has taken Omphale's distaff, and she has put on his lion skin.",
+      "The story comes from ancient writers such as Diodorus Siculus and Apollodorus.",
+      "The Louvre sees it as a brilliant example of Rubens absorbing ancient sculpture, such as the Belvedere Torso and the Laocoön.",
+      "It was perhaps painted in Genoa around 1606–1607, during Rubens's years in Italy from 1600 to 1608.",
+      "Its first owner was the Genoese collector Giovanni Vincenzo Imperiale.",
+      "Queen Christina of Sweden bought it in 1667, and it later belonged to the Regent of France, Philippe d'Orléans, who acquired it in 1721.",
+      "It has been transferred from its original support onto a new canvas; it measures 2.78 by 2.15 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Hercule_et_Omphale_-_Pierre_Paul_Rubens_-_Mus%C3%A9e_du_Louvre_Peintures_INV_854_;_RF_1938_46.jpg",
+    "license": "Public domain",
+    "narration": "Hercules, the strongest man in Greek myth, has fallen in love with the queen Omphale, and look what love has done to him. He sits hunched with a spindle, spinning wool like a servant, while Omphale, wearing his lion skin over her shoulder, pulls playfully at his ear. Ancient writers told this story as a lesson about the topsy-turvy power of love. Rubens painted it as a young man in Italy, probably in Genoa, and you can see what he had learned there. Hercules's enormous muscular torso is modelled on famous ancient sculptures he studied in Rome. Later owners included Queen Christina of Sweden and the Regent of France.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010060847",
+      "https://en.wikipedia.org/wiki/Hercules_and_Omphale_(Rubens)"
+    ]
+  },
+  {
+    "slug": "the-king-drinks",
+    "room": "north2",
+    "title": "The King Drinks",
+    "artist": "Jacob Jordaens",
+    "date": "c. 1638–1640",
+    "h_m": 1.52,
+    "w_m": 2.04,
+    "px": [
+      1453,
+      1057
+    ],
+    "blurb": "A Flemish family feast on Twelfth Night, when whoever found the bean in the cake became king for the evening.",
+    "facts": [
+      "Its full French title is \"The King Drinks, or Family Meal on the Feast of the Kings\", that is, Epiphany or Twelfth Night.",
+      "It was one of Jordaens's favourite subjects: he painted more than half a dozen versions.",
+      "The Louvre dates it to around 1638–1640.",
+      "Pictures like this were much admired in the late eighteenth century; Louis XVI also bought another Jordaens of a similar feast in 1791.",
+      "It belonged to J. E. Fiseau, an art dealer in Amsterdam, in the 1780s.",
+      "The Amsterdam dealer Fouquet bought it in Holland for Louis XVI in 1787.",
+      "It was shown at the opening of the Louvre in 1793 as \"A Flemish family meal\".",
+      "Jordaens spent almost his whole life in Antwerp and, after the deaths of Rubens and van Dyck, became the leading Flemish painter of his day."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_The_Bean_King_(Louvre).JPG",
+    "license": "Public domain",
+    "narration": "On the Feast of the Kings, Flemish families baked a bean into a cake, and whoever found it in their slice was crowned king for the night. Every time the king raised his glass, everyone had to shout: the king drinks! Jacob Jordaens loved this rowdy subject and painted it more than half a dozen times. Here the old king, wearing his crown, drinks deeply while the table erupts around him: someone pours wine, someone sings, someone has clearly had too much. Jordaens never studied in Italy like Rubens. He stayed in Antwerp all his life, and painted his neighbours as they really were.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059143",
+      "https://en.wikipedia.org/wiki/Jacob_Jordaens"
+    ]
+  },
+  {
+    "slug": "jordaens-four-evangelists",
+    "room": "north2",
+    "title": "The Four Evangelists",
+    "artist": "Jacob Jordaens",
+    "date": "c. 1625–1630",
+    "h_m": 1.34,
+    "w_m": 1.18,
+    "px": [
+      1560,
+      1785
+    ],
+    "blurb": "Four weather-beaten men gather round an open book: Jordaens's down-to-earth vision of the authors of the Gospels.",
+    "facts": [
+      "Saint John is the young man in the white robe in the foreground, and Saint Matthew stands at the far right, about to write.",
+      "Matthew's usual companion, an angel, is missing, and the other two evangelists cannot be identified for lack of attributes.",
+      "A head study of Abraham Grapheus, an official of the Antwerp painters' guild, was reused for Saint Matthew.",
+      "Some have read the scene as Christ among the Doctors or as the four Fathers of the Church, but the Louvre keeps the usual title.",
+      "It is dated around 1625–1630, as Jordaens reached his maturity.",
+      "It may be the Jordaens of the four evangelists listed in 1632 in the estate of the Amsterdam painter Pieter Lastman, Rembrandt's teacher, who also owned a copy of it.",
+      "Paillet bought it for Louis XVI at the comte de Vaudreuil's sale in 1784.",
+      "It is oil on canvas, 1.34 by 1.18 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Four_Evangelists_Jordaens_Louvre_Inv1404.jpg",
+    "license": "Public domain",
+    "narration": "These are the four evangelists, the authors of the Gospels, but they do not look like scholars. Three of them are wrinkled and sunburnt, like men who have spent their lives at hard work. They crowd shoulder to shoulder round an open book, frowning in concentration. The young man in the white robe is Saint John, and the old man at the far right, pen raised, is Saint Matthew. Jordaens painted his saints from real people. Matthew's face comes from a study of Abraham Grapheus, a familiar figure in the Antwerp painters' guild. The picture may once have belonged to Pieter Lastman, the teacher of Rembrandt.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062149",
+      "https://en.wikipedia.org/wiki/The_Four_Evangelists_(Jordaens)"
+    ]
+  },
+  {
+    "slug": "venus-asks-vulcan",
+    "room": "north2",
+    "title": "Venus Asking Vulcan for Arms for Aeneas",
+    "artist": "Anthony van Dyck",
+    "date": "c. 1630–1632",
+    "h_m": 2.2,
+    "w_m": 1.45,
+    "px": [
+      900,
+      1365
+    ],
+    "blurb": "Venus persuades her husband, the blacksmith god Vulcan, to forge armour for her mortal son Aeneas.",
+    "facts": [
+      "The subject comes from Book VIII of Virgil's Aeneid.",
+      "Aeneas was Venus's son by the mortal Anchises; her husband Vulcan agrees to forge his weapons.",
+      "The putto with arrows fluttering above Venus shows that Vulcan has given in after a night of love.",
+      "The canvas was enlarged at the top and bottom in the late seventeenth century; the original painted surface is 1.94 by 1.45 metres.",
+      "Its narrow upright format suggests it was made to hang over a chimneypiece, which explains the strong view from below.",
+      "It dates from van Dyck's second Antwerp period, around 1630–1632, with clear memories of Rubens and Titian.",
+      "Louis XIV acquired it between 1683 and 1709.",
+      "It was shown at the opening of the Louvre in 1793, and returned from wartime storage at the château de Montal in March 1946."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Venus_Asks_Vulcan_to_Cast_Arms_for_her_Son_Aeneas_-_WGA07447.jpg",
+    "license": "Public domain",
+    "narration": "Venus, goddess of love, has a favour to ask of her husband Vulcan, the blacksmith of the gods. She wants him to forge armour for Aeneas, her son by another man, the mortal Anchises. It is a delicate request, but Venus knows how to get her way. The little Cupid with his arrows overhead tells us that Vulcan has already said yes, after a night of love. The story comes from Virgil's Aeneid. Anthony van Dyck, who had worked in Rubens's studio as a young man, painted it around sixteen-thirty, and you can feel both Rubens and Titian in the warm flesh and glowing colour. The tall, narrow canvas was probably designed to hang above a fireplace.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062165",
+      "https://en.wikipedia.org/wiki/Venus_Asks_Vulcan_to_Forge_Arms_for_her_Son_Aeneas",
+      "https://en.wikipedia.org/wiki/Anthony_van_Dyck"
+    ]
+  },
+  {
+    "slug": "three-monkeys-stealing-fruit",
+    "room": "north2",
+    "title": "Three Monkeys Stealing Fruit",
+    "artist": "Frans Snyders",
+    "date": "c. 1640",
+    "h_m": 0.98,
+    "w_m": 1.47,
+    "px": [
+      2207,
+      1452
+    ],
+    "blurb": "Three monkeys raid a heaped basket of fruit in front of an open landscape: a late still life by Rubens's collaborator Snyders.",
+    "facts": [
+      "Its full French title adds \"with a glimpse of landscape\".",
+      "Monkeys were a popular motif and an old symbol of greed and excess; Snyders painted them often.",
+      "It is a late work, about 1640.",
+      "Combining an idyllic landscape with a still life came from Jan Fyt and Italian painting, and spread in Flanders in the 1640s.",
+      "It is signed at lower left \"F. Sneyders. f.\", an unusual form of his signature.",
+      "It belonged to Dr Louis La Caze, who bequeathed his great collection to the Louvre in 1869.",
+      "Snyders was one of the first specialist animal painters and often collaborated with Rubens, van Dyck and Jordaens.",
+      "It is oil on canvas, 0.98 by 1.47 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Frans_Snyders_-_Three_monkeys_stealing_fruits,_with_a_view_on_a_landscape.jpg",
+    "license": "Public domain",
+    "narration": "Someone has left a magnificent basket of fruit unattended, and the monkeys have moved in. One perches right on top of the pile, another reaches in from the side, and the fruit is about to go flying. Frans Snyders of Antwerp was one of the first painters to specialise in animals, and he regularly worked alongside Rubens, van Dyck and Jordaens. For Snyders's audience the thieving monkey was also a familiar symbol of greed and excess. Notice the open landscape on the left, a new fashion in Flanders around sixteen-forty.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059855",
+      "https://en.wikipedia.org/wiki/Frans_Snyders"
+    ]
+  },
+  {
+    "slug": "annunciation-van-der-weyden",
+    "room": "north2",
+    "title": "The Annunciation",
+    "artist": "Rogier van der Weyden",
+    "date": "15th century",
+    "h_m": 0.86,
+    "w_m": 0.93,
+    "px": [
+      1500,
+      1396
+    ],
+    "blurb": "The angel Gabriel greets the Virgin in a Flemish bedroom glowing with red cloth, brass and light.",
+    "facts": [
+      "It was the central panel of a triptych whose wings are in Turin.",
+      "The triptych was probably commissioned by a member of the Villa family, Italian bankers from Piedmont settled in the Netherlands, whose arms appear on the left wing in Turin.",
+      "It may have come from the church of San Domenico in Chieri, near Turin, where the Villa family founded chapels.",
+      "By 1635 the panels were in the collection of the house of Savoy in Turin.",
+      "Only this central panel was taken to Paris in 1799, after the war between Piedmont and France, and it was shown in the Louvre from 1800 as German school.",
+      "From 1816 to 1847 it was catalogued as Lucas van Leyden, and it was then left among anonymous fifteenth-century Flemish works until 1922.",
+      "It is oil on a wooden panel, 86 by 93 centimetres.",
+      "Rogier's paintings were exported to Italy and Spain in his lifetime, and by the late fifteenth century he had eclipsed Jan van Eyck in popularity."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Weyden,_Rogier_van_der,_Atelier_de_-_L%27Annonciation,_INV_1982_;_MR_813.jpg",
+    "license": "Public domain",
+    "narration": "The angel Gabriel has just arrived in Mary's bedroom, wrapped in a gold brocade cope, raising his hand in greeting. Mary kneels at her prayer book, turning towards him. Rogier van der Weyden sets this sacred moment in an ordinary Flemish home: a great red bed, a bench with cushions, a brass chandelier, a jug and a window full of daylight. Every object has meaning and every surface shines. This panel was the centre of a small altarpiece made for an Italian banking family living in the Netherlands, and its two wings are still in Turin. For more than a century the Louvre had no idea who painted it.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010061889",
+      "https://en.wikipedia.org/wiki/Rogier_van_der_Weyden"
+    ]
+  },
+  {
+    "slug": "madonna-of-jacob-floreins",
+    "room": "north2",
+    "title": "The Virgin and Child with Saints James and Dominic",
+    "artist": "Hans Memling",
+    "date": "c. 1485–1490",
+    "h_m": 1.3,
+    "w_m": 1.6,
+    "px": [
+      2560,
+      2056
+    ],
+    "blurb": "A Bruges spice merchant's family kneels before the Virgin and Child in Memling's luminous altarpiece, known as the Jacob Floreins Madonna.",
+    "facts": [
+      "It was commissioned for his family chapel by Jacob Floreins, a spice merchant in Bruges who died there in 1488.",
+      "It was very probably finished after his death, since his wife is shown dressed as a widow.",
+      "Saint James was Jacob's name saint; Saint Dominic was probably chosen because one of his daughters, shown in the habit, had become a Dominican nun.",
+      "It is a sacred conversation without side wings, a type popular in northern Italy but rare in Netherlandish painting.",
+      "The church setting opens onto a city street on the left and a country landscape on the right.",
+      "It seems to have gone to Spain with Floreins's Spanish widow, whose family came from Burgos.",
+      "A French general, Darmagnac, took it from Burgos during the occupation of Spain in 1808.",
+      "The Countess Duchâtel bequeathed it to the Louvre in 1878.",
+      "Memling trained in the Brussels workshop of Rogier van der Weyden and became one of the wealthiest citizens of Bruges."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant_entre_saint_Jacques_et_saint_Dominique_-_Hans_Memling_-_Mus%C3%A9e_du_Louvre_Peintures_RF_215.jpg",
+    "license": "Public domain",
+    "narration": "A whole family kneels in prayer in a Gothic church. On the left are the men: Jacob Floreins, a spice merchant of Bruges, with his sons. On the right are the women: his wife and daughters, one of them in a nun's habit. In the centre, the Virgin sits on a throne beneath a red canopy, with the Christ Child on her lap. Saint James, Jacob's patron saint, presents the father, and Saint Dominic watches over the mother. Jacob died in fourteen eighty-eight, and his wife already wears a widow's dress, so Hans Memling probably finished the picture after his death. Notice how the church opens onto a busy street and open country beyond.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010061672",
+      "https://en.wikipedia.org/wiki/Madonna_and_Child_with_Saint_James_and_Saint_Dominic",
+      "https://en.wikipedia.org/wiki/Hans_Memling"
+    ]
+  },
+  {
+    "slug": "the-tax-collectors",
+    "room": "north2",
+    "title": "The Tax Collectors",
+    "artist": "Marinus van Reymerswaele",
+    "date": "16th century",
+    "h_m": 0.94,
+    "w_m": 0.77,
+    "px": [
+      2088,
+      2560
+    ],
+    "blurb": "Two tax collectors in fantastic headgear count coins and fill a ledger: a biting satire of greed.",
+    "facts": [
+      "Marinus van Reymerswaele ran a large workshop that produced many versions of a few themes, among them tax collectors and a money changer and his wife.",
+      "A very similar version of the subject is in the National Gallery in London.",
+      "It is painted in oil on an oak panel, 94 by 77 centimetres.",
+      "It was sold in Paris at the Galerie Georges Petit in 1920 as a work by Marinus van Reymerswaele.",
+      "It was sold at Sotheby's in Monaco in 1988, where the museum bought it by pre-emption.",
+      "The purchase was made at the initiative of Michel Charasse, then budget minister, and the painting first hung in the Ministry of Finance.",
+      "It was sent back to the Louvre in 2001.",
+      "Marinus trained and worked in Antwerp before returning to his native northern Netherlands."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Les_collecteurs_d%27imp%C3%B4ts_-_Marinus_van_Reymerswale_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1989_6.jpg",
+    "license": "Public domain",
+    "narration": "Two men lean over a desk covered with coins and papers. One, in a tall crimson headdress, writes carefully in a ledger. The other, with a green turban, grins at us over his shoulder. Their clothes are absurdly fancy, their faces almost caricatures. Marinus van Reymerswaele painted this subject again and again, and his workshop turned out many versions, because people liked to laugh at greedy money men. There is a nice twist in this one's story. When the Louvre bought it in nineteen eighty-eight, the French budget minister arranged it, and for years the tax collectors hung in the Ministry of Finance.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010060930",
+      "https://en.wikipedia.org/wiki/Marinus_van_Reymerswaele"
+    ]
+  },
+  {
+    "slug": "nicholas-kratzer",
+    "room": "north2",
+    "title": "Nicolaus Kratzer",
+    "artist": "Hans Holbein the Younger",
+    "date": "1528",
+    "h_m": 0.83,
+    "w_m": 0.67,
+    "px": [
+      834,
+      1060
+    ],
+    "blurb": "Henry VIII's astronomer at work on a many-sided sundial, surrounded by his instruments.",
+    "facts": [
+      "Nicolaus Kratzer was a renowned maker of astronomical instruments who entered Henry VIII's service in 1519.",
+      "He settled in England for good, though he never learned to speak English properly.",
+      "He is shown aged 42, making a polyhedral sundial with ten faces.",
+      "The Latin inscription on the paper at lower left says it is a portrait from life of Nicolaus Kratzer of Munich, a Bavarian, in his forty-second year, 1528.",
+      "In a niche behind him is a cylindrical shepherd's dial set to March, April and May, perhaps the months when the portrait was painted.",
+      "Kratzer was a friend of Thomas More and of Holbein himself.",
+      "It belonged to the Earl of Arundel, then to the banker Everhard Jabach, whose wax seal is at lower left; Louis XIV bought it from Jabach in 1671.",
+      "A copy hangs in the National Portrait Gallery in London."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._-_Portrait_of_Nikolaus_Kratzer_-_WGA11530.jpg",
+    "license": "Public domain",
+    "narration": "Nicolaus Kratzer came from Munich and served Henry the Eighth of England as royal astronomer and maker of scientific instruments. Hans Holbein, his friend, shows him at work. In his hand is a half-finished sundial with ten faces, and his tools lie on the table in front of him. Behind him hang more instruments, including a little cylindrical shepherd's dial set to the spring months, perhaps when Holbein was painting. The note on the table, in Latin, tells us this is a portrait from life of Kratzer of Bavaria, aged forty-two, in fifteen twenty-eight. Kratzer lived in England for years, but apparently never mastered English.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062619",
+      "https://en.wikipedia.org/wiki/Portrait_of_Nicolaus_Kratzer"
+    ]
+  },
+  {
+    "slug": "william-warham",
+    "room": "north2",
+    "title": "William Warham, Archbishop of Canterbury",
+    "artist": "Hans Holbein the Younger",
+    "date": "1527",
+    "h_m": 0.82,
+    "w_m": 0.66,
+    "px": [
+      2034,
+      2560
+    ],
+    "blurb": "The aged Archbishop of Canterbury beside his jewelled cross and mitre, painted by Holbein on his first stay in England.",
+    "facts": [
+      "William Warham was Archbishop of Canterbury and Primate of England from 1503 until his death in 1532.",
+      "The painted label at upper right reads \"Anno Dm. MDXXVII. Etatis sue LXX\": in the year of the Lord 1527, aged 70.",
+      "His processional cross and his mitre stand beside him.",
+      "It hung at Lambeth Palace, the archbishops' residence in London, and by 1572 belonged to his successor Archbishop Matthew Parker.",
+      "In 1641 it was recorded in the Earl of Arundel's house, Tart Hall, together with a portrait of Erasmus.",
+      "Arundel took it to the Netherlands in 1642; the banker Everhard Jabach bought it at a sale in Utrecht in 1662.",
+      "Jabach's wax seal, with his motto \"Vivit post funera virtus\", is at lower left. Louis XIV bought the portrait from him in 1671.",
+      "It is painted on an oak panel, 82 by 66 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:F4516_Louvre_INV1344_Hans_Holbein_le_Jeune_William_Warham_rwk.jpg",
+    "license": "Public domain",
+    "narration": "William Warham was the most powerful churchman in England, Archbishop of Canterbury for almost thirty years. Holbein painted him in fifteen twenty-seven, at the age of seventy, as the label at the top right tells us. He sits behind a rich gold cushion, his hands resting on it, with his jewelled processional cross on one side and his mitre on the other. Yet the face is not grand at all: it is tired, wary and very human. The portrait stayed at Lambeth Palace for decades before beginning its travels to Paris.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062618",
+      "https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger"
+    ]
+  },
+  {
+    "slug": "archangel-leaves-tobias",
+    "room": "rembrandt",
+    "title": "The Archangel Raphael Leaving Tobias and His Family",
+    "artist": "Rembrandt",
+    "date": "1637",
+    "h_m": 0.66,
+    "w_m": 0.52,
+    "px": [
+      795,
+      1045
+    ],
+    "blurb": "The angel who healed old Tobit's blindness reveals himself and soars away, while the family falls to the ground in awe.",
+    "facts": [
+      "Old Tobit has recovered his sight thanks to the archangel Raphael's remedy, and gives thanks to God with his son Tobias, as told in the Book of Tobit, chapter 12.",
+      "Behind them are Anna, Tobit's wife, and Sarah, the wife of Tobias, neither of whom the Bible places in this scene.",
+      "The signature and date at lower left, \"Rembrandt f. 1637\", were added later, but the date fits the style.",
+      "It shows Rembrandt's first great Baroque manner; the composition draws on Maarten van Heemskerck and Jan Pynas.",
+      "It belonged to the comte de Fraula in Brussels, whose collection was sold in 1738, and then to the prince de Carignan in Paris.",
+      "Louis XV bought it from Carignan's heirs in 1742, probably on the advice of the painter Hyacinthe Rigaud.",
+      "It was shown at the opening of the Louvre in 1793.",
+      "It is oil on a wooden panel, 66 by 52 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_De_aartsengel_verlaat_Tobias_en_zijn_gezin._1637.jpg",
+    "license": "Public domain",
+    "narration": "In the Bible's Book of Tobit, a young man named Tobias makes a long journey with a mysterious companion, who helps him cure his old father's blindness. Only at the end does the companion reveal who he really is: the archangel Raphael. This is that moment. The angel bursts upwards into a blaze of light, and the family below drop to their knees, stunned. Old Tobit, his sight restored, bows to the ground beside his son. Rembrandt was about thirty, and this is his dramatic early Baroque style at its most theatrical. Louis the Fifteenth bought this little panel in seventeen forty-two.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062024",
+      "https://en.wikipedia.org/wiki/The_Archangel_Raphael_Leaving_Tobias%27_Family"
+    ]
+  },
+  {
+    "slug": "philosopher-in-meditation",
+    "room": "rembrandt",
+    "title": "Philosopher in Meditation",
+    "artist": "Rembrandt",
+    "date": "1632",
+    "h_m": 0.28,
+    "w_m": 0.34,
+    "px": [
+      2560,
+      2084
+    ],
+    "blurb": "An old man sits by a window at the foot of a great spiral staircase: one of the most famous small pictures in the Louvre.",
+    "facts": [
+      "The title is a traditional one from the eighteenth century; the Louvre now calls it Philosopher in Contemplation.",
+      "It is signed and dated at lower left \"RHL van Rijn 1632\", now barely legible.",
+      "It was painted at the turning point between Rembrandt's years in Leiden and his move to Amsterdam.",
+      "Recent scholarship suggests it actually shows Tobit and Anna waiting for their son Tobias, as described in an auction catalogue of 1738.",
+      "In Paris it was paired with a similar small picture of a figure with a spiral staircase, and the two were sold as \"philosophers\".",
+      "Its owners included the marquis de Voyer, the comte de Vence and the duc de Choiseul, whose wax seal is on the back.",
+      "Writers from George Sand, Gautier and Michelet to Proust, Valéry and Aldous Huxley mentioned it.",
+      "It is oil on an oak panel only 28 by 34 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt-Philosophe_en_m%C3%A9ditation-1632-Louvre.jpg",
+    "license": "CC BY 3.0 (photo by Curiographe); artwork public domain",
+    "narration": "This tiny panel, not much bigger than a sheet of paper, has fascinated people for three centuries. An old man sits with his hands folded beside a window, bathed in golden light. Beside him a wooden staircase spirals up into darkness, and on the other side a woman tends a fire. Everything else dissolves into shadow. In eighteenth-century Paris it was called the Philosopher in Meditation, and it became a kind of emblem of thought itself. Writers from George Sand to Marcel Proust and Aldous Huxley wrote about it. Today some scholars think it shows something simpler: old Tobit and his wife Anna, waiting for their son to come home.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062022",
+      "https://en.wikipedia.org/wiki/Philosopher_in_Meditation"
+    ]
+  },
+  {
+    "slug": "saint-matthew-and-the-angel",
+    "room": "rembrandt",
+    "title": "Saint Matthew and the Angel",
+    "artist": "Rembrandt",
+    "date": "1661",
+    "h_m": 0.96,
+    "w_m": 0.81,
+    "px": [
+      1755,
+      2094
+    ],
+    "blurb": "An angel leans in to whisper to the evangelist Matthew as he writes his Gospel: a late, life-size Rembrandt.",
+    "facts": [
+      "It is signed and dated at middle right \"Rembrandt f. 1661\".",
+      "Matthew sits at a table with his pen on the open book and his left hand at his tangled beard, while the angel lays a hand on his shoulder and speaks to him.",
+      "The figures are half-length and life-size.",
+      "It is not certain that it belonged to a series of apostles or evangelists, like those painted by Rubens and van Dyck.",
+      "The idea that the angel has the features of Rembrandt's son Titus remains pure conjecture.",
+      "Rembrandt's arrangement, with the angel acting as an assistant, was influenced by an earlier work by Frans Hals.",
+      "It belonged to the comte d'Angiviller, director of Louis XVI's royal buildings; it was seized at the Revolution when he emigrated and entered the Louvre in 1794.",
+      "It is oil on canvas, 96 by 81 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Saint_Matthew_and_the_angel.jpg",
+    "license": "Public domain",
+    "narration": "Saint Matthew sits at his desk, pen resting on the page, one hand lost in his tangled grey beard. He is gazing into the distance, searching for the next words of his Gospel. And there, at his shoulder, a fair-haired angel leans in and quietly speaks into his ear. Rembrandt painted this in sixteen sixty-one, late in his life, when his brushwork had become broad and rough and his colours warm and glowing. People have long wondered whether the gentle angel has the face of his son Titus, whose portrait hangs in this room. It is a lovely idea, but nobody can prove it.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059269",
+      "https://en.wikipedia.org/wiki/Saint_Matthew_and_the_Angel_(Rembrandt)"
+    ]
+  },
+  {
+    "slug": "titus-van-rijn",
+    "room": "rembrandt",
+    "title": "Titus, the Artist's Son",
+    "artist": "Rembrandt",
+    "date": "c. 1662",
+    "h_m": 0.72,
+    "w_m": 0.56,
+    "px": [
+      2000,
+      2560
+    ],
+    "blurb": "Rembrandt's son Titus, about twenty, in a beret and fur: probably the last certain portrait of him.",
+    "facts": [
+      "Titus van Rijn (1641–1668) was Rembrandt's son, and a painter himself.",
+      "Since 1873 it has been recognised as Titus; before that it long passed for a portrait of the young Rembrandt himself.",
+      "It is dated around 1662 and is probably the latest portrait that certainly shows Titus.",
+      "The Louvre notes a certain heaviness compared with the undisputed portraits of Titus in Rotterdam, Vienna and Amsterdam, and wonders whether Titus, himself a painter, had help from his father.",
+      "Catherine the Great bought it in 1780 with the whole collection of the comte de Baudouin, for the Hermitage in Saint Petersburg.",
+      "The Soviet state sold it in 1930; it passed through Calouste Gulbenkian and Georges Wildenstein to the Paris wine merchant Étienne Nicolas.",
+      "It was bought for Hitler's planned museum in Linz in 1942 and recovered in Germany in 1945.",
+      "Étienne Nicolas gave it to the Louvre in 1948."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_Portrait_of_Titus_van_Rijn.jpg",
+    "license": "Public domain",
+    "narration": "This young man is Titus, Rembrandt's son, who was about twenty when this was painted, and who also learned to paint. Some experts even wonder whether Titus had a hand in this picture, with his father's help. For a long time nobody knew who he was: in the eighteenth century the picture was sold as a portrait of the young Rembrandt himself. It has travelled further than almost any painting in this room. Catherine the Great bought it for the Hermitage, the Soviet government sold it in nineteen thirty, and in the Second World War it was acquired for Hitler's planned museum, before a Paris collector gave it to the Louvre.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010061070",
+      "https://en.wikipedia.org/wiki/Rembrandt"
+    ]
+  },
+  {
+    "slug": "hendrickje-stoffels",
+    "room": "rembrandt",
+    "title": "Hendrickje Stoffels",
+    "artist": "Rembrandt",
+    "date": "c. 1654",
+    "h_m": 0.74,
+    "w_m": 0.61,
+    "px": [
+      2103,
+      2560
+    ],
+    "blurb": "Rembrandt's companion Hendrickje in a velvet beret and fur, painted in his warm, Venetian-inspired late manner.",
+    "facts": [
+      "Since 1883 the sitter has convincingly been identified as Hendrickje Stoffels (1625–1662), Rembrandt's companion after the death of his wife Saskia in 1642.",
+      "She wears a velvet beret, as the French title says.",
+      "The Louvre calls it a typical neo-Venetian display from Rembrandt's mature and last years.",
+      "It is dated around 1654.",
+      "It inspired Joris-Karl Huysmans in his novel Marthe, published in Brussels in 1876.",
+      "It was sold in the duc de La Vallière's sale in 1781 as \"Portrait of a beautiful woman\".",
+      "Paillet bought it for Louis XVI at the comte de Vaudreuil's sale in 1784.",
+      "It is oil on canvas, 74 by 61 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Hendrickje_Stoffels_au_b%C3%A9ret_de_velours_-_Rembrandt_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1751_;_MR_941_-_photo_2.jpg",
+    "license": "Public domain",
+    "narration": "After Rembrandt's wife Saskia died, a young woman named Hendrickje Stoffels became his companion. Most scholars believe this is her. She wears a velvet beret and a fur wrap, with earrings and a jewel at her breast, and she looks out at us with calm, steady eyes. Notice how Rembrandt builds her up from thick, warm paint, in a rich manner he learned from the great Venetian painters. In the eighteenth century, before anyone knew her name, this was sold simply as the portrait of a beautiful woman. Louis the Sixteenth bought it in seventeen eighty-four.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062019",
+      "https://en.wikipedia.org/wiki/Rembrandt"
+    ]
+  },
+  {
+    "slug": "rembrandt-bare-headed-gold-chain",
+    "room": "rembrandt",
+    "title": "Self-Portrait, Bare-Headed",
+    "artist": "Rembrandt",
+    "date": "1633",
+    "h_m": 0.6,
+    "w_m": 0.47,
+    "px": [
+      1405,
+      1810
+    ],
+    "blurb": "The 27-year-old Rembrandt in an oval self-portrait, with a soldier's gorget and gold chain.",
+    "facts": [
+      "It is an oval panel, signed and dated at middle right \"Rembrandt f. 1633\".",
+      "Under his clothes Rembrandt wears a gorget, a piece of armour for the throat that appears in several of his self-portraits.",
+      "The Louvre sees the gorget as part of his taste for disguises, here as a soldier.",
+      "The background looks curiously unfinished, which makes the face stand out all the more strongly.",
+      "An X-ray of Rembrandt's 1632 self-portrait in Glasgow shows an underlying sketch of a self-portrait like this one.",
+      "It was already in the Louvre at the start of the nineteenth century, though its earlier history is unknown.",
+      "It is oil on a wooden panel, 60 by 47 centimetres.",
+      "Rembrandt left about three hundred paintings, three hundred etchings and several hundred drawings."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_selfportrait_Louvre_1744.jpg",
+    "license": "Public domain",
+    "mask": true,
+    "narration": "Rembrandt painted himself more often than almost any other artist, and loved to dress up for the part. Here, at twenty-seven, he is bare-headed, his curly hair loose, with a gold chain over his shoulder and, under his clothes, a steel gorget, the throat-guard of a soldier. It is a costume, a role. He was newly famous in Amsterdam, and he looks it: confident, alert, a little defiant. Notice how unfinished the background is, almost bare, so that the face leaps out at you. This is one of three self-portraits by Rembrandt in this room; compare him here with the old man at the easel nearby.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010064370",
+      "https://en.wikipedia.org/wiki/Rembrandt"
+    ]
+  },
+  {
+    "slug": "maerten-soolmans",
+    "room": "rembrandt",
+    "title": "Maerten Soolmans",
+    "artist": "Rembrandt",
+    "date": "1634",
+    "h_m": 2.1,
+    "w_m": 1.345,
+    "px": [
+      1630,
+      2560
+    ],
+    "blurb": "A wealthy young Amsterdam bridegroom, life-size and full-length, in black silk and lace rosettes.",
+    "facts": [
+      "Rembrandt painted Maerten Soolmans (1613–1641) and his bride Oopjen Coppit as a pair for their wedding in 1634.",
+      "Full-length, life-size wedding portraits are unusual in Rembrandt's work.",
+      "It is signed at lower left \"Rembrandt f. 1634\".",
+      "He wears rich black clothes with a lace collar, lace rosettes at his waist and on his shoes, and holds a glove in his outstretched hand.",
+      "The two portraits have always hung side by side, in Amsterdam or in Paris, since they were painted.",
+      "They were sold to the Rothschilds in 1877 and stayed in that family until 2015.",
+      "In 2015 the Louvre and the Rijksmuseum each paid half of the €160 million price, a record for Rembrandt; the Rijksmuseum owns this portrait and the Louvre owns Oopjen's.",
+      "It is oil on canvas, 2.10 by 1.345 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Marten_Soolmans_(1613-1641),_by_Rembrandt.jpg",
+    "license": "Public domain",
+    "narration": "Meet the groom. Maerten Soolmans was a wealthy young man of twenty-one when he married Oopjen Coppit in sixteen thirty-four, and he wanted the world to see it. Rembrandt painted him life-size and from head to toe, which was rare for a private citizen. Look at the clothes: black silk, a broad lace collar, and enormous lace rosettes at his knees and on his shoes, the height of fashion. He steps towards his bride, whose portrait hangs beside him. These two have never been separated. In twenty fifteen the Louvre and the Rijksmuseum bought them together, for a record price, and the couple now belong to both museums.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010364287",
+      "https://en.wikipedia.org/wiki/Pendant_portraits_of_Maerten_Soolmans_and_Oopjen_Coppit"
+    ]
+  },
+  {
+    "slug": "oopjen-coppit",
+    "room": "rembrandt",
+    "title": "Oopjen Coppit",
+    "artist": "Rembrandt",
+    "date": "1634",
+    "h_m": 2.1,
+    "w_m": 1.345,
+    "px": [
+      1623,
+      2560
+    ],
+    "blurb": "Rembrandt's full-length portrait of the bride Oopjen Coppit, in black silk and lace, holding a fan of ostrich feathers.",
+    "facts": [
+      "It was painted in 1634 with its pendant, the portrait of her husband Maerten Soolmans.",
+      "The Louvre's French title describes her costume as being in the French fashion.",
+      "She holds a black ostrich-feather fan on a gold chain and lightly lifts her black silk gown as she steps forward.",
+      "After Maerten's death she married Maerten Daey, and the two portraits are recorded in his house in Amsterdam in 1659.",
+      "In 1799 the pair were sold for 12,000 florins to the Amsterdam collector Pieter van Winter, and they later passed to the Van Loon family.",
+      "Baron Gustave de Rothschild bought them in 1877.",
+      "France bought this portrait in 2015 with exceptional support from the Banque de France, while the Netherlands bought her husband's.",
+      "It is oil on canvas, 2.10 by 1.345 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Oopjen_Coppit_(1611-1689)_Portret_van_Oopjen_Coppit,_SK-C-1768.jpg",
+    "license": "CC0 1.0 (Rijksmuseum); artwork public domain",
+    "narration": "And here is the bride, Oopjen Coppit, twenty-three years old in sixteen thirty-four. She steps forward in a gown of black silk with a lace collar and lace cuffs, pearls at her neck, holding a fan of black ostrich feathers on a gold chain. Her clothes are a statement of wealth, and Rembrandt paints the shine of the silk and the transparency of the lace with dazzling skill. Oopjen outlived her husband by almost fifty years and married again, but she kept these two portraits together. For three and a half centuries they hung side by side, and in twenty fifteen France bought her portrait, the Netherlands his.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010249522",
+      "https://en.wikipedia.org/wiki/Pendant_portraits_of_Maerten_Soolmans_and_Oopjen_Coppit"
+    ]
+  },
+  {
+    "slug": "landscape-with-a-castle",
+    "room": "rembrandt",
+    "title": "Landscape with a Castle",
+    "artist": "Rembrandt",
+    "date": "c. 1640–1642",
+    "h_m": 0.44,
+    "w_m": 0.6,
+    "px": [
+      1355,
+      1030
+    ],
+    "blurb": "An imaginary castle catches the last light above a darkening valley: one of Rembrandt's rare painted landscapes.",
+    "facts": [
+      "The Louvre calls it an imaginary view, and dates it around 1640–1642; other scholars have proposed dates from 1640 to 1654.",
+      "It was left somewhat unfinished: the sky was painted first and is fully coloured and finished.",
+      "Rembrandt did not sign it.",
+      "The castle has been compared to the Mausoleum of Augustus in Rome, and to English medieval buildings drawn by Rembrandt.",
+      "It is first recorded in 1692 in Delft, in the estate of Geertruyt Brasser, as \"a castle by Rembrandt\".",
+      "Count Pavel Stroganov bought it in Saint Petersburg in 1859; after the Russian Revolution it went to the Hermitage, and the Soviet state secretly sold it in 1932.",
+      "In 1942 the collector Étienne Nicolas sold it, with the portrait of Titus, to Hitler for his planned museum in Linz.",
+      "It was returned after the war, and Nicolas gave it to the Louvre in 1948."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Landschaft_mit_Geb%C3%A4uden.jpg",
+    "license": "Public domain",
+    "narration": "Rembrandt painted very few landscapes, and this is not a real place. A great castle with a domed tower stands on a hill, catching the last of the light, while the valley below sinks into evening shadow. A rider and a few small figures make their way along the road. Look at the sky: Rembrandt painted it first and finished it completely, but left much of the land sketchy, as if he had stopped to look and decided it was enough. This little panel shares a remarkable history with the portrait of Titus in this room. Both went to Hitler in nineteen forty-two, and both came home to Paris after the war.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010063391",
+      "https://en.wikipedia.org/wiki/Landscape_with_a_Castle"
+    ]
+  },
+  {
+    "slug": "saint-sebastian-tended-by-irene",
+    "room": "latour",
+    "title": "Saint Sebastian Tended by Irene",
+    "artist": "Georges de La Tour",
+    "date": "c. 1649",
+    "h_m": 1.67,
+    "w_m": 1.31,
+    "px": [
+      1992,
+      2560
+    ],
+    "blurb": "By the light of a single torch, Irene and her companions find the wounded Sebastian: La Tour's largest and most ambitious night scene.",
+    "facts": [
+      "Saint Sebastian lies in the foreground with an arrow in his abdomen; Saint Irene kneels beside him with a torch and gently holds his hand.",
+      "A tear runs down Irene's cheek, and three other women express their grief in different ways at the right.",
+      "It is one of the largest known paintings by La Tour and his most ambitious composition.",
+      "It was discovered in 1945 by Jean Philippot in the parish church of Bois-Anzeray in Normandy.",
+      "A version in Berlin was long thought to be the original, until the two were compared at the La Tour exhibition at the Orangerie in 1972; the Berlin picture is now considered a studio copy.",
+      "Laboratory study found changes of mind under the Louvre picture, and costly lapis lazuli in the veil of the woman at the centre, a pigment not used in the Berlin version.",
+      "It may be the Saint Sebastian that the town of Lunéville paid La Tour 700 livres for and gave to the governor of Lorraine, the maréchal de La Ferté, at the end of 1649.",
+      "Long exposure to damp in the church has left a whitish haze in parts of the paint, especially in Sebastian's flesh.",
+      "The Société des Amis du Louvre bought it from the commune of Bois-Anzeray and gave it to the museum in 1979."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_004.jpg",
+    "license": "Public domain",
+    "narration": "Saint Sebastian was a Roman soldier condemned to be shot with arrows for his Christian faith. He was left for dead, but a widow named Irene came at night to tend his wounds. Georges de La Tour shows that silent night. A single torch lights the scene. Sebastian lies pale and still, an arrow in his side. Irene kneels and takes his hand, and if you look closely, a tear is running down her cheek. Around her, the other women grieve, each in her own way. This painting was found in nineteen forty-five in a damp village church in Normandy, and only in nineteen seventy-two was it proved to be La Tour's original.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010063004",
+      "https://en.wikipedia.org/wiki/Saint_Sebastian_Tended_by_Saint_Irene_(Georges_de_La_Tour,_Louvre)"
+    ]
+  },
+  {
+    "slug": "the-peasant-meal",
+    "room": "latour",
+    "title": "The Peasant Meal",
+    "artist": "Louis Le Nain",
+    "date": "1642",
+    "h_m": 0.97,
+    "w_m": 1.22,
+    "px": [
+      2560,
+      1977
+    ],
+    "blurb": "A grave, silent gathering of country people around bread and wine: the most famous picture by the Le Nain brothers.",
+    "facts": [
+      "It is signed and dated at lower left \"Lenain fecit an. 1642\".",
+      "The Louvre attributes it to Louis Le Nain together with his brother Antoine.",
+      "It reappeared in 1860 in the collection of Dr Louis La Caze, who bequeathed it to the Louvre in 1869.",
+      "Théophile Thoré, the critic who rediscovered Vermeer, was the first to publish it, and suggested it should be called Hospitality.",
+      "Thoré thought the brothers had interpreted, in their own way, the Bible scene of Christ sharing bread and wine.",
+      "It has since been read as a Protestant Last Supper, a Jansenist vision and a scene of Christian charity.",
+      "The setting is artificial: a costly four-poster bed stands beside a simple plank used as a table.",
+      "The brothers reused the same models: the woman at the left also appears in their painting The Cart, also in the Louvre.",
+      "It is oil on canvas, 97 by 122 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Nain_-_Repas_de_paysans_(1642).jpg",
+    "license": "Public domain",
+    "narration": "Nobody in this room is speaking. Three men sit at a table with bread and a glass of wine, while women and children stand quietly around them. One man looks straight out at us. Their clothes are worn, and one sits barefoot, but their faces are serious and dignified. The Le Nain brothers painted country people with a gravity usually reserved for saints and kings. When this picture reappeared in eighteen sixty, the critic Théophile Thoré, who also rediscovered Vermeer, thought it should be called Hospitality, and saw in the bread and wine an echo of the Last Supper. People have argued about its hidden meaning ever since.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059565"
+    ]
+  },
+  {
+    "slug": "the-cart-le-nain",
+    "room": "latour",
+    "title": "The Cart",
+    "artist": "Louis Le Nain",
+    "date": "1641",
+    "h_m": 0.56,
+    "w_m": 0.72,
+    "px": [
+      2560,
+      1931
+    ],
+    "blurb": "Children perched on a hay cart under a pale stormy sky: one of the most famous and puzzling pictures by the Le Nain brothers.",
+    "facts": [
+      "It is signed and dated at lower left \"Lenain fecit 1641\".",
+      "The Louvre attributes it to Louis Le Nain together with his brother Antoine.",
+      "Its pale, chalky colouring of grey and ochre, lifted by touches of green, lemon yellow and red, is highly unusual.",
+      "In 1899 the novelist Joris-Karl Huysmans explained its whitish tone as the pallid light that often comes before a storm.",
+      "The historian Neil MacGregor pointed out in 1979 that the children are well dressed and well fed, and not poor peasants.",
+      "Jean-Pierre Cuzin suggested in 1994 that the seated woman with the children might be one of the Sisters of Charity organised by Vincent de Paul in the 1640s.",
+      "It belonged to the comte de Saint-Albin and was bequeathed to the Louvre by his son in 1879.",
+      "It has been transferred onto a new canvas; it measures 56 by 72 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Louis_Le_Nain_-_La_Charrette.jpg",
+    "license": "Public domain",
+    "narration": "A big wooden cart stands outside a farmhouse, piled high with hay, and children have climbed on top of it. A woman sits in the foreground holding a baby, with farm animals around her. Look at the strange colours: pale greys and ochres, chalky whites, with just a few touches of red and lemon yellow. The writer Huysmans thought it looked like the eerie light before a storm. For a long time people assumed these were poor peasants. But look again: the children's clothes are clean and in good repair, and they look healthy. These may be the families of small landowners, painted with quiet respect.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066434"
+    ]
+  },
+  {
+    "slug": "poussin-self-portrait",
+    "room": "latour",
+    "title": "Self-Portrait",
+    "artist": "Nicolas Poussin",
+    "date": "1650",
+    "h_m": 0.98,
+    "w_m": 0.74,
+    "px": [
+      1152,
+      1500
+    ],
+    "blurb": "Poussin at 56 presents himself as the painter-philosopher, framed by canvases in his Roman studio.",
+    "facts": [
+      "It is one of only two self-portraits painted by Poussin; the other, made for Jean Pointel, is in Berlin.",
+      "He painted it for his friend and patron Paul Fréart de Chantelou, who had asked for it from 1647.",
+      "Poussin wrote to Chantelou that he was lazy about this work, which gave him little pleasure and for which he had little practice.",
+      "The Latin inscription says it is the likeness of Nicolas Poussin of Les Andelys, painter, aged 56, in Rome in the jubilee year 1650.",
+      "On his little finger he wears a ring with a pyramid-cut diamond, a Stoic symbol of strength and constancy.",
+      "According to Bellori, the woman in the background, with an eye on her diadem, is an allegory of Painting, and the two arms embracing her represent the love of painting.",
+      "It stayed with Chantelou's heirs until it entered the national collection in 1797.",
+      "It is oil on canvas, 98 by 74 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_078.jpg",
+    "license": "Public domain",
+    "narration": "Nicolas Poussin was the most admired French painter of his century, yet he spent almost his whole career in Rome. His friend Chantelou begged him for a self-portrait, and Poussin grumbled in a letter that it was a job he did not enjoy. The result became the model image of the painter as philosopher. He wears a dark gown and looks straight at us, his hand resting on a document tied with a red ribbon. Behind him stand stacked canvases, and on one of them a woman with an eye on her crown, the allegory of Painting. The ring on his little finger carries a pyramid-shaped diamond, a symbol of strength and constancy.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010065384",
+      "https://en.wikipedia.org/wiki/Nicolas_Poussin"
+    ]
+  },
+  {
+    "slug": "poussin-spring",
+    "room": "latour",
+    "title": "Spring, or The Earthly Paradise",
+    "artist": "Nicolas Poussin",
+    "date": "1660–1664",
+    "h_m": 1.18,
+    "w_m": 1.6,
+    "px": [
+      2024,
+      1503
+    ],
+    "blurb": "Adam and Eve in the Garden of Eden, early on the first morning of the world: the first of Poussin's Four Seasons.",
+    "facts": [
+      "The Four Seasons, painted in Rome between 1660 and 1664 for the duc de Richelieu, great-nephew of the cardinal, were Poussin's last set of paintings.",
+      "Each season is shown by an Old Testament story: for Spring, Adam and Eve in the Garden of Eden.",
+      "The series also follows the times of day, and Spring is early morning.",
+      "No earlier example of this choice of subjects is known; seasons were usually shown by allegories, gods or farm labours.",
+      "Poussin was ill and suffered from a tremor in his hands while he painted them.",
+      "The painter Sébastien Bourdon preferred this picture above the other three when the series was discussed in Paris.",
+      "The paintings were acquired for Louis XIV in December 1665, together with nine other works by Poussin.",
+      "It is oil on canvas, 1.18 by 1.60 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Le_Printemps.jpg",
+    "license": "Public domain",
+    "narration": "At the end of his life, old and ill, with a tremor in his hands, Nicolas Poussin painted four great landscapes of the seasons. Instead of the usual farm work or pagan gods, he chose a story from the Bible for each one. This is Spring, and the story is the very beginning: Adam and Eve in the Garden of Eden. It is early morning. The trees are fresh and green, and the light is soft. Look for the tiny figures of Adam and Eve in the meadow, as Eve points out the forbidden fruit to Adam. High in the clouds, the Creator moves away. There is no serpent yet. Everything is calm, but we know what comes next.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062521",
+      "https://en.wikipedia.org/wiki/The_Four_Seasons_(Poussin)"
+    ]
+  },
+  {
+    "slug": "poussin-summer",
+    "room": "latour",
+    "title": "Summer, or Ruth and Boaz",
+    "artist": "Nicolas Poussin",
+    "date": "1660–1664",
+    "h_m": 1.18,
+    "w_m": 1.6,
+    "px": [
+      2560,
+      1858
+    ],
+    "blurb": "At harvest time, the landowner Boaz meets Ruth gleaning in his fields: the second of Poussin's Four Seasons.",
+    "facts": [
+      "For Summer, Poussin chose Boaz discovering Ruth gleaning in his fields, from the Book of Ruth.",
+      "The series follows the times of day, and Summer is midday.",
+      "Ruth and Boaz were ancestors of King David, so the scene was read as the beginning of the genealogy of Christ.",
+      "Charles Le Brun, who did not think much of Spring and Autumn, praised Summer above the rest.",
+      "Sébastien Bourdon gave a lecture on Summer at the Royal Academy of Painting and Sculpture on 2 May 1671.",
+      "Félibien wrote that the Seasons showed the strength and beauty of the painter's genius but also the weakness of his hand.",
+      "During the Revolution it was sent to the special museum of the French school at Versailles and returned to the Louvre in 1808.",
+      "It is oil on canvas, 1.18 by 1.60 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_L%27%C3%89t%C3%A9_ou_Ruth_et_Booz.jpg",
+    "license": "Public domain",
+    "narration": "It is midday at harvest time. Reapers swing their sickles through a golden field of wheat, others bind the sheaves, and a team of horses works at the back. In the foreground a young widow named Ruth kneels before Boaz, the owner of the field. She has come to glean, to pick up the ears the reapers leave behind, and Boaz has told his men to let her. In the Bible story they marry, and become ancestors of King David. This is Summer, the second of Poussin's Four Seasons. When the series arrived in Paris, the great court painter Charles Le Brun said this was the finest of the four.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062513",
+      "https://en.wikipedia.org/wiki/The_Four_Seasons_(Poussin)"
+    ]
+  },
+  {
+    "slug": "poussin-autumn",
+    "room": "latour",
+    "title": "Autumn, or The Grapes of the Promised Land",
+    "artist": "Nicolas Poussin",
+    "date": "1660–1664",
+    "h_m": 1.17,
+    "w_m": 1.6,
+    "px": [
+      1500,
+      1107
+    ],
+    "blurb": "Two spies carry a gigantic bunch of grapes back from the Promised Land: the third of Poussin's Four Seasons.",
+    "facts": [
+      "For Autumn, Poussin chose the Israelite spies returning with grapes from the Promised Land of Canaan, from the Book of Numbers.",
+      "The series follows the times of day, and Autumn is evening.",
+      "The Louvre reads the giant bunch of grapes as a figure of Christ, the mystic grape.",
+      "Félibien recorded that Poussin began the four landscapes in 1660 and finished them in 1664 for the duc de Richelieu.",
+      "The series entered Louis XIV's collection in 1665 and was hung at Trianon-sous-Bois in 1695 and later at the château de Meudon.",
+      "It was shown at the opening of the Louvre in 1793.",
+      "It is oil on canvas, 1.17 by 1.60 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Poussin_-_L%27Automne,_1660-1664,_INV_7305_;_MR_2340.jpg",
+    "license": "Public domain",
+    "narration": "In the Book of Numbers, Moses sends spies ahead into Canaan, the land God has promised to his people. They come back with proof of how rich it is: a bunch of grapes so huge that two men must carry it on a pole. Here they are, striding through an autumn landscape in the evening light, while behind them a woman on a ladder gathers fruit from a tree. This is Autumn, the third of Poussin's Four Seasons. For Christian viewers the great cluster of grapes also stood for Christ himself, and for the wine of the Eucharist. Poussin finished the series in sixteen sixty-four, a year before he died.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062440",
+      "https://en.wikipedia.org/wiki/The_Four_Seasons_(Poussin)"
+    ]
+  },
+  {
+    "slug": "poussin-winter",
+    "room": "latour",
+    "title": "Winter, or The Flood",
+    "artist": "Nicolas Poussin",
+    "date": "1660–1664",
+    "h_m": 1.18,
+    "w_m": 1.6,
+    "px": [
+      2024,
+      1492
+    ],
+    "blurb": "People struggle against the rising waters of the Flood under a dark sky: the last and most famous of Poussin's Four Seasons.",
+    "facts": [
+      "For Winter, Poussin chose the Flood from the Book of Genesis.",
+      "The series follows the times of day, and Winter is night.",
+      "In 1665 the collector Loménie de Brienne declared this the best of the four, at a gathering of Paris art lovers in the duc de Richelieu's house.",
+      "Nicolas Loir lectured on it at the Royal Academy of Painting and Sculpture on 4 August 1668.",
+      "In the nineteenth century it was the most admired of the four, and William Hazlitt called it the finest historical landscape in the world.",
+      "On 9 July 1907 a deranged man slashed the canvas seven times with a knife; it was then transferred onto a new canvas, which weakened it considerably.",
+      "During the Revolution it stayed at the Louvre while the other three Seasons were sent to Versailles.",
+      "It is oil on canvas, 1.18 by 1.60 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_L%27Hiver_ou_Le_D%C3%A9luge.jpg",
+    "license": "Public domain",
+    "narration": "The last of Poussin's Four Seasons is Winter, and its story is the Flood. Night has fallen and the world is drowning. Under a dark sky split by lightning, an old man clings to a plank, a family struggles to lift their child to safety, and survivors scramble onto the rocks. A snake glides across the stone, a sinister reminder of the Garden of Eden. In the nineteenth century this was one of the most admired paintings in the Louvre, and the English writer William Hazlitt called it the finest historical landscape in the world. Its fame came at a price: in nineteen-oh-seven a man attacked it with a knife.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066113",
+      "https://en.wikipedia.org/wiki/The_Four_Seasons_(Poussin)"
+    ]
+  },
+  {
+    "slug": "cleopatra-disembarking-at-tarsus",
+    "room": "latour",
+    "title": "Cleopatra Disembarking at Tarsus",
+    "artist": "Claude Lorrain",
+    "date": "c. 1642–1643",
+    "h_m": 1.19,
+    "w_m": 1.68,
+    "px": [
+      2560,
+      1980
+    ],
+    "blurb": "Queen Cleopatra arrives at Tarsus to meet Mark Antony, in a harbour flooded with golden sunlight.",
+    "facts": [
+      "The subject comes from Plutarch's Life of Antony: Antony summons Cleopatra to Tarsus in Cilicia to answer the charge of helping Cassius and Brutus against him.",
+      "In the foreground the queen, crowned and in a robe of brilliant lapis blue, faces Antony as he comes to meet her.",
+      "It was commissioned in 1642 by Cardinal Angelo Giori, together with its pendant, David Anointed by Samuel, also in the Louvre.",
+      "The pairing contrasts a famous queen with a humble boy chosen by God to become one of the greatest kings of Israel.",
+      "Louis XIV bought it in 1682 from the dealer Louis Alvarez; in 1696 it hung in the king's bedroom at the Grand Trianon.",
+      "It was enlarged in 1695 for Trianon, and in 1937 it was transferred onto a new canvas.",
+      "It was shown at the opening of the Louvre in 1793.",
+      "Claude was born in the Duchy of Lorraine but did almost all his painting in Italy, and was among the first painters to put the sun and its streaming light into his pictures."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_D%C3%A9barquement_de_Cl%C3%A9op%C3%A2tre_%C3%A0_Tarse_-_Claude_Gell%C3%A9e_dit_le_Lorrain_-_Louvre_-_INV_4716_;_MR_1738.jpg",
+    "license": "Public domain",
+    "narration": "The low sun pours its golden light across a harbour lined with grand buildings and tall ships. This is Tarsus, in what is now Turkey, and the queen of Egypt has just arrived. Mark Antony had summoned Cleopatra to answer for helping his enemies, but she came in such splendour that she captured him instead. Find her in the foreground, crowned and dressed in brilliant blue, as Antony steps forward to greet her. Claude Lorrain was one of the first painters to put the sun itself into his pictures, and the light here seems to dissolve everything it touches. Louis the Fourteenth hung this painting in his own bedroom at the Trianon.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010061018",
+      "https://en.wikipedia.org/wiki/Claude_Lorrain"
+    ]
+  },
+  {
+    "slug": "saying-grace",
+    "room": "rococo",
+    "title": "Saying Grace",
+    "artist": "Jean-Siméon Chardin",
+    "date": "1740",
+    "h_m": 0.495,
+    "w_m": 0.385,
+    "px": [
+      2080,
+      2560
+    ],
+    "blurb": "A mother lays the table while her two small children say grace: Chardin's quiet masterpiece of everyday family life.",
+    "facts": [
+      "It was shown at the Salon of 1740, with its pendant, The Hard-Working Mother.",
+      "On 27 November 1740 Chardin was presented to Louis XV at Versailles and gave him both paintings; it was his only meeting with the king.",
+      "This is the version Chardin gave to the king. The Louvre also owns a second version, from the La Caze bequest of 1869.",
+      "Other versions are in the Hermitage in Saint Petersburg, in Rotterdam and in Stockholm.",
+      "The younger child looks like a girl to modern eyes, but a contemporary engraving describes the child as a little boy not yet put into breeches; note the drum hanging on the small chair.",
+      "The three figures form a stable triangle, and the subdued colours and soft light reinforce the calm.",
+      "By 1823 it was with Alphonse de Cailleux, director of the royal museums.",
+      "It is oil on canvas, 49.5 by 38.5 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_B%C3%A9n%C3%A9dicit%C3%A9_de_Jean_Sim%C3%A9on_Chardin.jpg",
+    "license": "Public domain",
+    "narration": "A mother is laying the table for a meal, and before anyone may eat, the children must say grace. She leans over them, waiting, while the two small children, one perched on a little chair, put their hands together. Nothing dramatic happens here, and that is the point. Jean-Siméon Chardin painted the quiet rituals of ordinary Parisian homes, with soft light and calm, careful composition. People loved this picture. Chardin presented it to King Louis the Fifteenth at Versailles in seventeen forty, the only time the painter ever met the king. Look for the little drum hanging on the child's chair.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066860",
+      "https://en.wikipedia.org/wiki/Saying_Grace_(Chardin)",
+      "https://fr.wikipedia.org/wiki/Le_B%C3%A9n%C3%A9dicit%C3%A9"
+    ]
+  },
+  {
+    "slug": "boy-with-a-spinning-top",
+    "room": "rococo",
+    "title": "Boy with a Spinning Top",
+    "artist": "Jean-Siméon Chardin",
+    "date": "1738",
+    "h_m": 0.67,
+    "w_m": 0.76,
+    "px": [
+      2560,
+      2237
+    ],
+    "blurb": "A jeweller's son forgets his schoolwork to watch his spinning top: Chardin's gentle portrait of childhood concentration.",
+    "facts": [
+      "The boy is Auguste-Gabriel Godefroy (1728–1813), the younger son of the Paris jeweller Charles Godefroy.",
+      "It was shown at the Salon of 1738.",
+      "It is based on an earlier version of 1735, now in the São Paulo Museum of Art.",
+      "On the table are an inkwell, a quill and books, and the open drawer shows a porte-crayon, a holder for drawing chalk.",
+      "The painting is in line with Enlightenment ideas about childhood and play, especially those of Jean-Jacques Rousseau.",
+      "It stayed in the family: it passed to Torras, a first cousin of the Godefroy brothers, and then to his great-granddaughter Mme Émile Trépard.",
+      "The Louvre bought it in 1907 with the remainder of the Léon Dru bequest.",
+      "It is signed at lower right \"Chardin\"; the date is illegible."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:L%27Enfant_au_toton_-_Jean_Baptiste_Sim%C3%A9on_Chardin_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1705.jpg",
+    "license": "Public domain",
+    "narration": "A well-dressed boy leans on his desk. His books, his quill and his inkwell are all ready for work, but his attention is completely captured by a little top, spinning on the table in front of him. His name was Auguste-Gabriel Godefroy, the younger son of a Paris jeweller, and he was about ten years old. Chardin catches that moment of total absorption that every child knows, and every parent too. Look at the open drawer, where a drawing tool lies forgotten. In the eighteenth century, thinkers were beginning to see play as an important part of growing up, and this picture shares that new, gentler view of childhood.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066602",
+      "https://en.wikipedia.org/wiki/Boy_with_a_Spinning-Top"
+    ]
+  },
+  {
+    "slug": "the-provider",
+    "room": "rococo",
+    "title": "The Return from Market (La Pourvoyeuse)",
+    "artist": "Jean-Siméon Chardin",
+    "date": "1739",
+    "h_m": 0.47,
+    "w_m": 0.38,
+    "px": [
+      1576,
+      1928
+    ],
+    "blurb": "A servant pauses, just back from market with bread and a joint of meat: a moment of everyday life in a Paris household.",
+    "facts": [
+      "Its French title, La Pourvoyeuse, means the woman who brings in the provisions.",
+      "It is signed and dated on the wall at middle left \"Chardin 1739\".",
+      "Two other versions, both dated 1738, are in Ottawa and Berlin.",
+      "Its early history is uncertain; the collector Laurent Laperlier (1805–1878) owned it, and the Louvre bought it from him in 1867.",
+      "Chardin is noted for genre paintings of kitchen maids, children and domestic activities, with carefully balanced composition, soft light and granular paint.",
+      "Engravings of his genre paintings made them widely popular and brought him an income like royalties.",
+      "It is oil on canvas, 47 by 38 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Sim%C3%A9on_Chardin_012.jpg",
+    "license": "Public domain",
+    "narration": "A young servant has just come back from the market. She is still holding a heavy bag of provisions, and she rests two great loaves of bread on the sideboard, catching her breath before she puts everything away. Through the open door behind her we glimpse another figure at the entrance. Chardin turned scenes like this, the ordinary work of a Paris household, into small masterpieces of light and stillness. Notice the soft, grainy texture of his paint, and how the blues and whites of her clothes glow in the dim room. Engravings of pictures like this one sold widely, and made Chardin famous.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059178",
+      "https://en.wikipedia.org/wiki/Jean_Sim%C3%A9on_Chardin"
+    ]
+  },
+  {
+    "slug": "diana-leaving-her-bath",
+    "room": "rococo",
+    "title": "Diana Leaving Her Bath",
+    "artist": "François Boucher",
+    "date": "1742",
+    "h_m": 0.57,
+    "w_m": 0.73,
+    "px": [
+      2560,
+      1967
+    ],
+    "blurb": "The goddess of the hunt rests after bathing with one of her nymphs, surrounded by her dogs, arrows and game.",
+    "facts": [
+      "It was painted in 1742 and shown at the Salon that year as \"a Diana resting, leaving her bath with one of her companions\".",
+      "Diana is recognisable by the crescent-shaped jewel in her pearl headdress.",
+      "Her attributes as goddess of the hunt are all around her: a quiver of arrows, two hunting dogs and game.",
+      "Among the dead game are two doves, symbols of love more often linked with Venus.",
+      "The bright flesh, with its reddish reflections, contrasts with the bluish green of the landscape.",
+      "In 1783 it was sold in Paris for 409 livres, probably with a pendant, The Rest of Venus, now in Berlin.",
+      "The Louvre bought it in 1852 for 3,200 francs.",
+      "Boucher was perhaps the most celebrated painter and decorative artist of the eighteenth century, and became First Painter to the King in 1765.",
+      "It is oil on canvas, 57 by 73 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Diane_sortant_du_bain_-_Fran%C3%A7ois_Boucher_-_Mus%C3%A9e_du_Louvre_Peintures_INV_2712.jpg",
+    "license": "Public domain",
+    "narration": "Diana, the goddess of the hunt, has just stepped out of the water and sits on a heap of blue silk, while a dark-haired nymph kneels beside her. We know who she is from the little crescent moon in her hair, and from the arrows, the hunting dogs and the game lying at her feet. François Boucher, protected by Madame de Pompadour, became the very image of French Rococo, and he painted this canvas in seventeen forty-two. Look at how he paints skin: pearly white, flushed with pink, glowing against the cool blue greens of the woods. Among the dead birds are two doves, a hint that love is never far away.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066275",
+      "https://en.wikipedia.org/wiki/Diana_Bathing_(Boucher)",
+      "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Boucher"
+    ]
+  },
+  {
+    "slug": "morning-coffee",
+    "room": "rococo",
+    "title": "The Breakfast",
+    "artist": "François Boucher",
+    "date": "1739",
+    "h_m": 0.815,
+    "w_m": 0.655,
+    "px": [
+      1576,
+      1942
+    ],
+    "blurb": "A fashionable Paris family takes its morning hot chocolate or coffee in a Rococo room full of gilt and porcelain.",
+    "facts": [
+      "It is signed and dated 1739, when Boucher was 36.",
+      "Boucher is best known for pastoral and mythological scenes, and tried genre scenes like this only cautiously, between 1739 and 1746.",
+      "Art historians cannot tell whether the silver pot holds coffee or hot chocolate.",
+      "The man pouring may be a café waiter, or Boucher himself serving his family, as Louis XV liked to serve coffee to guests in his private apartment.",
+      "Boucher probably used his own apartment in the rue Saint-Thomas-du-Louvre as the setting, and he often used his wife and children as models.",
+      "The little girl clutches a wheeled toy horse, with her doll propped beside her stool.",
+      "The patron is unknown; the picture passed through the hands of the dealer Edme-François Gersaint and was sold at auction in 1749.",
+      "Dr Achille Malécot bequeathed it to the Louvre in 1895.",
+      "It is oil on canvas, 81.5 by 65.5 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Boucher_002.jpg",
+    "license": "Public domain",
+    "narration": "It is morning in a stylish Paris apartment. A young man in a green coat pours a hot drink from a silver pot, while the family gathers round a little lacquered table set with porcelain cups. Historians still argue whether it is coffee or hot chocolate, both fashionable luxuries. The mother, still in her lace nightcap, offers a spoonful to her little girl, who clutches a toy horse on wheels, her doll beside her. Everything here is the latest fashion: the gilded mirror, the curving clock on the wall, the china figure on the shelf. François Boucher may have painted his own home and family, and perhaps even himself, pouring the drinks.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059924",
+      "https://fr.wikipedia.org/wiki/Le_D%C3%A9jeuner_(Boucher)",
+      "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Boucher"
+    ]
+  },
+  {
+    "slug": "the-bathers-fragonard",
+    "room": "rococo",
+    "title": "The Bathers",
+    "artist": "Jean-Honoré Fragonard",
+    "date": "c. 1765–1770",
+    "h_m": 0.64,
+    "w_m": 0.8,
+    "px": [
+      1870,
+      1518
+    ],
+    "blurb": "Bathers tumble through foliage and water in a whirl of pink flesh and swirling brushwork.",
+    "facts": [
+      "A sale catalogue of 1776 described it as naked women amusing themselves in a place where they bathe, under trees and greenery that spread freshness.",
+      "The same catalogue praised it as composed with fire, painted with energy and brilliant in colour; it sold for 550 livres.",
+      "The doctor and collector Louis La Caze owned it by 1860, and bequeathed it to the Louvre in 1869.",
+      "Fragonard studied briefly with Chardin and then with Boucher, whose style he absorbed so completely that Boucher trusted him to paint replicas of his pictures.",
+      "He admired the loose, vigorous brushwork of Rubens, Hals and Rembrandt.",
+      "He produced more than 550 paintings, of which only five are dated.",
+      "It is oil on canvas, 64 by 80 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Las_ba%C3%B1istas,_por_Jean-Honor%C3%A9_Fragonard.JPG",
+    "license": "Public domain",
+    "narration": "There is hardly a straight line in this picture. A group of young women splash, tumble and stretch beside a pool, surrounded by billowing trees and clouds, and everything seems to swirl upwards like a wave. Jean-Honoré Fragonard trained with Boucher, but he loosened his master's polished style into something far freer. Look at the brushstrokes: quick, rippling and bold, inspired by Rubens, whom Fragonard deeply admired. Eighteenth-century collectors loved this energy. When the picture was sold in seventeen seventy-six, the catalogue praised it as composed with fire and painted with energy, and that still describes it perfectly.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066861",
+      "https://en.wikipedia.org/wiki/Jean-Honor%C3%A9_Fragonard"
+    ]
+  },
+  {
+    "slug": "fanciful-figure",
+    "room": "rococo",
+    "title": "Fantasy Figure: the Abbé de Saint-Non",
+    "artist": "Jean-Honoré Fragonard",
+    "date": "1769",
+    "h_m": 0.8,
+    "w_m": 0.65,
+    "px": [
+      1997,
+      2560
+    ],
+    "blurb": "Fragonard's friend the Abbé de Saint-Non in theatrical costume, painted with dazzling speed: one of his famous fantasy figures.",
+    "facts": [
+      "The sitter is the Abbé de Saint-Non (1727–1791), an art lover, draughtsman and engraver, and one of Fragonard's most loyal admirers.",
+      "An old label on the back read: portrait of the Abbé de Saint-Non, painted by Fragonard in 1769, in one hour.",
+      "Fragonard studied briefly with Chardin and then with Boucher, and admired the loose, vigorous brushwork of Rubens, Hals and Rembrandt.",
+      "It may have had a pendant: a portrait of the sitter's brother, Louis Richard de La Bretèche.",
+      "It probably passed through the sitter's family before reaching the collector Louis La Caze, who bequeathed it to the Louvre in 1869.",
+      "It was relined and restored in 1955.",
+      "Fragonard won the Prix de Rome in 1752, before he had even entered the Academy as a student.",
+      "It is oil on canvas, 80 by 65 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Portrait_de_l%27abb%C3%A9_de_Saint-Non._Figure_de_fantaisie_-_Jean-Honor%C3%A9_Fragonard_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1061.jpg",
+    "license": "Public domain",
+    "narration": "This is the Abbé de Saint-Non, an art lover and engraver, and one of Fragonard's closest supporters. But he is not dressed as a churchman. He wears a fantastic costume of blue and gold, with a ruffled white collar, and he turns his head sharply as if someone has just called his name. Fragonard painted a whole series of these fantasy figures, and they are pure performance. Look at the brushwork: broad, fast slashes of paint, put down with total confidence. An old label on the back of this canvas claimed that Fragonard painted it in a single hour. Looking at it, you can believe it.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059508",
+      "https://en.wikipedia.org/wiki/Jean-Honor%C3%A9_Fragonard"
+    ]
+  },
+  {
+    "slug": "vigee-le-brun-and-julie",
+    "room": "rococo",
+    "title": "Self-Portrait with Her Daughter Julie",
+    "artist": "Élisabeth Vigée Le Brun",
+    "date": "1786",
+    "h_m": 1.05,
+    "w_m": 0.84,
+    "px": [
+      2061,
+      2560
+    ],
+    "blurb": "Marie Antoinette's portrait painter hugs her six-year-old daughter Julie, and smiles at us with her teeth showing.",
+    "facts": [
+      "The child is her daughter Jeanne-Lucie-Louise, known as Julie (1780–1819).",
+      "It is signed and dated 1786 at upper right, and is known as Maternal Tenderness.",
+      "The artist grips her daughter tightly, and her hands are prominently placed to emphasise the embrace.",
+      "She smiles with her teeth visible; the historian Colin Jones notes that showing the teeth was unusual in elite portraiture until then.",
+      "The American painter John Trumbull saw the unfinished picture in her studio at the Hôtel de Lubert on 10 August 1786.",
+      "Before the Revolution it was sold, with her portrait of Hubert Robert, to the court banker the marquis de La Borde, who never fully paid for it.",
+      "The Louvre records it as given in 1843 by Mme Tripier Le Franc, the artist's niece, following her aunt's wishes.",
+      "Vigée Le Brun was portrait painter to Marie Antoinette, made some 660 portraits, and was elected to art academies in ten cities.",
+      "It is oil on a wooden panel, 1.05 by 0.84 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:%C3%89lisabeth-Louise_Vig%C3%A9e-Le_Brun_-_Madame_Vig%C3%A9e-Le_Brun_et_sa_fille_(1786).JPG",
+    "license": "Public domain",
+    "narration": "Élisabeth Vigée Le Brun was portrait painter to Queen Marie Antoinette, and one of the most admired portraitists of her time. Here she paints herself not as a professional, but as a mother, holding her daughter Julie, aged about six, in a tight embrace. Both of them turn to look at us. And look at her mouth: she is smiling, with her teeth showing. That sounds ordinary today, but in formal portraits of the time it was unusual, almost daring. An American painter, John Trumbull, saw this picture unfinished in her studio in the summer of seventeen eighty-six.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010063406",
+      "https://en.wikipedia.org/wiki/Self-Portrait_with_Julie_(Maternal_Tenderness)",
+      "https://en.wikipedia.org/wiki/%C3%89lisabeth_Vig%C3%A9e_Le_Brun"
+    ]
+  },
+  {
+    "slug": "the-two-sisters",
+    "room": "rococo",
+    "title": "The Two Sisters",
+    "artist": "Théodore Chassériau",
+    "date": "1843",
+    "h_m": 1.8,
+    "w_m": 1.35,
+    "px": [
+      1883,
+      2560
+    ],
+    "blurb": "The painter's two sisters, dressed identically in red shawls, stand side by side like twins, though twelve years apart.",
+    "facts": [
+      "The sitters are the artist's sisters, Marie-Antoinette-Adèle (1810–1869) and Geneviève, called Aline (1822–1871).",
+      "Adèle, on the left, wears a rose at her waist; Aline is on the right.",
+      "They look like twins, but Adèle was 33 and Aline 21 when they posed.",
+      "Chassériau painted it at about 23, soon after his falling-out in 1840 with his teacher Ingres; the strong colour shows the influence of Delacroix.",
+      "It was shown at the Salon of 1843, where the reaction of critics and public was mixed.",
+      "The critic Louis Peisse thought the artist had set himself a needlessly difficult challenge, but admired the resolution and skill of his tour de force.",
+      "By Chassériau's death in 1856 it was considered one of his most important works.",
+      "Baron and Baroness Arthur Chassériau gave it to the Louvre in 1918.",
+      "Chassériau's portrait of Prosper Marilhat, painted at 15, makes him the youngest painter exhibited in the Louvre."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_Chass%C3%A9riau_003.jpg",
+    "license": "Public domain",
+    "narration": "These two young women are the painter's sisters, Adèle and Aline. They stand shoulder to shoulder, arm in arm, in identical dresses, with identical red shawls and identical hairstyles, and look out at us with the same calm, dark eyes. You might take them for twins, but Adèle, on the left with the rose, was thirty-three, and Aline only twenty-one. Théodore Chassériau was twenty-three when he painted them. He had trained with the great Ingres, whose firm, clear outlines you can see here, but he had just broken with his master, and the bold red shawls show his new admiration for Delacroix. Critics in eighteen forty-three were not sure what to make of it.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066368",
+      "https://en.wikipedia.org/wiki/The_Two_Sisters_(Chass%C3%A9riau)",
+      "https://en.wikipedia.org/wiki/Th%C3%A9odore_Chass%C3%A9riau"
+    ]
+  },
+  {
+    "slug": "delacroix-self-portrait-green-vest",
+    "room": "rococo",
+    "title": "Self-Portrait in a Green Waistcoat",
+    "artist": "Eugène Delacroix",
+    "date": "c. 1837",
+    "h_m": 0.65,
+    "w_m": 0.545,
+    "px": [
+      2100,
+      2560
+    ],
+    "blurb": "The leader of French Romantic painting, in a black coat and green waistcoat, looks coolly back at us.",
+    "facts": [
+      "Delacroix shows himself half-length against a brown background, with a green waistcoat under his black jacket.",
+      "The Louvre dates it between 1825 and 1850; it is usually placed around 1837.",
+      "Delacroix left it to his housekeeper, Jenny Le Guillou.",
+      "She passed it to Mme Duriez de Verninac on condition that it be given to the Louvre after the fall of the Second Empire.",
+      "In accordance with those wishes it was handed to the museum in 1872 by the painter Pierre Andrieu.",
+      "Delacroix's head from this portrait, slightly changed, appeared beside figures from Liberty Leading the People on the French 100-franc note issued in 1979.",
+      "Delacroix took his inspiration from Rubens and the Venetian painters, putting colour and movement before clear outline, in contrast to his rival Ingres.",
+      "It is oil on canvas, 65 by 54.5 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Autoportrait_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_25.jpg",
+    "license": "Public domain",
+    "narration": "Eugène Delacroix was the leader of the Romantic painters in France, the man who painted Liberty Leading the People. Here he paints himself, in his late thirties, as a dark, elegant, rather guarded figure in a black coat, with a flash of green waistcoat at his throat. He looks at us sideways, with a cool, steady gaze. Notice how loosely the background is brushed in, all swirling browns and golds. Delacroix kept this portrait all his life and left it to his housekeeper, Jenny, with instructions that led to it coming to the Louvre. If you used French money in the nineteen-eighties or nineties, you may recognise this face from the hundred-franc note.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059698",
+      "https://fr.wikipedia.org/wiki/Autoportrait_au_gilet_vert",
+      "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"
+    ]
+  },
+  {
+    "slug": "jewish-wedding-in-morocco",
+    "room": "rococo",
+    "title": "Jewish Wedding in Morocco",
+    "artist": "Eugène Delacroix",
+    "date": "1839",
+    "h_m": 1.05,
+    "w_m": 1.405,
+    "px": [
+      2560,
+      1873
+    ],
+    "blurb": "Music and dancing fill a whitewashed courtyard in Tangier: Delacroix's memory of a wedding he saw in 1832.",
+    "facts": [
+      "Delacroix witnessed a wedding and sketched Moroccan Jews while in Tangier in 1832; he painted the picture in 1839.",
+      "The 1841 Salon booklet explained: Moors and Jews mingle; the bride is shut away in the inner rooms while the rest of the house celebrates.",
+      "It went on: distinguished Moors give money to musicians who play and sing without stopping, day and night, and only the women dance, taking turns to the applause of the guests.",
+      "It may have been commissioned in 1837 by Colonel comte Maison, a commission that was abandoned.",
+      "King Louis-Philippe's civil list bought it from the artist on 8 June 1841 for 1,500 francs.",
+      "It hung in the Musée du Luxembourg until 1874, when it moved to the Louvre and was shown in the Salle des États.",
+      "During the Second World War it was evacuated to the château de Bétaille in the Lot, and returned on 20 February 1946.",
+      "Around 1875 Pierre-Auguste Renoir painted a copy of it for the industrialist Jean Dollfus.",
+      "It is signed at lower left \"Eug. Delacroix\", and measures 1.05 by 1.405 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Noce_juive_dans_le_Maroc_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3825_;_LP_4737.jpg",
+    "license": "Public domain",
+    "narration": "In eighteen thirty-two, Eugène Delacroix travelled to Morocco, and the journey inspired pictures for years afterwards. In Tangier he witnessed a Jewish wedding, and made sketches of the guests. Seven years later, back in Paris, he painted this. We are in a whitewashed courtyard, crowded with guests sitting along the walls. Musicians play along the wall, and in the centre a woman dances while everyone watches and claps. The bride is not here: by custom she stayed hidden in the inner rooms. Look at how the bright North African light floods down from above, and catches the reds and whites of the clothes.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010065868",
+      "https://en.wikipedia.org/wiki/Jewish_Wedding_in_Morocco"
+    ]
+  },
+  {
+    "slug": "woman-with-a-pearl",
+    "room": "rococo",
+    "title": "Woman with a Pearl",
+    "artist": "Camille Corot",
+    "date": "c. 1869",
+    "h_m": 0.7,
+    "w_m": 0.55,
+    "px": [
+      1974,
+      2560
+    ],
+    "blurb": "A young woman with folded arms and a thin crown of leaves: Corot's most famous figure painting.",
+    "facts": [
+      "It is a half-length portrait of a young woman, seen three-quarters from her left, against a plain background.",
+      "She wears a thin crown of leaves; one small leaf falling on her forehead was once taken for a pearl, which explains the title.",
+      "It is dated around 1869; the Louvre dates it between 1850 and 1875.",
+      "It belonged to the collector Jean Dollfus.",
+      "The Louvre bought it in 1912 with the income from a bequest.",
+      "In August 1939, as war approached, museum director Jacques Jaujard gave it a precious wooden case and double fireproof, waterproof packing; only the Mona Lisa received the same treatment.",
+      "It is signed at lower right \"Corot\".",
+      "Corot is best known as a landscape painter whose work looked back to the classical tradition and ahead to Impressionism.",
+      "It is oil on canvas, 70 by 55 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Corot_-_Femme_%C3%A0_la_perle.jpg",
+    "license": "Public domain",
+    "narration": "Camille Corot is famous for his misty landscapes, but late in life he also painted quiet figures like this one. A young woman sits with her arms folded, turned slightly to one side, looking at us with calm, dark eyes. She wears a simple embroidered blouse and a delicate crown of leaves. And the pearl of the title? There is none. A tiny leaf from her crown falls onto her forehead, and people once mistook it for a pearl. This painting was so treasured that in nineteen thirty-nine, when the Louvre packed up its collections to hide them from the coming war, it received the same protective case as only one other painting: the Mona Lisa.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010059135",
+      "https://fr.wikipedia.org/wiki/La_Femme_%C3%A0_la_perle",
+      "https://en.wikipedia.org/wiki/Jean-Baptiste-Camille_Corot"
+    ]
+  },
+  {
+    "slug": "chartres-cathedral",
+    "room": "rococo",
+    "title": "Chartres Cathedral",
+    "artist": "Camille Corot",
+    "date": "1830, reworked 1872",
+    "h_m": 0.64,
+    "w_m": 0.515,
+    "px": [
+      1000,
+      1260
+    ],
+    "blurb": "The west front of Chartres Cathedral in warm afternoon light, seen beyond a pile of building stones.",
+    "facts": [
+      "Corot began it on the spot in 1830, during the July Revolution, which had led him to leave Paris.",
+      "He came back to it 42 years later, in 1872, enlarging the canvas and adding a figure in the foreground.",
+      "It shows the west front of the cathedral, with its two different spires, in warm afternoon light.",
+      "The two slender trees at the right echo the verticals of the spires.",
+      "In front of the church are two grassy mounds and a pile of building stones, with a boy sitting on a stone at the left and a carter in the background.",
+      "Marcel Proust mentions the painting in the first volume of In Search of Lost Time.",
+      "It was given to the Louvre in 1906 by Étienne Moreau-Nélaton, on condition that it never be lent.",
+      "It is signed at lower right \"Corot\", and measures 64 by 51.5 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste-Camille_Corot_-_The_Cathedral_of_Chartres_-_WGA5282.jpg",
+    "license": "Public domain",
+    "narration": "In the summer of eighteen thirty, revolution broke out in Paris, and the young Camille Corot left the city. In Chartres he set up his easel in front of the great Gothic cathedral and painted it in the warm afternoon light. But look at how he does it. The cathedral is not the hero. It sits behind a dusty road, a grassy bank and a heap of building stones, with a boy sitting at the left. Everything is given the same calm attention. Forty-two years later, in eighteen seventy-two, he came back to it, enlarged it and added a figure. Marcel Proust admired it, and mentions it in his great novel.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066217",
+      "https://en.wikipedia.org/wiki/The_Cathedral_of_Chartres"
+    ]
+  },
+  {
+    "slug": "derby-at-epsom",
+    "room": "rococo",
+    "title": "The 1821 Derby at Epsom",
+    "artist": "Théodore Géricault",
+    "date": "1821",
+    "h_m": 0.92,
+    "w_m": 1.23,
+    "px": [
+      2560,
+      1862
+    ],
+    "blurb": "Four racehorses fly over the turf at full stretch under a stormy English sky, in a pose no real horse ever makes.",
+    "facts": [
+      "The Louvre's title is Horse Race, traditionally called The 1821 Derby at Epsom; it shows four riders.",
+      "Géricault painted it during his stay in England, when he mostly worked in lithography, which makes it a rare example.",
+      "It was painted for the English horse dealer Adam Elmore.",
+      "The 1821 Derby was won by Gustavus, the first grey horse to win the race.",
+      "The horses gallop with front and hind legs stretched out in the air, a position a galloping horse never actually takes.",
+      "Eadweard Muybridge's high-speed photographs of 1878 showed that a galloping horse is in the air only when its legs are gathered beneath its body.",
+      "Géricault was fascinated by horses and studied them closely at the imperial stables at Versailles.",
+      "The Louvre bought it in 1866.",
+      "It is oil on canvas, 92 by 123 centimetres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg",
+    "license": "Public domain",
+    "narration": "Four racehorses thunder across the turf at Epsom, in England, their jockeys crouched low, while a storm gathers overhead. Théodore Géricault, the painter of the Raft of the Medusa, was obsessed with horses, and he made this picture during a stay in England in eighteen twenty-one. Everything says speed: the stretched bodies, the low horizon, the dark sky. But look at the legs. Every horse has its front legs flung forward and its back legs flung back, flying through the air. It looks perfect, and it is completely wrong. Over fifty years later, the photographer Eadweard Muybridge proved that no galloping horse ever moves like that.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010064852",
+      "https://en.wikipedia.org/wiki/The_1821_Derby_at_Epsom",
+      "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+    ]
+  },
+  {
+    "slug": "pesellino-madonna-with-saints",
+    "room": "salon",
+    "title": "Virgin and Child with Four Saints",
+    "artist": "Francesco Pesellino",
+    "date": "Mid-15th century",
+    "h_m": 1.76,
+    "w_m": 1.73,
+    "px": [
+      2506,
+      2560
+    ],
+    "blurb": "The Virgin and Child enthroned in a marble courtyard among four saints, by a gifted Florentine painter who died young.",
+    "facts": [
+      "The saints are probably Zenobius, in bishop's robes, and John the Baptist on the left, with Anthony Abbot and Francis on the right.",
+      "It is painted in tempera on a wooden panel, 1.76 by 1.73 metres.",
+      "It belonged to the Marquis Giampietro Campana (1808–1880) in Rome.",
+      "After Campana's bankruptcy it was bought from the papal government in 1861 for the Musée Napoléon III, when it was thought to be by Filippo Lippi.",
+      "When it reached the Louvre in 1863 it was catalogued as Florentine school, perhaps by Andrea del Verrocchio.",
+      "Pesellino took his nickname from his grandfather and teacher, the painter Giuliano Pesello.",
+      "He worked in partnership with Fra Filippo Lippi and Zanobi Strozzi, and was best known for small, highly finished works for homes.",
+      "He died of plague in Florence in 1457, aged about 35; his style is said to anticipate Verrocchio and the Pollaiuolo brothers."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Pesellino,_sacra_conversazione_louvre.jpg",
+    "license": "Public domain",
+    "narration": "The Virgin Mary sits on a marble throne, holding the Christ Child, who blesses us with his little hand. Around her stand four saints: a bishop in a red cope, probably Saint Zenobius; John the Baptist; Saint Anthony the hermit with his staff; and Saint Francis in his brown habit. Behind them, dark trees rise over the wall against a clear blue sky. Francesco Pesellino was a gifted Florentine painter who worked alongside Fra Filippo Lippi, and he died of plague at only about thirty-five. For years this panel was credited to other, more famous painters, first Filippo Lippi and then Verrocchio.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010064806",
+      "https://en.wikipedia.org/wiki/Francesco_Pesellino"
+    ]
+  },
+  {
+    "slug": "botticelli-portrait-of-a-young-man",
+    "room": "salon",
+    "title": "Portrait of a Young Man",
+    "artist": "Sandro Botticelli",
+    "date": "Late 15th century",
+    "h_m": 0.57,
+    "w_m": 0.398,
+    "px": [
+      850,
+      1200
+    ],
+    "blurb": "A young Florentine in a black cap and black tunic, framed by a painted stone window.",
+    "facts": [
+      "The Louvre calls it simply Portrait of a Man, and dates it to the last quarter of the fifteenth century.",
+      "A red line around the composition probably marks the edge of the original frame.",
+      "It is painted in tempera on a poplar panel, 57 by 39.8 centimetres.",
+      "The Louvre bought it from a private collector in 1882, through the auctioneer Charles Pillet; it was then attributed to Filippo Lippi.",
+      "Besides his mythologies and many Madonnas, Botticelli painted some portraits.",
+      "He lived all his life in the same neighbourhood of Florence, leaving only to work in Pisa in 1474 and in the Sistine Chapel in Rome in 1481–1482.",
+      "His reputation faded after his death, until the Pre-Raphaelites rediscovered him in the late nineteenth century.",
+      "Only one of his paintings, the Mystic Nativity in London, carries a date: 1501."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Portrait_of_a_Youth_-_WGA2803.jpg",
+    "license": "Public domain",
+    "narration": "We do not know who this young man was. He wears a simple black cap and a black tunic, with a white collar at his throat, and his thick dark hair frames a face that is serious, even a little wary. He seems to look out at us through a stone window. Sandro Botticelli is famous for his goddesses, like the Birth of Venus in Florence, but he also painted portraits of the young men of his city, with the same clear lines and calm grace. When the Louvre bought this panel in eighteen eighty-two, it was thought to be by Filippo Lippi. Today it is recognised as Botticelli's.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010064992",
+      "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+    ]
+  },
+  {
+    "slug": "filippino-madonna-with-two-angels",
+    "room": "salon",
+    "title": "Virgin and Child with Two Angels",
+    "artist": "Filippino Lippi",
+    "date": "Late 15th century",
+    "h_m": 0.798,
+    "w_m": 0.55,
+    "px": [
+      1860,
+      2560
+    ],
+    "blurb": "A gentle Virgin holds the Christ Child, who grasps a pomegranate, while two curly-haired angels look on.",
+    "facts": [
+      "It is known as the Madonna of the Pomegranate.",
+      "It is in all likelihood a replica by Filippino of a lost original by Botticelli.",
+      "Another, weaker and probably later version derived from the same original is in the Petit Palais museum in Avignon.",
+      "It is painted on a poplar panel, 79.8 by 55 centimetres.",
+      "It belonged to Lord Northwick in Cheltenham, and was sold there in 1859 as a Botticelli.",
+      "It then belonged to Baron Nathaniel de Rothschild and his wife, whose bequest brought it to the Louvre in 1899.",
+      "Filippino worked mostly in Florence, and later in Rome from 1488, in the Milan area and in Bologna.",
+      "He painted in oil, tempera and fresco, mostly religious subjects, with a few portraits and mythologies."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant_avec_deux_anges_-_Filippino_Lippi_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1265.jpg",
+    "license": "Public domain",
+    "narration": "The Virgin, in a blue cloak over a red dress, looks down with a sweet, sad expression at the Christ Child on her lap. Two angels with golden curls lean in from the left, and beyond them we glimpse lilies, dark trees and the sky. The Child holds a pomegranate, which gives the picture its nickname, the Madonna of the Pomegranate. This panel is probably Filippino Lippi's copy of a lost painting by Botticelli, which explains why, for many years, its owners believed it was a Botticelli itself.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010060103",
+      "https://en.wikipedia.org/wiki/Filippino_Lippi"
+    ]
+  },
+  {
+    "slug": "venus-and-the-three-graces",
+    "room": "salon",
+    "title": "Venus and the Three Graces Presenting Gifts to a Young Woman",
+    "artist": "Sandro Botticelli",
+    "date": "c. 1483–1486",
+    "h_m": 2.11,
+    "w_m": 2.83,
+    "px": [
+      2560,
+      1901
+    ],
+    "blurb": "A Florentine bride receives roses from Venus and the Graces: a fresco rescued from under whitewash in a villa near Florence.",
+    "facts": [
+      "It is a true fresco, painted on wet plaster, 2.11 by 2.83 metres.",
+      "It decorated a first-floor room of the Villa Lemmi near Florence, owned from 1469 to 1541 by the Tornabuoni family.",
+      "It was discovered under whitewash in 1873, with its companion, A Young Man Being Introduced to the Seven Liberal Arts, also in the Louvre.",
+      "A third fresco in the same room was left in place in a very damaged state and later destroyed.",
+      "The young woman is probably Giovanna degli Albizzi, who married Lorenzo Tornabuoni in 1486; other identifications have been proposed.",
+      "Giovanna holds open a white cloth into which Venus lays roses, symbols of beauty and love.",
+      "Lorenzo's father, Giovanni Tornabuoni, was the uncle of Lorenzo de' Medici and head of the Roman branch of the Medici Bank.",
+      "The frescoes were removed from the wall and transferred to a new support.",
+      "The dealer Stefano Bardini sold them to the Louvre in 1882, with Charles Ephrussi as intermediary."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:V%C3%A9nus_et_les_trois_Gr%C3%A2ces_offrant_des_pr%C3%A9sents_%C3%A0_une_jeune_fille_-_Sandro_Botticelli_-_Mus%C3%A9e_du_Louvre_Peintures_RF_321.jpg",
+    "license": "Public domain",
+    "narration": "In eighteen seventy-three, under a coat of whitewash on the wall of a country villa near Florence, this was discovered: a fresco by Sandro Botticelli. On the right stands a young woman in a red dress, probably Giovanna degli Albizzi, who married into the rich Tornabuoni family in fourteen eighty-six. She holds out a white cloth, and Venus, the goddess of love, drops roses into it, followed by the three Graces in their flowing pastel gowns. The frescoes were probably painted for her wedding. The cracks and missing patches are scars of its long hidden life. Its companion, showing a young man meeting the Liberal Arts, was found in the same room.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010064994",
+      "https://en.wikipedia.org/wiki/Venus_and_the_Three_Graces_Presenting_Gifts_to_a_Young_Woman"
+    ]
+  },
+  {
+    "slug": "titian-francis-i",
+    "room": "etats",
+    "title": "Francis I, King of France",
+    "artist": "Titian",
+    "date": "1538",
+    "h_m": 1.09,
+    "w_m": 0.89,
+    "px": [
+      2103,
+      2560
+    ],
+    "blurb": "Titian's famous profile of the French king, painted without ever seeing him.",
+    "facts": [
+      "The sitter is Francis I (1494–1547), King of France, shown in profile.",
+      "It was probably commissioned from Titian by the poet Pietro Aretino and given to Francis I in 1538.",
+      "Titian never saw the king: the profile pose comes from a medal engraved by Benvenuto Cellini at Fontainebleau in 1537.",
+      "The profile also recalls the portraits of Roman emperors.",
+      "The Louvre says Titian nonetheless gave the face an energy full of grandeur and good humour, creating one of the most famous images of the king.",
+      "It left the French royal collection in unknown circumstances, and Louis XIV acquired it again in 1665.",
+      "It is oil on canvas, 1.09 by 0.89 metres.",
+      "Titian was the leading painter of Renaissance Venice, sought after by the Habsburgs and the papacy."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Titian_francis_I_of_france.jpg",
+    "license": "Public domain",
+    "narration": "This is King Francis the First of France, with his long nose, his pointed beard and his feathered black cap, in a doublet of glowing red satin. It is one of the most famous images of him, and yet the painter could not study him from life. The poet Pietro Aretino probably commissioned the portrait as a gift for the king, and Titian worked from a medal by the goldsmith Benvenuto Cellini, which explains the strict profile, like a Roman emperor on a coin. Even so, Titian brings the king vividly to life. The portrait later left the royal collection, and Louis the Fourteenth had to buy it back.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062269",
+      "https://en.wikipedia.org/wiki/Titian"
+    ]
+  },
+  {
+    "slug": "titian-allegory-of-marriage",
+    "room": "etats",
+    "title": "Allegory of Marriage",
+    "artist": "Titian",
+    "date": "c. 1530–1535",
+    "h_m": 1.23,
+    "w_m": 1.07,
+    "px": [
+      1884,
+      2143
+    ],
+    "blurb": "A man in armour lays his hand on a lady's breast as she gazes into a crystal ball, surrounded by mysterious allegorical figures.",
+    "facts": [
+      "It is also called the Allegory of Separation, and was wrongly known as the Allegory of Alfonso d'Avalos.",
+      "It was once thought to show Alfonso d'Avalos, Marquis del Vasto, parting from his wife Mary of Aragon as he left to fight the Turks.",
+      "The art historian Georg Gronau noted that the man's features are not those of the Marquis.",
+      "The lady holds a crystal ball, a symbol of the transience of all human things.",
+      "Around them are Cupid with his bow and arrows, a woman with a wreath in her hair, and a youth holding up a basket of flowers.",
+      "Charles I of England bought it in Spain; it was sold after his execution in 1650.",
+      "The Paris banker Everhard Jabach owned it next, and Louis XIV acquired it from him in 1662.",
+      "It has been transferred onto a new canvas, and measures 1.23 by 1.07 metres."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Titian_-_Allegory_of_Marriage_(Allegory_of_Separation),_incorrectly_referred_to_as_Allegory_of_Alfonso_de_Avalos.JPG",
+    "license": "Public domain",
+    "narration": "A soldier in shining armour lays his hand tenderly on the breast of a lady. She looks down, lost in thought, at a crystal ball in her lap, a symbol of how fragile everything is. Around them crowd strange figures: a little Cupid with his arrows, a woman with a wreath who presses her hand to her heart, and behind them a youth lifting a basket of flowers. What does it mean? For centuries people said it showed a famous general saying goodbye to his wife before going to war. Today nobody is sure. Is it a marriage, or a parting? Titian leaves us to decide, and dazzles us with the glow of the silk and the steel.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010066480",
+      "https://en.wikipedia.org/wiki/Allegory_of_Marriage"
+    ]
+  },
+  {
+    "slug": "titian-pilgrims-at-emmaus",
+    "room": "etats",
+    "title": "The Pilgrims at Emmaus",
+    "artist": "Titian",
+    "date": "c. 1533–1534",
+    "h_m": 1.69,
+    "w_m": 2.44,
+    "px": [
+      2560,
+      1699
+    ],
+    "blurb": "The risen Christ breaks bread with two disciples at an inn, who suddenly recognise him: Titian's grand supper scene.",
+    "facts": [
+      "It was painted in 1533–1534 for Count N. Maffei of Mantua, according to the Louvre; other scholars have dated it as late as 1547.",
+      "Duke Vincenzo I Gonzaga of Mantua acquired it around 1593.",
+      "It was among the Mantua pictures bought by Charles I of England, and was sold in London in 1651 after his execution.",
+      "The banker Everhard Jabach owned it in Paris, where it was engraved in 1656; Louis XIV bought it from him in 1662.",
+      "In the eighteenth century it hung in the sacristy of the royal chapel at Versailles.",
+      "A replica kept in the Doge's Palace in Venice from the sixteenth to the eighteenth century now belongs to the Earl of Yarborough.",
+      "It is oil on canvas, 1.69 by 2.44 metres.",
+      "Titian's handling of colour deeply influenced later generations of Western painters."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Les_P%C3%A8lerins_d%27Emma%C3%BCs_-_Titien_-_Mus%C3%A9e_du_Louvre_Peintures_INV_746_;_MR_517.jpg",
+    "license": "Public domain",
+    "narration": "After the Crucifixion, two of Jesus's followers were walking to the village of Emmaus when a stranger joined them. That evening, at the inn, the stranger blessed the bread, and suddenly they knew him: it was Christ, risen from the dead. Titian shows the moment of blessing. Christ sits at the centre of a long table with a dazzling white cloth. The pilgrim on the right clasps his hands in prayer, the one on the left stares, while the people serving them seem not to notice anything at all. This painting once belonged to King Charles the First of England, before Louis the Fourteenth bought it.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010062280",
+      "https://en.wikipedia.org/wiki/Pilgrims_at_Emmaus",
+      "https://en.wikipedia.org/wiki/Titian"
     ]
   }
 ]

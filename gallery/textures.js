@@ -341,6 +341,20 @@ export function granite(S, aniso) {
   return tex(c, aniso);
 }
 
+export function earth(S, aniso) {
+  const peb = (u, v) => {
+    let m = 0;
+    for (const s of [23, 57]) {
+      const x = u * s, y = v * s, i = Math.floor(x), j = Math.floor(y), wi = ((i % s) + s) % s, wj = ((j % s) + s) % s, r = hash(wi, wj + s);
+      const d = Math.hypot(x - i - 0.5 - (hash(wi + 7, wj) - 0.5) * 0.5, y - j - 0.5 - (hash(wi, wj + 3) - 0.5) * 0.5) / (0.16 + 0.2 * r);
+      if (r > 0.5 && d < 1) m = Math.max(m, Math.sqrt(1 - d * d) * (s < 30 ? 1 : 0.55));
+    }
+    return m;
+  };
+  const fbm = (u, v) => [6, 24, 96].reduce((a, p, k) => a + vnoise(u * p, v * p, p) / 2 ** k, 0);
+  return relief(S, (u, v) => 0.3 * fbm(u, v) + 0.22 * peb(u, v), S / 5, (h, flat) => 0.7 + 0.22 * h * flat + 0.06 * flat, aniso);
+}
+
 export function medieval(S, aniso, tile = 4) {
   const rnd = rng(11), ppm = S / tile;
   const split = (lo, hi, end = tile) => {
@@ -351,7 +365,7 @@ export function medieval(S, aniso, tile = 4) {
     let a = 0;
     return out.map((h, i) => (i === out.length - 1 ? end : (a += h * f)) * ppm);
   };
-  const rows = split(0.26, 0.55), courses = rows.map((y1, i) => ({ y0: i ? rows[i - 1] : 0, y1, cuts: split(0.35, 1.2, tile + 1) }));
+  const rows = split(0.18, 0.6), courses = rows.map((y1, i) => ({ y0: i ? rows[i - 1] : 0, y1, cuts: split(0.22, 1.4, tile + 1) }));
   const H = new Float32Array(S * S), C = new Float32Array(S * S * 3);
   for (const [ci, cr] of courses.entries()) {
     const shift = rnd() * S, tone = cr.cuts.map(() => [0.93 + rnd() * 0.14, rnd()]);
@@ -365,7 +379,7 @@ export function medieval(S, aniso, tile = 4) {
         const u = x / S, v = y / S, ero = 3 + 4 * (0.5 + 0.5 * Math.sin(u * Math.PI * 12 + v * Math.PI * 6 + ci));
         const e = Math.min(1, Math.max(0, (Math.min(dx, dy) - 1.5) / ero));
         const i = y * S + x, [tv, th] = tone[b];
-        H[i] = e * e * (3 - 2 * e) * (0.9 + 0.2 * vnoise(x / 16, y / 16, S / 16) + 0.08 * vnoise(x / 4, y / 4, S / 4));
+        H[i] = Math.sqrt(e) * (0.85 + 0.3 * vnoise(x / 16, y / 16, S / 16) + 0.18 * vnoise(x / 4, y / 4, S / 4) + 0.1 * vnoise(x / 2, y / 2, S / 2));
         const soot = Math.max(0, vnoise(x / 128 + ci, y / 128, S / 128)) * 0.35;
         const k = tv * (0.7 + 0.3 * H[i]) * (1 - soot) * (0.94 + 0.12 * vnoise(x / 8, y / 8, S / 8));
         C[i * 3] = 168 * k * (1 + 0.03 * (th - 0.5));
@@ -457,4 +471,161 @@ export function photoRelief(url, aniso, strength = 3) {
     normalMap.needsUpdate = true;
   });
   return { map, normalMap };
+}
+
+export function courtFacade(aniso) {
+  const W = 1024, H = 2048, sx = W / 10, sy = H / 24, [c, g] = canvas(W, H);
+  const X = (m) => m * sx, Y = (m) => H - m * sy;
+  const rect = (col, x0, y0, x1, y1) => { g.fillStyle = col; g.fillRect(X(x0), Y(y1), X(x1) - X(x0), Y(y0) - Y(y1)); };
+  const vgrad = (y1, y0, a, b, x0 = 0, x1 = 10) => { const gr = g.createLinearGradient(0, Y(y1), 0, Y(y0)); gr.addColorStop(0, a); gr.addColorStop(1, b); g.fillStyle = gr; g.fillRect(X(x0), Y(y1), X(x1) - X(x0), Y(y0) - Y(y1)); };
+  const shade = (y, d, a, x0 = 0, x1 = 10) => vgrad(y, y - d, `rgba(48,38,26,${a})`, 'rgba(48,38,26,0)', x0, x1);
+  const lit = (y, a, x0 = 0, x1 = 10) => rect(`rgba(255,248,232,${a})`, x0, y - 0.03, x1, y);
+  const axes = [2.5, 7.5], piers = [0, 5, 10];
+  rect('#d5c7ac', 0, 0, 10, 24);
+  rect('#c2b398', 0, 0, 10, 0.8);
+  lit(0.8, 0.5);
+  for (let y = 1.3; y < 7; y += 0.5) { rect('rgba(92,76,56,0.55)', 0, y - 0.035, 10, y); lit(y - 0.035, 0.3); }
+  for (const a of axes) {
+    g.beginPath();
+    g.moveTo(X(a - 1.75), Y(0.8)); g.lineTo(X(a - 1.75), Y(4.6)); g.arc(X(a), Y(4.6), 1.75 * sx, Math.PI, 0); g.lineTo(X(a + 1.75), Y(0.8)); g.closePath();
+    g.fillStyle = '#ddd1ba'; g.fill();
+    g.strokeStyle = 'rgba(92,76,56,0.6)'; g.lineWidth = 2;
+    for (let k = 0; k <= 12; k++) { const t = Math.PI + (k / 12) * Math.PI, ca = Math.cos(t), sa = Math.sin(t); g.beginPath(); g.moveTo(X(a) + ca * 1.3 * sx, Y(4.6) + sa * 1.3 * sx); g.lineTo(X(a) + ca * 1.75 * sx, Y(4.6) + sa * 1.75 * sx); g.stroke(); }
+    rect('#e6dcc8', a - 0.25, 5.75, a + 0.25, 6.45);
+    g.beginPath(); g.moveTo(X(a - 1.3), Y(0.8)); g.lineTo(X(a - 1.3), Y(4.6)); g.arc(X(a), Y(4.6), 1.3 * sx, Math.PI, 0); g.lineTo(X(a + 1.3), Y(0.8)); g.closePath();
+    const gl = g.createLinearGradient(0, Y(5.9), 0, Y(0.8)); gl.addColorStop(0, '#4a5a68'); gl.addColorStop(0.45, '#2b3742'); gl.addColorStop(1, '#1b232b');
+    g.fillStyle = gl; g.fill();
+    g.save(); g.clip();
+    g.strokeStyle = '#7d7566'; g.lineWidth = 0.08 * sx;
+    for (const xx of [a - 1.18, a, a + 1.18]) { g.beginPath(); g.moveTo(X(xx), Y(0.8)); g.lineTo(X(xx), Y(6)); g.stroke(); }
+    g.lineWidth = 0.06 * sx;
+    for (const yy of [2.2, 3.4, 4.6]) { g.beginPath(); g.moveTo(X(a - 1.3), Y(yy)); g.lineTo(X(a + 1.3), Y(yy)); g.stroke(); }
+    for (let k = 1; k < 6; k++) { const t = Math.PI + (k / 6) * Math.PI; g.beginPath(); g.moveTo(X(a), Y(4.6)); g.lineTo(X(a) + Math.cos(t) * 1.3 * sx, Y(4.6) + Math.sin(t) * 1.3 * sx); g.stroke(); }
+    g.beginPath(); g.arc(X(a), Y(4.6), 0.45 * sx, Math.PI, 0); g.stroke();
+    g.restore();
+    shade(4.6 + 1.3, 0.6, 0.35, a - 1.3, a + 1.3);
+  }
+  rect('#e2d7c1', 0, 7, 10, 7.9);
+  rect('#cfc1a6', 0, 7.25, 10, 7.55);
+  lit(7.9, 0.6);
+  shade(7, 0.45, 0.45);
+  for (let x = 0.1; x < 10; x += 0.32) rect('rgba(70,58,42,0.45)', x, 7.62, x + 0.1, 7.78);
+  for (const cx of piers) for (const o of [-0.42, 0.42]) {
+    const p = cx + o;
+    rect('#d0c2a7', p - 0.34, 7.9, p + 0.34, 8.35);
+    rect('#ded3bd', p - 0.26, 8.35, p + 0.26, 13.7);
+    rect('rgba(255,248,232,0.35)', p - 0.26, 8.35, p - 0.21, 13.7);
+    rect('rgba(60,48,34,0.35)', p + 0.2, 8.35, p + 0.26, 13.7);
+    for (let k = -2; k <= 2; k++) rect('rgba(90,76,56,0.4)', p + k * 0.085 - 0.012, 8.5, p + k * 0.085 + 0.012, 13.55);
+    vgrad(14.5, 13.7, '#e6dcc8', '#cdbfa3', p - 0.36, p + 0.36);
+    g.fillStyle = 'rgba(80,66,46,0.5)';
+    for (let k = 0; k < 3; k++) for (const s of [-1, 1]) { g.beginPath(); g.ellipse(X(p + s * 0.18), Y(13.85 + k * 0.22), 0.08 * sx, 0.1 * sy, 0, 0, Math.PI * 2); g.fill(); }
+  }
+  for (const [i, a] of axes.entries()) {
+    rect('#e4dac6', a - 1.15, 8.7, a + 1.15, 13.1);
+    rect('rgba(60,48,34,0.5)', a - 0.92, 12.85, a + 0.92, 12.98);
+    const gw = g.createLinearGradient(0, Y(12.95), 0, Y(8.85)); gw.addColorStop(0, '#506273'); gw.addColorStop(0.3, '#33424f'); gw.addColorStop(1, '#202a33');
+    g.fillStyle = gw; g.fillRect(X(a - 0.9), Y(12.85), X(1.8), Y(8.85) - Y(12.85));
+    rect('rgba(200,215,228,0.16)', a - 0.9, 10.6, a - 0.1, 12.85);
+    for (const xx of [a - 0.9, a - 0.04, a + 0.82]) rect('#857c6c', xx, 8.85, xx + 0.08, 12.85);
+    for (const yy of [9.8, 10.8, 11.8]) rect('#857c6c', a - 0.9, yy, a + 0.9, yy + 0.06);
+    rect('#857c6c', a - 0.9, 12.2, a + 0.9, 12.28);
+    shade(12.85, 0.35, 0.35, a - 0.9, a + 0.9);
+    rect('#ddd1ba', a - 1.15, 7.95, a + 1.15, 8.7);
+    rect('#e8dfcd', a - 1.2, 8.55, a + 1.2, 8.7);
+    for (let x = a - 1.05; x < a + 1.05; x += 0.2) {
+      rect('rgba(50,40,28,0.55)', x, 8.05, x + 0.06, 8.55);
+      g.fillStyle = 'rgba(255,248,232,0.25)'; g.beginPath(); g.ellipse(X(x + 0.13), Y(8.25), 0.05 * sx, 0.12 * sy, 0, 0, Math.PI * 2); g.fill();
+    }
+    g.fillStyle = '#e6dcc8';
+    g.beginPath();
+    if (i) { g.moveTo(X(a - 1.3), Y(13.2)); g.lineTo(X(a), Y(13.95)); g.lineTo(X(a + 1.3), Y(13.2)); }
+    else { g.moveTo(X(a - 1.3), Y(13.2)); g.quadraticCurveTo(X(a), Y(14.15), X(a + 1.3), Y(13.2)); }
+    g.closePath(); g.fill();
+    g.strokeStyle = 'rgba(70,58,42,0.55)'; g.lineWidth = 3; g.stroke();
+    rect('#e9e0ce', a - 1.3, 13.1, a + 1.3, 13.22);
+    shade(13.1, 0.3, 0.4, a - 1.15, a + 1.15);
+  }
+  rect('#d9cdb5', 0, 14.5, 10, 15.5);
+  rect('#e3d9c4', 0, 14.5, 10, 14.78);
+  rect('#e6dcc8', 0, 15.2, 10, 15.5);
+  lit(15.5, 0.6);
+  shade(15.2, 0.12, 0.4);
+  g.strokeStyle = 'rgba(96,80,58,0.55)'; g.lineWidth = 3;
+  for (let x = 0; x < 10; x += 1.25) { g.beginPath(); g.moveTo(X(x + 0.1), Y(15.12)); g.quadraticCurveTo(X(x + 0.625), Y(14.72), X(x + 1.15), Y(15.12)); g.stroke(); }
+  shade(14.5, 0.4, 0.4);
+  for (const cx of piers) for (const o of [-0.42, 0.42]) {
+    rect('#ddd2bc', cx + o - 0.26, 15.5, cx + o + 0.26, 19.2);
+    rect('rgba(60,48,34,0.3)', cx + o + 0.2, 15.5, cx + o + 0.26, 19.2);
+  }
+  for (const a of axes) {
+    rect('#e4dac6', a - 0.95, 16, a + 0.95, 18.4);
+    rect('#2a3540', a - 0.75, 16.2, a + 0.75, 18.2);
+    rect('rgba(200,215,228,0.14)', a - 0.75, 17.3, a, 18.2);
+    rect('#857c6c', a - 0.04, 16.2, a + 0.04, 18.2);
+    rect('#857c6c', a - 0.75, 17.2, a + 0.75, 17.26);
+    shade(18.2, 0.25, 0.35, a - 0.75, a + 0.75);
+    for (const s of [-1.55, 1.55]) { rect('rgba(70,58,42,0.35)', a + s - 0.35, 16.3, a + s + 0.35, 18.1); rect('#d7cbb2', a + s - 0.3, 16.35, a + s + 0.3, 18.05); }
+  }
+  rect('#e6dcc8', 0, 19.2, 10, 20.2);
+  rect('#cbbd9f', 0, 19.2, 10, 19.32);
+  for (let x = 0.05; x < 10; x += 0.25) rect('rgba(58,46,32,0.6)', x, 19.36, x + 0.1, 19.56);
+  rect('#efe7d6', 0, 19.95, 10, 20.2);
+  lit(20.2, 0.7);
+  shade(19.2, 0.8, 0.5);
+  vgrad(24, 21.05, '#7f8b95', '#56626c');
+  for (let x = 0.2; x < 10; x += 0.42) rect('rgba(160,172,182,0.35)', x, 21.05, x + 0.04, 24);
+  rect('#ddd1ba', 0, 20.2, 10, 21.05);
+  rect('#e8dfcd', 0, 20.9, 10, 21.05);
+  for (let x = 0.08; x < 10; x += 0.2) { rect('rgba(80,90,98,0.9)', x, 20.3, x + 0.07, 20.88); }
+  for (const cx of piers) rect('#e0d5bf', cx - 0.7, 20.2, cx + 0.7, 21.15);
+  for (const a of axes) {
+    rect('#d3c6ab', a - 0.75, 21.05, a + 0.75, 22.9);
+    g.fillStyle = '#e6dcc8'; g.beginPath(); g.moveTo(X(a - 0.9), Y(22.9)); g.lineTo(X(a), Y(23.6)); g.lineTo(X(a + 0.9), Y(22.9)); g.closePath(); g.fill();
+    g.fillStyle = '#26303a'; g.beginPath(); g.ellipse(X(a), Y(22), 0.42 * sx, 0.5 * sy, 0, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = '#857c6c'; g.lineWidth = 4; g.beginPath(); g.moveTo(X(a), Y(21.5)); g.lineTo(X(a), Y(22.5)); g.moveTo(X(a - 0.42), Y(22)); g.lineTo(X(a + 0.42), Y(22)); g.stroke();
+    shade(22.9, 0.3, 0.35, a - 0.75, a + 0.75);
+  }
+  for (const a of axes) for (const [y0, y1, w] of [[8.7, 0.8, 1.1], [16, 15.5, 0.9]]) vgrad(y0, y1, 'rgba(70,60,46,0.16)', 'rgba(70,60,46,0)', a - w, a + w);
+  vgrad(3, 0, 'rgba(90,80,64,0)', 'rgba(90,80,64,0.25)');
+  const img = g.getImageData(0, 0, W, H), d = img.data;
+  let s = 7;
+  for (let i = 0; i < d.length; i += 4) {
+    s = (s * 16807) % 2147483647;
+    const n = ((s / 2147483647) - 0.5) * 12;
+    d[i] += n; d[i + 1] += n; d[i + 2] += n * 0.9;
+  }
+  g.putImageData(img, 0, 0);
+  const t = tex(c, aniso);
+  t.wrapT = THREE.ClampToEdgeWrapping;
+  return t;
+}
+
+export function cloudSky() {
+  const W = 1024, H = 256, [c, g] = canvas(W, H);
+  const gr = g.createLinearGradient(0, 0, 0, H);
+  gr.addColorStop(0, '#5a8bc2');
+  gr.addColorStop(0.42, '#a6c3e0');
+  gr.addColorStop(0.5, '#e4ebf0');
+  gr.addColorStop(1, '#e4ebf0');
+  g.fillStyle = gr;
+  g.fillRect(0, 0, W, H);
+  let s = 11;
+  const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  for (let k = 0; k < 70; k++) {
+    const x = r() * W, y = 40 + r() * 80, w = 30 + r() * 90, h = w * (0.18 + r() * 0.12), a = 0.25 + r() * 0.35;
+    for (const ox of [-W, 0, W]) {
+      const rg = g.createRadialGradient(x + ox, y, 0, x + ox, y, w);
+      rg.addColorStop(0, `rgba(255,255,255,${a})`);
+      rg.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = rg;
+      g.save(); g.translate(x + ox, y); g.scale(1, h / w); g.translate(-(x + ox), -y);
+      g.fillRect(x + ox - w, y - w, 2 * w, 2 * w);
+      g.restore();
+    }
+  }
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = THREE.RepeatWrapping;
+  return t;
 }
