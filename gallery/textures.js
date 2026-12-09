@@ -254,6 +254,43 @@ export function frieze(aniso, key) {
   return t;
 }
 
+export function gilding(S, aniso) {
+  const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+  return relief(S, (u, v) => {
+    const ex = (((u * 6) % 1) - 0.5) * 1.5, ey = (v - 0.56) / 0.28, r = Math.hypot(ex / 0.62, ey);
+    const egg = r < 1 ? Math.sqrt(1 - r * r) : 0, shell = ey < 0.5 ? 1 - sm(0, 0.12, Math.abs(Math.hypot(ex / 0.74, ey * 0.9) - 1)) : 0;
+    const dart = Math.max(0, 1 - Math.abs(Math.abs(ex) - 0.75) / 0.06) * sm(0.15, 0.45, v) * (1 - sm(0.6, 0.8, v));
+    const bx = (((u * 18) % 1) - 0.5) * 2.4, by = (v - 0.13) / 0.08, br = Math.hypot(bx, by), bead = br < 1 ? Math.sqrt(1 - br * br) : 0;
+    return 0.62 * egg + 0.4 * shell + 0.35 * dart + 0.5 * bead + 0.32 * sm(0.86, 0.9, v) + 0.2 * sm(0.24, 0.27, v) * (1 - sm(0.3, 0.33, v));
+  }, S / 5, (h, flat) => 0.58 + 0.42 * Math.min(1, 0.35 + h) * flat, aniso);
+}
+
+export function nameplates(names, aniso) {
+  const W = 512, H = 112, [c, g] = canvas(W * 2, H * Math.ceil(names.length / 2));
+  names.forEach((n, i) => {
+    const x = (i % 2) * W, y = Math.floor(i / 2) * H, gr = g.createLinearGradient(x, y, x + W, y + H);
+    gr.addColorStop(0, '#4a3a36');
+    gr.addColorStop(0.45, '#5b4740');
+    gr.addColorStop(1, '#3a2d2a');
+    g.fillStyle = gr;
+    g.fillRect(x, y, W, H);
+    for (let k = 0; k < 900; k++) {
+      const u = hash(i, k) * W, v = hash(k, i + 7) * H;
+      g.fillStyle = `rgba(${mottle(u / 90, v / 40) > 0 ? '210,190,170' : '20,14,12'},${0.05 + 0.05 * hash(k, k + i)})`;
+      g.fillRect(x + u, y + v, 3 + 9 * hash(k + 3, i), 2);
+    }
+    g.fillStyle = '#efe2c4';
+    g.textAlign = 'center';
+    g.textBaseline = 'middle';
+    let fs = 46;
+    do g.font = `600 ${fs--}px "Cormorant Garamond", Georgia, serif`; while (g.measureText(n).width > W - 60);
+    g.fillText(n, x + W / 2, y + H / 2 + 2);
+  });
+  const t = tex(c, aniso);
+  t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping;
+  return t;
+}
+
 export function glow() {
   const S = 256;
   const [c, g] = canvas(S);
@@ -341,20 +378,6 @@ export function granite(S, aniso) {
   return tex(c, aniso);
 }
 
-export function earth(S, aniso) {
-  const peb = (u, v) => {
-    let m = 0;
-    for (const s of [23, 57]) {
-      const x = u * s, y = v * s, i = Math.floor(x), j = Math.floor(y), wi = ((i % s) + s) % s, wj = ((j % s) + s) % s, r = hash(wi, wj + s);
-      const d = Math.hypot(x - i - 0.5 - (hash(wi + 7, wj) - 0.5) * 0.5, y - j - 0.5 - (hash(wi, wj + 3) - 0.5) * 0.5) / (0.16 + 0.2 * r);
-      if (r > 0.5 && d < 1) m = Math.max(m, Math.sqrt(1 - d * d) * (s < 30 ? 1 : 0.55));
-    }
-    return m;
-  };
-  const fbm = (u, v) => [6, 24, 96].reduce((a, p, k) => a + vnoise(u * p, v * p, p) / 2 ** k, 0);
-  return relief(S, (u, v) => 0.3 * fbm(u, v) + 0.22 * peb(u, v), S / 5, (h, flat) => 0.7 + 0.22 * h * flat + 0.06 * flat, aniso);
-}
-
 export function medieval(S, aniso, tile = 4) {
   const rnd = rng(11), ppm = S / tile;
   const split = (lo, hi, end = tile) => {
@@ -365,26 +388,26 @@ export function medieval(S, aniso, tile = 4) {
     let a = 0;
     return out.map((h, i) => (i === out.length - 1 ? end : (a += h * f)) * ppm);
   };
-  const rows = split(0.18, 0.6), courses = rows.map((y1, i) => ({ y0: i ? rows[i - 1] : 0, y1, cuts: split(0.22, 1.4, tile + 1) }));
-  const H = new Float32Array(S * S), C = new Float32Array(S * S * 3);
-  for (const [ci, cr] of courses.entries()) {
-    const shift = rnd() * S, tone = cr.cuts.map(() => [0.93 + rnd() * 0.14, rnd()]);
+  const rows = split(0.24, 0.42), courses = rows.map((y1, i) => ({ y0: i ? rows[i - 1] : 0, y1, cuts: split(0.3, 0.95, tile + 1) }));
+  const H = new Float32Array(S * S), C = new Float32Array(S * S * 3), J = ppm * 0.011;
+  for (const cr of courses) {
+    const shift = rnd() * S, blk = cr.cuts.map(() => ({ tone: 0.9 + rnd() * 0.14, warm: rnd() ** 2, tx: (rnd() - 0.5) * 0.6, ty: (rnd() - 0.5) * 0.6, lift: rnd() * 0.3, s: Math.floor(rnd() * 97) }));
     for (let y = Math.floor(cr.y0); y < Math.min(S, cr.y1); y++) {
       const dy = Math.min(y - cr.y0, cr.y1 - y);
       for (let x = 0; x < S; x++) {
         const xs = (x + shift) % S;
         let b = 0;
         while (cr.cuts[b] <= xs) b++;
-        const dx = Math.min(xs - (b ? cr.cuts[b - 1] : 0), cr.cuts[b] - xs);
-        const u = x / S, v = y / S, ero = 3 + 4 * (0.5 + 0.5 * Math.sin(u * Math.PI * 12 + v * Math.PI * 6 + ci));
-        const e = Math.min(1, Math.max(0, (Math.min(dx, dy) - 1.5) / ero));
-        const i = y * S + x, [tv, th] = tone[b];
-        H[i] = Math.sqrt(e) * (0.85 + 0.3 * vnoise(x / 16, y / 16, S / 16) + 0.18 * vnoise(x / 4, y / 4, S / 4) + 0.1 * vnoise(x / 2, y / 2, S / 2));
-        const soot = Math.max(0, vnoise(x / 128 + ci, y / 128, S / 128)) * 0.35;
-        const k = tv * (0.7 + 0.3 * H[i]) * (1 - soot) * (0.94 + 0.12 * vnoise(x / 8, y / 8, S / 8));
-        C[i * 3] = 168 * k * (1 + 0.03 * (th - 0.5));
-        C[i * 3 + 1] = 154 * k;
-        C[i * 3 + 2] = 128 * k * (1 - 0.04 * (th - 0.5));
+        const x0 = b ? cr.cuts[b - 1] : 0, dx = Math.min(xs - x0, cr.cuts[b] - xs), B = blk[b], i = y * S + x;
+        const ero = J * (1.5 + 1.5 * (0.5 + vnoise(x / 8 + B.s, y / 8, S / 8))) + 6 * Math.max(0, vnoise(x / 4 + B.s, y / 4, S / 4)) * (ppm / 256);
+        const e = Math.min(1, Math.max(0, (Math.min(dx, dy) - J) / ero)), sp = vnoise(x / 32 + B.s, y / 32 + B.s, S / 32) + 0.5;
+        const face = 0.55 + B.lift + (B.tx * (xs - (x0 + cr.cuts[b]) / 2) + B.ty * (y - (cr.y0 + cr.y1) / 2)) / ppm;
+        H[i] = e > 0 ? Math.sqrt(e) * face + 0.1 * vnoise(x / 8, y / 8, S / 8) + 0.05 * vnoise(x / 2, y / 2, S / 2) - Math.max(0, sp - 0.8) * 1.6 : 0.12 + 0.04 * vnoise(x / 2, y / 2, S / 2);
+        const stain = Math.max(0, vnoise(x / 128, y / 128, S / 128)) * 0.22, w = B.warm * 0.45 + stain;
+        const k = e > 0 ? B.tone * (0.82 + 0.18 * Math.sqrt(e)) * (0.96 + 0.08 * vnoise(x / 4, y / 4, S / 4)) * (1 - 0.18 * Math.max(0, sp - 0.8) * 5 * (1 - e)) : 0.74;
+        C[i * 3] = k * (228 - 14 * w);
+        C[i * 3 + 1] = k * (220 - 32 * w);
+        C[i * 3 + 2] = k * (198 - 58 * w);
       }
     }
   }

@@ -76,9 +76,8 @@ export const ROOMS = [
   },
   {
     id: 'apollon', name: 'Galerie d’Apollon', room: '705', level: 1, x0: 10, x1: 20.5, z0: -23, z1: -66, y: L[1], h: 9.5,
-    wall: '#6b4f2e', floor: 'parquet', gilt: true, vault: 3, vaultMat: 'vaultGilt', sky: { w: 7.5, l: 8, grid: 1, art: 'apollo slays' },
+    wall: '#d8c7b0', wallPbr: 'marble_white', floor: 'parquet', gilt: true, vault: 3, vaultMat: 'vaultGilt', sky: { w: 7.5, l: 8, grid: 1, art: 'apollo slays' },
     windows: 'W', bays: [-33.75, -44.5, -55.25],
-    boiserie: { E: { top: 6.2 }, W: { top: 4.6 } },
     statues: [
       { k: 'crown of louis xv', x: 15.25, z: -30, rot: Math.PI / 2, plinth: 1.2, keep: true, glass: true, spot: 90 },
       { k: 'regent diamond', x: 15.25, z: -38, rot: Math.PI / 2, plinth: 1.25, keep: true, glass: true, spot: 60 },
@@ -113,8 +112,11 @@ export const ROOMS = [
   {
     id: 'scribe', name: 'Egypt · The Old Kingdom', room: '634–635', level: 1, x0: 20.5, x1: 34.5, z0: -48, z1: -66, y: L[1], h: 6.5,
     wall: '#c9bda6', floor: 'lime', flat: true, modern: true, bare: true, slab: true, cans: 2.4,
-    hang: { E: ['serpent king'], N: ['nefertiabet'] },
-    steles: [{ k: 'akhetaa', x: 33.3, z: -51.6, rot: -Math.PI / 2, t: 0.18, color: '#c9b892', spot: 0 }],
+    hang: { E: ['serpent king'], N: ['nefertiabet'], S: ['setib', 'famine', 'wooden panel', 'nytua'] },
+    steles: [
+      { k: 'akhetaa', x: 33.3, z: -51.6, rot: -Math.PI / 2, t: 0.18, color: '#c9b892', spot: 0 },
+      { k: 'false door of mery', x: 33.3, z: -64.7, rot: -Math.PI / 2, t: 0.2, color: '#c9b892', spot: 0 },
+    ],
     statues: [{ k: 'seated scribe', x: 27.5, z: -57, rot: -Math.PI / 2, plinth: 1.0, mat: 'paintedVC', paint: scribePaint, glass: true, frame: 'steel', plinthMat: 'lartos' }],
   },
   {
@@ -202,10 +204,11 @@ export const ROOMS = [
   {
     id: 'hammurabi', name: 'Mesopotamia · Code of Hammurabi', room: '227–228', level: 0, x0: 16, x1: 36, z0: -90, z1: -114, y: L[0], h: 7,
     wall: '#d9ccb4', floor: 'lime', stone: true, flat: true, bare: true, masonry: true, ceil: '#cfc8bb',
-    hang: { S: ['passing lion'], E: ['ur-nanshe'] },
+    hang: { S: ['passing lion'], E: ['ur-nanshe', 'king of akkad'], N: ['investiture', 'sacrificial procession'] },
     steles: [
+      { k: 'music stele', x: 17.6, z: -94.6, rot: Math.PI / 2, t: 0.25, outline: [[0.41, 0.01], [0.18, 0.08], [0.07, 0.15], [0.05, 0.22], [0.04, 0.5], [0, 0.64], [0.02, 0.75], [0.05, 0.92], [0.23, 0.98], [0.83, 0.98], [0.89, 0.85], [0.95, 0.71], [0.96, 0.5], [0.97, 0.29], [0.93, 0.22], [0.97, 0.15], [0.76, 0.08], [0.61, 0.01]], color: '#b9ad9a', spot: 0 },
       { k: 'naram', x: 17.6, z: -100, rot: Math.PI / 2, outline: [[0.2, 0.03], [0.05, 0.1], [0, 0.2], [0, 0.4], [0.05, 0.5], [0.15, 0.575], [0.25, 0.675], [0.3, 0.75], [0.3, 0.85], [0.4, 0.925], [0.55, 1], [0.65, 1], [0.75, 0.925], [0.8, 0.85], [0.85, 0.75], [0.9, 0.675], [0.95, 0.575], [0.95, 0.5], [1, 0.2], [0.95, 0.1], [0.9, 0.03]] },
-      { k: 'stele of the vultures', x: 21.8, z: -112.75, rot: 0, t: 0.14, color: '#b7ab95', spot: 0 },
+      { k: 'stele of the vultures', x: 21.8, z: -113.55, rot: 0, t: 0.14, color: '#b7ab95', spot: 0 },
       { k: 'mesha', x: 30.2, z: -109.2, rot: 0, outline: arch(0.1), color: '#2b2927', spot: 0 },
       { k: 'baal with', x: 17.6, z: -107, rot: Math.PI / 2, outline: arch(0.06), color: '#cdbfa4', spot: 0 },
     ],
@@ -246,7 +249,7 @@ export const ROOMS = [
   },
   {
     id: 'moat', name: 'Medieval Louvre · Moat', room: '133', level: -2, x0: 15, x1: 47, z0: 6, z1: -10, y: L['-2'], h: 8,
-    wall: '#b9a888', floor: 'earth', stone: true, flat: true, ceil: '#34312d', uplit: true,
+    wall: '#b9a888', floor: 'earth', stone: true, flat: true, ceil: '#a19c93', uplit: true,
     keep: { cx: 31, cz: -10, r: 7.8, talus: 1.5, outer: { r: 15.5, x0: 20, x1: 42 } },
     slots: [[23, 39, -0.6], [23, 39, 2.2]],
     steles: [
@@ -372,6 +375,15 @@ export const DETAILS = [
   { kind: 'wallSign', room: 'moat', x: 44.6, z: 5.97, y: 1.8, rot: Math.PI, w: 1.5, h: 1.0, lines: ['The Grosse Tour', 'The round keep, built about 1200,', 'was 15.6 m across and 30 m tall,', 'with walls 4.25 m thick at the base,', 'in a dry ditch 9 m wide and 6 m deep.', 'Francis I had it pulled down in 1528;', 'its base was cleared for the Pyramid.'] },
   { kind: 'wallSign', room: 'sphinx', x: 55.97, z: -8.4, y: 1.7, rot: -Math.PI / 2, w: 1.4, h: 1.0, lines: ['The Crypt of the Sphinx', 'Pink granite, found at Tanis, capital', 'of the 21st and 22nd Dynasties.', 'Bought in 1826 with Henry Salt’s', 'collection, a purchase led by Champollion.', 'Here since the mid-1930s, in a crypt', 'built by architect Albert Ferran.'] },
   { kind: 'archWindow', room: 'apollon', x: 15.25, z: -23, y: 1.0, w: 2.4, h: 4.6, rot: Math.PI },
+  {
+    kind: 'apollon', room: 'apollon',
+    names: ['JACQUES ANDROUET DU CERCEAU', 'MICHEL ANGUIER', 'JEAN BULLANT', 'PIERRE CHAMBIGES', 'GUILLAUME COUSTOU', 'ANTOINE COYSEVOX', 'PHILIBERT DELORME', 'ÉTIENNE DUPÉRAC', 'FRANÇOIS GIRARDON', 'JEAN GOUJON', 'JULES HARDOUIN-MANSART', 'CHARLES LE BRUN', 'JACQUES LEMERCIER', 'ANDRÉ LE NOSTRE', 'EUSTACHE LE SUEUR', 'PIERRE LESCOT', 'PIERRE MIGNARD', 'CHARLES PERCIER', 'CLAUDE PERRAULT', 'GERMAIN PILON', 'NICOLAS POUSSIN', 'FRANCESCO ROMANELLI', 'JACQUES SARRAZIN', 'LOUIS VISCONTI', 'FRANÇOIS IER', 'HENRI IV', 'LOUIS XIV', 'PHILIPPE AUGUSTE'],
+    slots: [
+      ...[[-25.4, 0], [-28.375, 27], [-31.35, 1], [-36.15, 2], [-39.125, 24], [-42.1, 3], [-46.9, 4], [-49.875, 25], [-52.85, 5], [-56.9, 6], [-64.3, 7]].map(([z, i]) => ['E', z, i]),
+      ...[-28.375, -39.125, -49.875, -60.625].flatMap((c, b) => [-3.45, -1.15, 1.15, 3.45].map((o, k) => ['W', c + o, 8 + b * 4 + k])),
+      ['S', 17.65, 26],
+    ],
+  },
   ...[-28.5, -39.1, -49.9].map((z) => ({ kind: 'showcase', room: 'apollon', x: 20.175, z, rot: -Math.PI / 2, w: 2, d: 0.65, h: 2.3, base: 0.6, back: true, shelves: [1.0, 1.45, 1.9], fill: ['lapis', 'agate', 'jade', 'sardonyx'], size: 0.26 })),
   ...[[20.75, -52.5, Math.PI / 2], [20.75, -64.3, Math.PI / 2], [25, -48.25, Math.PI]].map(([x, z, rot]) => ({ kind: 'showcase', room: 'scribe', x, z, rot, w: 3, d: 0.5, h: 2.2, base: 0.5, back: true, frame: 'steel', shelves: [0.5, 1.15], per: 4, fill: ['clay', 'lime', 'ochre'], size: 0.24 })),
   ...[[24, -52], [31, -62]].map(([x, z]) => ({ kind: 'showcase', room: 'scribe', x, z, rot: 0, w: 0.8, d: 0.8, h: 2.0, base: 0.9, frame: 'steel', per: 2, fill: ['ochre', 'lime'], size: 0.62, figures: true })),

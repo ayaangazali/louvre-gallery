@@ -1,6 +1,6 @@
 import * as THREE from 'three';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { seine, photoRelief } from './textures.js';
+import { mergeGeometries, mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+import { seine, photoRelief, gilding, nameplates } from './textures.js';
 
 const V3 = THREE.Vector3;
 const UP = new V3(0, 1, 0);
@@ -871,7 +871,7 @@ export function makeFeatures(ctx) {
     }
     drum.computeVertexNormals();
     P(drum, 0, 1.0, 0);
-    const palm = new THREE.LatheGeometry([[0.7, 0], [0.74, 0.12], [0.8, 0.38], [0.9, 0.66], [1.0, 0.9], [1.03, 1.05], [0.9, 1.1], [0, 1.1]].map(([x, y]) => new THREE.Vector2(x, y)), 96), pp = palm.attributes.position;
+    const palm = new THREE.LatheGeometry([[0, -0.01], [0.7, -0.01], [0.74, 0.12], [0.8, 0.38], [0.9, 0.66], [1.0, 0.9], [1.03, 1.05], [0.9, 1.1], [0, 1.1]].map(([x, y]) => new THREE.Vector2(x, y)), 96), pp = palm.attributes.position;
     for (let i = 0; i < pp.count; i++) {
       const k = 1 + 0.07 * Math.abs(Math.sin(8 * Math.atan2(pp.getZ(i), pp.getX(i)))) * Math.min(1, pp.getY(i));
       pp.setXYZ(i, pp.getX(i) * k, pp.getY(i), pp.getZ(i) * k);
@@ -888,25 +888,36 @@ export function makeFeatures(ctx) {
       }
       P(boxM(0.14, 1.5, 0.08), 0, 3.45, sz * 0.57);
     }
-    const yb = 4.25;
-    P(boxM(0.6, 0.85, 1.0), 0, yb + 0.42, 0);
-    for (const s of [-1, 1]) {
-      P(new THREE.SphereGeometry(1, 28, 18).scale(0.95, 0.72, 0.55), s * 1.0, yb + 0.72, 0);
-      for (let i = 0; i < 7; i++) for (let j = 0; j < 9; j++) {
-        const b = -0.15 + i * 0.16, a = -1.1 + j * 0.275 + (i % 2) * 0.13;
-        P(new THREE.SphereGeometry(0.06, 7, 5), s * (1.0 + 0.95 * Math.cos(b) * Math.cos(a)), yb + 0.72 + 0.72 * Math.sin(b), 0.55 * Math.cos(b) * Math.sin(a));
-      }
-      P(new THREE.CylinderGeometry(0.34, 0.48, 0.8, 18).rotateZ(-s * 0.85), s * 1.72, yb + 1.0, 0);
-      P(new THREE.SphereGeometry(1, 22, 14).scale(0.4, 0.34, 0.3), s * 2.12, yb + 1.12, 0);
-      P(new THREE.CylinderGeometry(0.19, 0.25, 0.42, 16).rotateZ(-s * 1.8), s * 2.45, yb + 0.98, 0);
-      P(new THREE.TorusGeometry(0.44, 0.07, 8, 24).rotateY(Math.PI / 2).rotateZ(-s * 0.85), s * 1.52, yb + 0.84, 0);
-      for (const z of [-1, 1]) {
-        P(new THREE.ConeGeometry(0.065, 0.5, 10).rotateX(z * 0.55).rotateZ(-s * 0.35), s * 2.02, yb + 1.5, z * 0.24);
-        P(new THREE.SphereGeometry(1, 10, 8).scale(0.15, 0.06, 0.1), s * 1.92, yb + 1.33, z * 0.34);
-        P(boxM(0.26, 0.62, 0.24).rotateZ(s * 0.3), s * 1.52, yb + 0.32, z * 0.25);
-        P(boxM(0.66, 0.2, 0.23), s * 1.85, yb + 0.1, z * 0.25);
-      }
+    const yb = 4.25, BODY = [[0, 0], [1.95, 0], [2.05, 0.08], [2.06, 0.34], [1.97, 0.42], [1.72, 0.46], [1.76, 0.7], [1.86, 0.95], [1.95, 1.2], [1.95, 1.45], [1.85, 1.7], [1.65, 1.88], [1.35, 1.72], [1.0, 1.42], [0.6, 1.2], [0, 1.12]];
+    const HEAD = [[1.8, 2.05], [2.15, 2.02], [2.45, 1.82], [2.62, 1.58], [2.72, 1.42], [2.73, 1.28], [2.66, 1.16], [2.5, 1.12], [2.25, 1.2], [2.0, 1.35], [1.82, 1.55], [1.75, 1.85]];
+    const ext = (pts, dep, bv, sm) => {
+      const v = pts.map(([x, y]) => new THREE.Vector2(x, y));
+      const e = new THREE.ExtrudeGeometry(sm ? new THREE.Shape().moveTo(v[0].x, v[0].y).splineThru([...v.slice(1), v[0]]) : new THREE.Shape(v), { depth: dep, bevelEnabled: true, bevelThickness: bv, bevelSize: bv * 0.8, bevelSegments: 4, curveSegments: 8 });
+      e.deleteAttribute('normal');
+      e.deleteAttribute('uv');
+      const m = mergeVertices(e).translate(0, yb, -dep / 2);
+      m.setAttribute('uv', new THREE.Float32BufferAttribute(new Float32Array(m.attributes.position.count * 2), 2));
+      m.computeVertexNormals();
+      return m;
+    };
+    const topY = (x) => { const p = BODY.slice(9), i = p.findIndex((q, k) => k && x >= q[0]); return p[i - 1][1] + ((p[i][1] - p[i - 1][1]) * (x - p[i - 1][0])) / (p[i][0] - p[i - 1][0]); };
+    const head = ext(HEAD, 0.44, 0.07, true), hp = head.attributes.position;
+    for (let i = 0; i < hp.count; i++) hp.setZ(i, hp.getZ(i) * (1 - 0.4 * THREE.MathUtils.clamp((hp.getX(i) - 2.2) / 0.55, 0, 1)));
+    head.computeVertexNormals();
+    const bull = [ext(BODY, 0.82, 0.09), head], B = (geo, x, y, z) => bull.push(geo.translate(x, yb + y, z));
+    for (const z of [-1, 1]) {
+      const horn = new THREE.ConeGeometry(0.085, 1, 14, 10), hn = horn.attributes.position;
+      for (let i = 0; i < hn.count; i++) { const t = hn.getY(i) + 0.5; hn.setXYZ(i, 0.14 * t + hn.getX(i), 0.08 * t + 0.32 * t * t + hn.getZ(i), z * 0.42 * t); }
+      horn.computeVertexNormals();
+      B(horn, 2.02, 1.95, z * 0.12);
+      B(new THREE.SphereGeometry(1, 14, 10).scale(0.06, 0.25, 0.035).rotateX(z * 1.15), 1.88, 1.98, z * 0.3);
+      B(new THREE.SphereGeometry(0.055, 10, 8), 2.3, 1.74, z * 0.22);
+      B(boxM(1.15, 0.13, 0.06), 1.4, 0.24, z * 0.52);
+      B(boxM(0.2, 0.2, 0.07), 1.9, 0.22, z * 0.52);
+      for (const [x, y] of [[1.5, 0.7], [1.56, 0.85], [1.62, 1.0], [1.67, 1.12], [1.72, 1.24], [1.7, 1.38], [1.67, 1.5], [1.6, 1.62]]) for (const k of [0, 0.1]) B(new THREE.SphereGeometry(0.045, 7, 5), x - k, y, z * 0.5);
     }
+    for (let i = 0; i < 13; i++) for (const z of [-0.3, -0.1, 0.1, 0.3]) { const x = 1.75 - 0.095 * i + (z > 0 ? 0.03 : 0); B(new THREE.SphereGeometry(0.05, 7, 5), x, topY(x) + 0.08, z); }
+    for (const s of [-1, 1]) for (const geo of bull) P(s > 0 ? geo.clone() : geo.clone().rotateY(Math.PI), 0, 0, 0);
     const geo = mergeGeometries(flat(g)).rotateY(d.rot ?? 0).translate(d.x, 0, d.z);
     add(geo, (M.susaStone ??= Object.assign(M.alabaster.clone(), { color: new THREE.Color('#aaa396'), roughness: 0.82, onBeforeCompile: M.alabaster.onBeforeCompile })), 0, 0, 0).castShadow = true;
     obstacle(d.x, d.z, 2.0, 2.0);
@@ -1074,6 +1085,49 @@ export function makeFeatures(ctx) {
     add(new THREE.TorusGeometry(d.r + 0.55, 0.05, 8, 72).rotateX(Math.PI / 2), M.gilt, d.x, y - 0.03, d.z);
   }
 
+  function apollon(d, r) {
+    const map = new THREE.TextureLoader().load('reliefs/apollon-tapestries-2k.jpg');
+    map.colorSpace = THREE.SRGBColorSpace;
+    map.anisotropy = 16;
+    const G = { tap: [], plate: [], frame: [], gilt: [], inset: [] }, fr = M.gildRelief, rel = (t) => Object.assign(t.clone(), { repeat: new THREE.Vector2(1 / 0.6, 1 / 0.16) });
+    const quad = (w, h, u0, v0, u1, v1) => { const g = new THREE.PlaneGeometry(w, h), uv = g.attributes.uv; for (let i = 0; i < 4; i++) uv.setXY(i, uv.getX(i) ? u1 : u0, uv.getY(i) ? v1 : v0); return g; };
+    const walls = { E: [r.x1, null, -Math.PI / 2], W: [r.x0, null, Math.PI / 2], S: [null, r.z1, 0] };
+    for (const [side, at, i] of d.slots) {
+      const [wx, wz, rot] = walls[side], k = i >= 24, w = k ? 2.0 : 1.3, h = k ? 1.6 : 1.625, y = side === 'W' ? 2.95 : 3.1, b = 0.16;
+      const P = (arr, g, x, gy, z) => arr.push(g.translate(x, gy, z + 0.012).rotateY(rot).translate(wx ?? at, 0, wz ?? at));
+      const row = Math.floor(i / 6), v1 = k ? 480 / 2480 : 1 - (row * 500) / 2480;
+      P(G.tap, quad(w, h, k ? (i - 24) / 4 : (i % 6) / 6, k ? 0 : v1 - 500 / 2480, k ? (i - 23) / 4 : ((i % 6) + 1) / 6, v1), 0, y + h / 2, 0.06);
+      for (const s of [-1, 1]) {
+        P(G.frame, boxM(w + 2 * b, b, 0.09), 0, y + h / 2 + s * (h + b) / 2, 0.045);
+        P(G.frame, boxM(h + 2 * b, b, 0.09).rotateZ(Math.PI / 2), (s * (w + b)) / 2, y + h / 2, 0.045);
+        P(G.gilt, boxM(0.035, h, 0.11), (s * w) / 2, y + h / 2, 0.055);
+        P(G.gilt, boxM(w, 0.035, 0.11), 0, y + h / 2 + (s * h) / 2, 0.055);
+        P(G.gilt, boxM(0.16, 0.34, 0.1), s * (w / 2 + b + 0.08), y + h + b - 0.17, 0.05);
+        P(G.frame, boxM(0.5, 0.16, 0.14).rotateZ(Math.PI / 2), s * 0.66, y - b - 0.22, 0.07);
+      }
+      P(G.gilt, boxM(w + 2 * b + 0.5, 0.12, 0.22), 0, y + h + b + 0.06, 0.11);
+      P(G.gilt, boxM(w + 2 * b + 0.3, 0.05, 0.16), 0, y + h + b + 0.145, 0.08);
+      P(G.plate, quad(1.08, 0.24, (i % 2) / 2, 1 - (Math.floor(i / 2) + 1) / 14, (i % 2) / 2 + 0.5, 1 - Math.floor(i / 2) / 14), 0, y - b - 0.22, 0.05);
+      P(G.gilt, boxM(1.18, 0.34, 0.04), 0, y - b - 0.22, 0.02);
+    }
+    for (const z of r.bays) for (const [xw, s] of [[r.x0, -1], [r.x1, 1]]) {
+      const P = (arr, g, x, gy, gz) => arr.push(g.translate(x, gy, gz).rotateY(-s * Math.PI / 2).translate(xw - s * 0.375, 0, z)), top = r.h - 1.5;
+      P(G.inset, boxM(0.8, top - 1.2, 0.02), 0, (top + 1.2) / 2, 0.01);
+      for (const x of [-0.42, 0.42]) P(G.gilt, boxM(0.05, top - 1.2, 0.04), x, (top + 1.2) / 2, 0.02);
+      for (let y = 1.55; y < top - 0.2; y += 0.62) {
+        P(G.gilt, new THREE.CylinderGeometry(0.16, 0.16, 0.03, 24).rotateX(Math.PI / 2), 0, y, 0.035);
+        P(G.gilt, new THREE.TorusGeometry(0.115, 0.02, 6, 24), 0, y, 0.05);
+        P(G.gilt, new THREE.SphereGeometry(0.06, 12, 8).scale(1, 1, 0.6), 0, y, 0.05);
+      }
+    }
+    const tapMat = new THREE.MeshStandardMaterial({ map, emissiveMap: map, emissive: '#3c3934', roughness: 0.95 });
+    merged(G.tap, tapMat);
+    merged(G.plate, new THREE.MeshStandardMaterial({ map: nameplates(d.names, 16), roughness: 0.3, emissive: '#151110' }));
+    merged(G.frame, Object.assign(fr.clone(), { map: rel(fr.map), normalMap: rel(fr.normalMap) }));
+    merged(G.gilt, M.gilt);
+    merged(G.inset, M.wall(r, 1.04));
+  }
+
   function grilles(r, doors) {
     const g = [];
     for (const [x, n] of [[r.x0, 1], [r.x1, -1]]) {
@@ -1159,7 +1213,7 @@ export function makeFeatures(ctx) {
   function cameras(r) {
     const y = Math.min(r.h - 0.8, 4.2), white = [], dome = [];
     for (const [x, z, s] of [[r.x0, r.z0 - 0.7, 1], [r.x1, r.z1 + 0.7, -1]]) {
-      put(white, 0.03, 0.16, 0.12, x + s * 0.015, y, z);
+      put(white, 0.03, 0.16, 0.12, x + s * 0.027, y, z);
       put(white, 0.24, 0.035, 0.04, x + s * 0.14, y, z);
       white.push(new THREE.CylinderGeometry(0.085, 0.085, 0.05, 20).translate(x + s * 0.3, y - 0.02, z));
       dome.push(new THREE.SphereGeometry(0.075, 20, 8, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2).translate(x + s * 0.3, y - 0.045, z));
@@ -1169,7 +1223,7 @@ export function makeFeatures(ctx) {
   }
 
   function details(r, list, rooms, doors) {
-    for (const d of list) ({ monaCase, barrier, lanes, portal, tribune, lunette, fireplace, chair, gate, screen, prow, vitrine, wallSign, showcase, deck, archWindow, tub, relief, capital, facade, tracks, cabinet, pilasters, plan, medallion })[d.kind](d, r, doors, rooms);
+    for (const d of list) ({ monaCase, barrier, lanes, portal, tribune, lunette, fireplace, chair, gate, screen, prow, vitrine, wallSign, showcase, deck, archWindow, tub, relief, capital, facade, tracks, cabinet, pilasters, plan, medallion, apollon })[d.kind](d, r, doors, rooms);
     if (r.floor === 'parquet') grilles(r, doors);
     if (['etats', 'galerie', 'salon', 'apollon', 'denon-room', 'daru-room', 'mollien', 'michelange'].includes(r.id)) cameras(r);
     plaques(r, rooms, doors);
@@ -1287,7 +1341,7 @@ export function jewel(kind, M = {}) {
     const hw = 0.75, l = 3.05, H = 1.8, c = l / 2 - hw, t = 0.16, stone = M.graniteSoft ?? velvet('#9a6a5c');
     const off = (d) => { const w = hw + d, sh = new THREE.Shape(); sh.moveTo(-w, -l / 2 - d); sh.lineTo(w, -l / 2 - d); sh.lineTo(w, c); sh.absarc(0, c, w, 0, Math.PI, false); sh.lineTo(-w, -l / 2 - d); return sh; };
     const slab = (o, i, y, d) => { const sh = off(o); if (i !== null) sh.holes.push(off(i)); return new THREE.ExtrudeGeometry(sh, { depth: d, bevelEnabled: false, curveSegments: 40 }).rotateX(-Math.PI / 2).translate(0, y, 0); };
-    put(mergeGeometries([slab(0.05, null, 0, 0.12), slab(0, -t, 0.12, H - 0.2), slab(0.035, -t + 0.004, H - 0.086, 0.086), slab(-t, null, 0.12, 0.3)]), stone, 0, 0, 0);
+    put(mergeGeometries([slab(0.05, null, 0, 0.12), slab(0, -t, 0.12, H - 0.2), slab(0.035, -t, H - 0.08, 0.08), slab(-t, null, 0.12, 0.3)]), stone, 0, 0, 0);
     const ink = (seed) => new THREE.MeshStandardMaterial({ map: glyphs(seed), transparent: true, opacity: 0.5, depthWrite: false, roughness: 0.9, polygonOffset: true, polygonOffsetFactor: -2 });
     const L = l / 2 + c - 0.2, zc = (l / 2 - c) / 2;
     for (const s of [-1, 1]) put(new THREE.PlaneGeometry(L, H - 0.5), ink(s > 0 ? 7 : 19), s * (hw + 0.001), 0.2 + (H - 0.5) / 2, zc).rotation.y = (s * Math.PI) / 2;

@@ -122,7 +122,7 @@ async function loadSurfaces() {
       P[k] = { map, normalMap, aoMap: arm, roughnessMap: arm, metalnessMap: arm };
     }),
   ]);
-  const cof = T.coffer(touch ? 256 : 1024, ANISO), cofP = T.coffer(touch ? 256 : 1024, ANISO, true), med = T.medieval(touch ? 512 : 1024, ANISO), ea = T.earth(512, ANISO);
+  const cof = T.coffer(touch ? 256 : 1024, ANISO), cofP = T.coffer(touch ? 256 : 1024, ANISO, true), med = T.medieval(touch ? 512 : 1024, ANISO);
   const rep = (t, x, y = x) => Object.assign(t.clone(), { repeat: new THREE.Vector2(1 / x, 1 / y) });
   const cofMat = (color, x, y, o = {}) => new THREE.MeshStandardMaterial({ map: rep(cof.map, x, y), normalMap: rep(cof.normalMap, x, y), color, roughness: 0.88, emissive: '#1a1814', ...o });
   const skyTex = T.skyPanel(ANISO), graniteTex = T.granite(touch ? 512 : 1024, ANISO);
@@ -161,23 +161,24 @@ async function loadSurfaces() {
     glass: new THREE.MeshStandardMaterial({ color: '#ffffff', transparent: true, opacity: 0.07, roughness: 0.02, metalness: 0.2, depthWrite: false }),
     caseGlass: new THREE.MeshStandardMaterial({ color: '#ffffff', transparent: true, opacity: 0.1, roughness: 0.02, metalness: 0.3, depthWrite: false, envMapIntensity: 2.5 }),
     paving: pbr('ashlar', { color: '#a39784', metalness: 0 }),
-    rubble: new THREE.MeshStandardMaterial({ map: rep(med.map, 4), normalMap: rep(med.normalMap, 4), roughness: 0.92, normalScale: new THREE.Vector2(0.8, 0.8) }),
-    earth: new THREE.MeshStandardMaterial({ map: rep(ea.map, 2.4), normalMap: rep(ea.normalMap, 2.4), color: '#b09a76', roughness: 0.96 }),
+    rubble: Object.assign(new THREE.MeshStandardMaterial({ map: rep(med.map, 4), normalMap: rep(med.normalMap, 4), roughness: 0.92, normalScale: new THREE.Vector2(1.6, 1.6) }), { onBeforeCompile: breakTile }),
+    earth: new THREE.MeshStandardMaterial({ color: '#cbc1ae', roughness: 0.8 }),
     deck: pbr('darkwood', { color: '#f0c896', metalness: 0, roughness: 1.3 }),
     peiStone: pbr('ashlar', { color: '#f3e2c2', metalness: 0, normalScale: new THREE.Vector2(0.9, 0.9) }),
     peiCeil: new THREE.MeshStandardMaterial({ map: rep(cofP.map, 1.5), normalMap: rep(cofP.normalMap, 1.5), color: '#e2d8c5', roughness: 0.9, emissive: '#5e574c' }),
     vaultGilt: cofMat('#c9a256', 1.6, 1.6, { metalness: 0.55, roughness: 0.4, emissive: '#2a1d0a' }),
+    gildRelief: new THREE.MeshStandardMaterial({ ...T.gilding(touch ? 256 : 512, ANISO), color: '#e6c47c', metalness: 1, roughness: 0.42, envMapIntensity: 1.2, emissive: '#2a1d0a', normalScale: new THREE.Vector2(1.3, 1.3) }),
     alabaster: triplanar(new THREE.MeshPhysicalMaterial({ color: '#d3c9b6', roughness: 0.72 }), P.marble_white.map, 1.4),
     basalt: triplanar(new THREE.MeshPhysicalMaterial({ color: '#2b2a28', roughness: 0.45, clearcoat: 0.2 }), P.marble_white.map, 1.4),
     diorite: triplanar(new THREE.MeshPhysicalMaterial({ color: '#3b3c3d', roughness: 0.28, clearcoat: 0.4 }), P.marble_white.map, 1.4),
     painted: triplanar(new THREE.MeshPhysicalMaterial({ color: '#9c7658', roughness: 0.66 }), P.marble_white.map, 1.4),
     paintedVC: triplanar(new THREE.MeshPhysicalMaterial({ roughness: 0.62, vertexColors: true }), P.marble_white.map, 1.4),
     granite: triplanar(new THREE.MeshPhysicalMaterial({ roughness: 0.36, clearcoat: 0.15, clearcoatRoughness: 0.3 }), graniteTex, 1 / 1.1),
-    graniteSoft: triplanar(new THREE.MeshPhysicalMaterial({ color: '#a9a3b4', roughness: 0.5, clearcoat: 0.1, clearcoatRoughness: 0.4 }), graniteTex, 1 / 0.6, 0.4),
+    graniteSoft: triplanar(new THREE.MeshPhysicalMaterial({ color: '#a2a2b0', roughness: 0.55, clearcoat: 0.08, clearcoatRoughness: 0.45 }), graniteTex, 1 / 1.1, 0.38),
     marbleStatue: triplanar(new THREE.MeshPhysicalMaterial({ color: '#cbc3b6', roughness: 0.48, sheen: 0.5, sheenColor: '#ffe9d2', sheenRoughness: 0.4 }), P.marble_white.map, 1.4),
     hidden: new THREE.MeshBasicMaterial(),
   });
-  M.wall = (r, k = 1) => pbr(r.gilt ? 'damask' : 'paint', { color: new THREE.Color(r.wall).multiplyScalar(k), metalness: r.gilt ? 0.12 : 0, ...(r.gilt ? {} : { map: null }) });
+  M.wall = (r, k = 1) => pbr(r.wallPbr ?? (r.gilt ? 'damask' : 'paint'), { color: new THREE.Color(r.wall).multiplyScalar(k), metalness: r.gilt && !r.wallPbr ? 0.12 : 0, ...(r.gilt || r.wallPbr ? {} : { map: null }) });
 }
 
 const GLSL_HASH = 'float hh(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }\n';
@@ -210,7 +211,12 @@ diffuseColor.rgb *= mix(vec3(0.93, 0.9, 0.84), sampledDiffuseColor.rgb, 0.35) * 
 
 function breakTile(sh) {
   sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nfloat btH(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }\nfloat btN(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(btH(i), btH(i + vec2(1.0, 0.0)), f.x), mix(btH(i + vec2(0.0, 1.0)), btH(i + vec2(1.0)), f.x), f.y); }')
-    .replace('#include <map_fragment>', '#include <map_fragment>\ndiffuseColor.rgb *= 0.9 + 0.2 * (0.6 * btN(vMapUv * 1.37) + 0.4 * btN(vMapUv * 3.71 + 7.3));');
+    .replace('#include <uv_pars_fragment>', '#include <uv_pars_fragment>\nvec2 btUv, btDx, btDy;\nvoid btInit() { float h = btH(vec2(floor(vMapUv.y), 5.3)); vec2 m = vec2(h > 0.5 ? -1.0 : 1.0, 1.0); btUv = vec2(m.x * vMapUv.x + h * 7.31, vMapUv.y); btDx = m * dFdx(vMapUv); btDy = m * dFdy(vMapUv); }\n#define vMapUv btUv\n#define vNormalMapUv btUv\n#define vAoMapUv btUv\n#define vRoughnessMapUv btUv\n#define vMetalnessMapUv btUv')
+    .replace('void main() {', 'void main() {\nbtInit();')
+    .replace('#include <normalmap_pars_fragment>', THREE.ShaderChunk.normalmap_pars_fragment.replace('dFdx( uv.st )', 'btDx').replace('dFdy( uv.st )', 'btDy'))
+    .replace('#include <normal_fragment_maps>', THREE.ShaderChunk.normal_fragment_maps.replaceAll('texture2D( normalMap, vNormalMapUv )', 'textureGrad( normalMap, vNormalMapUv, btDx, btDy )'))
+    .replace('#include <roughnessmap_fragment>', THREE.ShaderChunk.roughnessmap_fragment.replace('texture2D( roughnessMap, vRoughnessMapUv )', 'textureGrad( roughnessMap, vRoughnessMapUv, btDx, btDy )'))
+    .replace('#include <map_fragment>', THREE.ShaderChunk.map_fragment.replace('texture2D( map, vMapUv )', 'textureGrad( map, vMapUv, btDx, btDy )') + '\ndiffuseColor.rgb *= 0.9 + 0.2 * (0.6 * btN(vMapUv * 1.37) + 0.4 * btN(vMapUv * 3.71 + 7.3));');
 }
 function triplanar(mat, map, scale, k = 1) {
   mat.onBeforeCompile = (sh) => {
@@ -342,7 +348,7 @@ function vault(r, mat) {
   const ribMat = r.stone ? M.stone : r.gilt ? M.gilt : M.trim;
   for (const z of [r.z0 - 0.48, ...r.bays.filter((z) => sl >= L || Math.abs(z - cz) > sl / 2), r.z1 + 0.48]) add(ribGeo, ribMat, cx, r.h, z);
   if (!r.sky) return;
-  const ye = cy + R * Math.cos(a1), lh = Math.max(0.9, R - R * Math.cos(a1) + 0.15), wm = r.gilt ? M.vaultGilt : M.well;
+  const ye = cy + R * Math.cos(a1), lh = Math.max(0.9, R - R * Math.cos(a1) + 0.15), gr = (t) => Object.assign(t.clone(), { repeat: new THREE.Vector2(1 / 0.9, 1 / lh) }), wm = r.gilt ? Object.assign(M.gildRelief.clone(), { map: gr(M.gildRelief.map), normalMap: gr(M.gildRelief.normalMap) }) : M.well;
   for (const s of [-1, 1]) add(uvScale(new THREE.PlaneGeometry(sl, lh), sl, lh), wm, cx + s * r.sky.w / 2, ye + lh / 2, cz, -s * Math.PI / 2);
   for (const [z, ry] of [[cz - sl / 2, 0], [cz + sl / 2, Math.PI]]) add(uvScale(new THREE.PlaneGeometry(r.sky.w, lh + 0.5), r.sky.w, lh + 0.5), wm, cx, ye + lh / 2 - 0.2, z, ry);
   const a = r.sky.art && find(r.sky.art);
@@ -782,7 +788,8 @@ function painting(a, room, pos, n, rotY, k = 1) {
     base.position.set(0, -h / 2 - 0.155, 0.15);
     br.castShadow = base.castShadow = true;
     canvas.position.z = 0.125;
-    g.add(br, base);
+    g.add(br);
+    if (pos.y - h / 2 < 0.35) g.add(base);
     const along = Math.abs(n.x) > 0.5;
     obstacle(pos.x + n.x * 0.15, pos.z + n.z * 0.15, along ? 0.3 : w + 0.24, along ? w + 0.24 : 0.3);
   }
@@ -821,7 +828,7 @@ function hangSpan(room, wl, span, list) {
     let below = 0;
     return [c].flat().map((a, j) => {
       const k = ks[i][j], w = a.w_m * k, h = a.h_m * k, f = fr(w, h);
-      const y = j ? below + 0.3 + f + h / 2 : room.masonry && Math.max(w, h) >= 0.8 ? 0.29 + h / 2 : a.kind === 'relief' && h > 2.5 ? 0.12 + h / 2 : Math.max(1.6, DADO + 0.08 + f + h / 2);
+      const y = j ? below + 0.3 + f + h / 2 : room.masonry && Math.max(w, h) >= 0.8 ? Math.max(w > h && h < 2 ? 1.6 : 0, 0.29 + h / 2) : a.kind === 'relief' && h > 2.5 ? 0.12 + h / 2 : Math.max(1.6, DADO + 0.08 + f + h / 2);
       below = y + h / 2 + f;
       const pos = wl.p0.clone().addScaledVector(wl.u, mid).setY(y);
       if (!room.cimaise) return painting(a, room, pos, wl.n, rotY, k);
@@ -862,7 +869,7 @@ function buildRoom(r) {
   const dado = r.stone || r.modern ? null : r.gilt ? M.gilt : M.wall(r, 0.7);
   const deco = r.marbleDeco && { grey: [], red: [] }, bois = { frame: [] };
   for (const [side, wl] of Object.entries(wallsOf(r))) {
-    const wallMat = r.stone ? M[r.wallMat ?? (r.keep ? 'rubble' : 'stone')].clone() : M.wall(r);
+    const sm = r.stone && M[r.wallMat ?? (r.keep ? 'rubble' : 'stone')], wallMat = sm ? Object.assign(sm.clone(), { onBeforeCompile: sm.onBeforeCompile }) : M.wall(r);
     const spans = buildWall(r, wl, wallMat, dado, deco);
     const bo = r.boiserie?.[side];
     if (bo) {
@@ -954,7 +961,7 @@ function buildRoom(r) {
     for (let i = -3; i <= 3; i++) { const dx = (i * R) / 3.5, e = Math.max(0, Math.abs(dx) - R / 7), d = Math.sqrt(R * R - e * e); obstacle(k.cx + dx, k.cz + d / 2, R / 3.5, d); }
     const o = k.outer;
     if (o) {
-      const ta = Math.asin((o.x0 - k.cx) / o.r), tb = Math.asin((o.x1 - k.cx) / o.r), lit = Object.assign(M.rubble.clone(), { lightMap: T.light(tint(r), (u, v) => 0.25 + 0.95 * (1 - v) ** 2.2, 0.14, 256, 96, WLS), lightMapIntensity: WLM / WLS });
+      const ta = Math.asin((o.x0 - k.cx) / o.r), tb = Math.asin((o.x1 - k.cx) / o.r), lit = Object.assign(M.rubble.clone(), { onBeforeCompile: breakTile, lightMap: T.light(tint(r), (u, v) => 0.25 + 0.95 * (1 - v) ** 2.2, 0.14, 256, 96, WLS), lightMapIntensity: WLM / WLS });
       for (const [r0, r1, hh] of [[o.r, o.r, r.h], [o.r, o.r - 0.5, 2]]) {
         const g = new THREE.CylinderGeometry(r0, r1, hh, 64, 1, true, ta, tb - ta);
         g.setAttribute('uv1', g.attributes.uv.clone());
@@ -1908,7 +1915,7 @@ const cull = (foot, here = roomNow, boxed = ride?.rider && !ride.L.door) => {
   const far = here && (here.far ??= new Set([...nearOf(here)].flatMap((r) => [...nearOf(r)])));
   for (const rm of ROOMS) {
     const level = rm.y < foot + 4 && rm.y + rm.h > foot - 1;
-    rm.group.visible = !boxed && (here === COURT ? rm === HALLR : here === HALLR && foot > -2.5 ? nearOf(HALLR).has(rm) : (level && rm.y > foot - 4) || (far ? far.has(rm) : rm.y < foot + 10.5 && rm.y + rm.h > foot - 8));
+    rm.group.visible = !boxed && (here === COURT || (here === HALLR && foot > -2.5) ? nearOf(HALLR).has(rm) : (level && rm.y > foot - 4) || (far ? far.has(rm) : rm.y < foot + 10.5 && rm.y + rm.h > foot - 8));
     if (!rm.lights) { rm.lights = []; rm.group.traverse((o) => o.isLight && rm.lights.push(o)); }
     rm.lit = here ? nearOf(here).has(rm) : level;
   }
