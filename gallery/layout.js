@@ -117,7 +117,11 @@ export const ROOMS = [
       { k: 'akhetaa', x: 33.3, z: -51.6, rot: -Math.PI / 2, t: 0.18, color: '#c9b892', spot: 0 },
       { k: 'false door of mery', x: 33.3, z: -64.7, rot: -Math.PI / 2, t: 0.2, color: '#c9b892', spot: 0 },
     ],
-    statues: [{ k: 'seated scribe', x: 27.5, z: -57, rot: -Math.PI / 2, plinth: 1.0, mat: 'paintedVC', paint: scribePaint, glass: true, frame: 'steel', plinthMat: 'lartos' }],
+    statues: [
+      { k: 'seated scribe', x: 27.5, z: -57, rot: -Math.PI / 2, plinth: 1.0, mat: 'paintedVC', paint: scribePaint, glass: true, frame: 'steel', plinthMat: 'lartos' },
+      { k: 'early stone jars', x: 24, z: -52.5, rot: -Math.PI / 2, plinth: 0.9, glass: true, frame: 'steel', keep: true, spot: 0 },
+      { k: 'flint tools', x: 24, z: -63.5, rot: -Math.PI / 2, plinth: 0.9, glass: true, frame: 'steel', keep: true, spot: 0 },
+    ],
   },
   {
     id: 'north1', name: 'Dutch Paintings', room: '837–844', level: 2, x0: 16, x1: 36, z0: -66, z1: -90, y: L[2], h: 8,
@@ -163,10 +167,12 @@ export const ROOMS = [
   {
     id: 'michelange', name: 'Galerie Michel-Ange', room: '403', level: 0, x0: -7, x1: 7, z0: -40, z1: -64, y: L[0], h: 9.5,
     wall: '#e8dcc6', floor: 'lime', stone: true, vault: 3, bays: [-48, -56], windows: true, border: 'greyMarble',
+    hang: { E: ['judgment of solomon'] },
     statues: [
       { k: 'psyche', x: 0, z: -46, rot: 0 },
       { k: 'dying slave', x: -2.6, z: -58, rot: 0 },
       { k: 'rebellious slave', x: 2.6, z: -58, rot: 0, spot: 0 },
+      { k: 'beatrice', x: -6.1, z: -44, rot: Math.PI / 2, plinth: 1.15, pedestal: true, pad: 0.2, spot: 0 },
     ],
     benches: [{ x: -4.5, z: -52 }, { x: 4.5, z: -52 }],
   },
@@ -184,12 +190,17 @@ export const ROOMS = [
   {
     id: 'caryatides', name: 'Salle des Caryatides', room: '348', level: 0, x0: -46, x1: -28, z0: -58, z1: -104, y: L[0], h: 9,
     wall: '#e8dcc6', floor: 'lime', stone: true, vault: 3.4, bays: [-70, -81, -92], border: 'greyMarble',
+    hang: { W: ['dancing maenads'] },
+    steles: [{ k: 'icarius', x: -28.3, z: -76.4, rot: -Math.PI / 2, b: 1.0, t: 0.16, color: '#d9d1c2', spot: 0 }],
     statues: [
       { k: 'diana', x: -37, z: -64, rot: 0 },
       { k: 'gladiator', x: -37, z: -76, rot: Math.PI / 2 },
       { k: 'hermaphrod', x: -37, z: -88, rot: Math.PI / 2, plinth: 0 },
       { k: 'silenus', x: -43.2, z: -70, rot: Math.PI / 2, spot: 0 },
       { k: 'child with a goose', x: -43.2, z: -88, rot: Math.PI / 2, plinth: 0.9, pad: 0.14, sink: 0.035, spot: 0 },
+      { k: 'gabii', x: -30.8, z: -64, rot: -Math.PI / 2 },
+      { k: 'nymph with a shell', x: -30.8, z: -88, rot: -Math.PI / 2, plinth: 0.9, pad: 0.3, sink: 0.055 },
+      { k: 'borghese vase', x: -37, z: -100.5, rot: 0, plinth: 0.45, pad: 0.3, spot: 0 },
     ],
     benches: [{ x: -42, z: -82 }, { x: -32, z: -82 }],
   },
@@ -393,8 +404,6 @@ export const DETAILS = [
     ],
   },
   ...[-28.5, -39.1, -49.9].map((z) => ({ kind: 'showcase', room: 'apollon', x: 20.175, z, rot: -Math.PI / 2, w: 2, d: 0.65, h: 2.3, base: 0.6, back: true, shelves: [1.0, 1.45, 1.9], fill: ['lapis', 'agate', 'jade', 'sardonyx'], size: 0.26 })),
-  ...[[20.75, -51.3, Math.PI / 2], [20.75, -55.6, Math.PI / 2], [20.75, -64.3, Math.PI / 2]].map(([x, z, rot]) => ({ kind: 'showcase', room: 'scribe', x, z, rot, w: 3, d: 0.5, h: 2.2, base: 0.5, back: true, frame: 'steel', shelves: [0.5, 1.15], per: 4, fill: ['clay', 'lime', 'ochre'], size: 0.24 })),
-  ...[[24, -52], [31, -62]].map(([x, z]) => ({ kind: 'showcase', room: 'scribe', x, z, rot: 0, w: 0.8, d: 0.8, h: 2.0, base: 0.9, frame: 'steel', per: 2, fill: ['ochre', 'lime'], size: 0.62, figures: true })),
   { kind: 'deck', room: 'moat', w: 2.2, path: [[15.1, 0], [19.5, -0.7], [21.7, -1.2], [23.54, -1.11], [25.2, 0.05], [27.03, 0.9], [28.99, 1.42], [31, 1.6], [33.01, 1.42], [34.97, 0.9], [36.8, 0.05], [38.46, -1.11], [40.4, -1.2], [42.5, -0.8], [46.95, 1.8]] },
 ];
 

@@ -8342,5 +8342,105 @@
       "https://collections.louvre.fr/ark:/53355/cl010067546",
       "https://www.wikidata.org/wiki/Q3235872"
     ]
+  },
+  {
+    "slug": "dionysos-visiting-icarios-relief",
+    "room": "caryatides",
+    "kind": "relief",
+    "title": "Banquet Relief, known as Dionysus Visiting Icarius",
+    "artist": "Roman, Neo-Attic style",
+    "date": "c. AD 175–200",
+    "h_m": 0.79,
+    "w_m": 1.35,
+    "px": [
+      2560,
+      1540
+    ],
+    "blurb": "A drunken Dionysus and his noisy band arrive at a poet's banquet: a Roman marble relief of a god visiting mortals.",
+    "facts": [
+      "It is a marble relief, 79 cm high, 135 cm wide and 16 cm deep, and the Louvre estimates its weight at about 400 kg.",
+      "The Louvre dates it to the last quarter of the 2nd century AD, about 175 to 200, and describes its style as Neo-Attic and classicising.",
+      "The scene is a theoxeny, a god's visit to mortals. On the left a wreathed poet, half-draped in his cloak, sits on a couch and stretches out his arm, with a woman reclining beside him.",
+      "In front of them is a round table with an animal-shaped foot, laid with grapes, a cake and a small krater; four theatre masks lie under the couch.",
+      "On the right the bearded Dionysus arrives drunk, held up by a satyr, while a small satyr takes off his sandals.",
+      "His band follows him: a dancing satyr with a thyrsus, Silenus playing the aulos, a satyr with a lit torch and a wineskin, and a maenad.",
+      "On the left a curtain hangs between columns, with a statue of the triple Hecate; behind the figures stand two temple buildings with roofs and windows.",
+      "It was pieced together from four fragments. The lower left corner, Dionysus's hair and the heads of two satyrs and Silenus are restorations.",
+      "It belonged to Alessandro Albani and was seized for France in 1803.",
+      "It is shown in room 348, among the gods and heroes of the Greek world."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Dionysos_chez_Icarios_-_Mus%C3%A9e_du_Louvre_AGER_Ma_1606_%3B_MR_719_%3B_N_1375-edit.jpg",
+    "license": "CC0 1.0 (photo by Shonagon, edited by MenkinAlRire, modified: cropped); artwork public domain",
+    "narration": "This long marble relief shows a god dropping in on a dinner party. On the left a poet lounges on his couch with a woman beside him, a table of grapes and cake in front of them, and four theatre masks under the couch. On the right Dionysus staggers in drunk, propped up by a satyr, while a little satyr pulls off his sandals. His band crowds in behind: a dancing satyr, Silenus playing the pipes, and a satyr carrying a torch and a wineskin. It was carved in Roman times, late in the second century.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010275678"
+    ]
+  },
+  {
+    "slug": "dancing-maenads-relief",
+    "room": "caryatides",
+    "kind": "relief",
+    "title": "Relief of Two Dancing Maenads",
+    "artist": "Roman, Neo-Attic style",
+    "date": "Probably 1st century AD",
+    "h_m": 0.425,
+    "w_m": 0.56,
+    "px": [
+      2560,
+      1978
+    ],
+    "mask": true,
+    "blurb": "Two maenads, followers of Dionysus, dance with the two halves of a deer in a worn Roman marble relief.",
+    "facts": [
+      "This marble relief is 42.5 cm high, 56 cm wide and 17.5 cm deep, and its back is slightly curved.",
+      "The Louvre dates it, with a question mark, to the 1st century AD, in the Roman imperial period, and calls its style Neo-Attic and classicising.",
+      "It shows a Dionysiac scene. Maenads were the female followers of Dionysus; their name means 'raving ones'.",
+      "The maenad on the left wears a hairnet, holds up her cloak and carries a dagger and the hindquarters of a deer.",
+      "The maenad on the right wears a fawnskin over her dress and holds the deer's forequarters.",
+      "The bottom of the relief is missing, a piece has broken away along the right edge, and the surface is worn.",
+      "Count Henri de Boisgelin gave it to the Louvre in 1967; it had earlier belonged to Louis De Clercq.",
+      "It is shown in room 348, among the gods and heroes of the Greek world."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:M%C3%A9nades_dansant_Louvre_Ma_3626.jpg",
+    "license": "Public domain (photo by Coyau / Wikimedia Commons, modified: cropped and background masked); artwork public domain",
+    "narration": "Two women whirl through a wild dance, their dresses and cloaks flying around them. They are maenads, the raving followers of Dionysus. Look at what they carry: the one on the left holds a dagger and the back half of a deer, and the one on the right holds its front half. The bottom of the slab is lost and the marble is worn, but the movement still comes through. It was carved in Roman times, probably in the first century.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010277283",
+      "https://en.wikipedia.org/wiki/Maenad"
+    ]
+  },
+  {
+    "slug": "judgment-of-solomon-relief",
+    "room": "michelange",
+    "kind": "relief",
+    "title": "The Judgment of Solomon",
+    "artist": "Gianmaria Mosca",
+    "date": "c. 1510–1520",
+    "h_m": 0.602,
+    "w_m": 0.595,
+    "px": [
+      2519,
+      2560
+    ],
+    "mask": true,
+    "blurb": "A soldier lifts the disputed baby while the two mothers react: a marble relief of King Solomon's judgment, with Latin inscriptions on the wall behind.",
+    "facts": [
+      "This marble relief is 60.2 cm high, 59.5 cm wide and 15.5 cm deep. The Louvre attributes it to Gianmaria Mosca and dates it about 1510 to 1520.",
+      "In the story from the Book of Kings, two women both claimed the same child. Solomon ordered the baby cut in half, and gave it to the woman who begged him to spare it.",
+      "The Latin on the back wall can be translated: 'Who will say that the king did not judge wisely? To decide between contempt and love, that is the truth.'",
+      "On the base is the word POSTHVMVS, 'the posthumous', taken to be a nickname of the artist.",
+      "According to Marcantonio Michiel, who described a terracotta version in 1537, the marble was commissioned by Giambattista De Leone, a professor of philosophy at the University of Padua.",
+      "De Leone gave it to his pupil Reginald Pole, later Archbishop of Canterbury.",
+      "Alexandre Lenoir bought it from Balleux, a Paris marble worker, for the Musée des Monuments français, where it was set on the base of the cenotaph of Chancellor Michel de l'Hôpital.",
+      "Solomon's head was stolen in 1874.",
+      "It is shown in room 403, the Galerie Michel-Ange."
+    ],
+    "commons": "https://commons.wikimedia.org/wiki/File:Le_Jugement_de_Salomon_-_Giammaria_Mosca_-_Mus%C3%A9e_du_Louvre_Sculptures_RF_4029.jpg",
+    "license": "CC0 1.0 (photo by Shonagon, modified: cropped and background masked); artwork public domain",
+    "narration": "Two women both claimed the same baby, and King Solomon ordered it cut in half. Here a soldier has seized the child by the arm, and the two women react. The real mother was the one who begged the king to spare the baby, and he gave it to her. The king stands on the steps at the left; his marble head was stolen long ago. The Latin on the wall behind asks who will say the king did not judge wisely.",
+    "sources": [
+      "https://collections.louvre.fr/en/ark:/53355/cl010095121",
+      "https://en.wikipedia.org/wiki/Judgement_of_Solomon"
+    ]
   }
 ]

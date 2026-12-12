@@ -123,6 +123,18 @@ button { font: inherit; color: inherit; cursor: pointer; }
   #lift { top: auto; bottom: calc(16px + var(--safe-b)); transform: none; left: 16px; right: 16px; width: auto; }
   #guide { margin: -4px -4px 4px 10px; padding: 2px 2px 4px; border-radius: 12px; }
   #guide span { display: none; }
+  #hint { white-space: normal; text-align: center; border-radius: 16px; width: max-content; }
+}
+@media (max-height: 520px) {
+  #welcome, #tickets { place-items: safe center; overflow-y: auto; }
+  body:has(#welcome:not([hidden])) #top { visibility: hidden; }
+  .wbox h1 { font-size: 36px; }
+  .wbox p { font-size: 13px; margin: 8px 0 14px; }
+  .cta { height: 40px; }
+  .tbox { padding: 16px 20px; }
+  .tbox h2 { font-size: 26px; margin: 0; }
+  .tbox p { font-size: 13px; margin: 8px 0; }
+  .tbox .row { margin-top: 10px; }
 }
 </style>
 </head>

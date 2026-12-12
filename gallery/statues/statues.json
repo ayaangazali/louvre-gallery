@@ -393,7 +393,7 @@
    "It moved to this crypt in the mid-1930s, built by architect Albert Ferran to link the two halves of the Cour Carrée's south wing.",
    "Six copies of it still guard the terrace steps of London's Crystal Palace Park; the 3D model you see is a scan of one of them."
   ],
-  "narration": "You have come down into the Crypt of the Sphinx. In front of you lies a lion with a king's head, cut from a single block of pink granite almost five metres long. It was found in the ruins of the temple of Amun at Tanis, in the Nile Delta, and no one is sure how old it is. Some say the age of the pyramids, others a few centuries later. What we do know is that it kept being reused. The earliest name left on it is Amenemhat the Second. Later, Merneptah carved his titles on its shoulder, and Shoshenq the First added his too. Champollion, the man who cracked hieroglyphs, helped bring it to Paris in 1826. One more thing: the model you are looking at is a scan of a Victorian copy of this very sphinx, made for London's Crystal Palace.",
+  "narration": "You have come down into the Crypt of the Sphinx. In front of you lies a lion with a king's head, cut from a single block of pink granite almost five metres long. It was found in the ruins of the temple of Amun at Tanis, in the Nile Delta, and no one is sure how old it is. Some say the age of the pyramids, others a few centuries later. What we do know is that it kept being reused. The earliest name left on it is Amenemhat the Second. Later, Merneptah carved his titles on its shoulder, and Shoshenq the First added his too. Champollion, the man who cracked hieroglyphs, led the purchase that brought it to the Louvre in eighteen twenty-six. One more thing: the model you are looking at is a scan of a Victorian copy of this very sphinx, made for London's Crystal Palace.",
   "sources": [
    "https://en.wikipedia.org/wiki/Great_Sphinx_of_Tanis",
    "https://collections.louvre.fr/en/ark:/53355/cl010010062",
@@ -1095,6 +1095,178 @@
    "https://en.wikipedia.org/wiki/Boethus_of_Chalcedon",
    "https://en.wikipedia.org/wiki/Villa_of_the_Quintilii",
    "https://zenodo.org/records/10242622"
+  ]
+ },
+ {
+  "slug": "nymph-with-a-shell",
+  "title": "Nymph with a Shell (Nymphe à la coquille)",
+  "artist": "Unknown Roman sculptor, after a Hellenistic type",
+  "date": "c. AD 125–150",
+  "height_m": 0.61,
+  "includes_base": true,
+  "tris": 40000,
+  "source_url": "https://zenodo.org/records/10364456",
+  "author": "markpi (Sketchfab), scanned in the Louvre with a Structure Sensor, via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY 4.0",
+  "blurb": "A young woman seated on the ground, reaching towards a shell: a Roman marble that restorers turned from a knucklebone player into a nymph.",
+  "facts": [
+   "The Louvre dates it to the second quarter of the second century AD, about 125 to 150, at the end of Hadrian's reign.",
+   "It is marble, 61 cm high, 66 cm wide and 59 cm deep.",
+   "The body follows a known Hellenistic type of a girl playing knucklebones; restorers changed the type, and the shell that now gives the statue its name was restored or reworked.",
+   "The head is ancient but was set on this body in modern times; its nose, the tip of the chin and the knot of hair were remade in marble.",
+   "The right shoulder and arm, the left hand and forearm, the toes and much of the base were also remade in marble.",
+   "It belonged to the Borghese collection and was bought for France in 1807.",
+   "The 3D model was made in the Louvre with a Structure Sensor on an iPad, so its surface is softer than the marble."
+  ],
+  "narration": "This young woman sits on the ground and reaches down towards a shell. She was carved in Roman times, around the reign of the emperor Hadrian, and she copies a type invented by Hellenistic sculptors: a girl playing knucklebones, the ancient game of jacks. When she was restored, she lost her game. New marble limbs and a shell turned her into a nymph by the sea, and an ancient head that was not her own was set on her shoulders. Walk around her and imagine the little bones scattered on the ground in front of her.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010275822",
+   "https://commons.wikimedia.org/wiki/Category:Nymph_shell_(Louvre,_Ma_18)",
+   "https://zenodo.org/records/10364456"
+  ]
+ },
+ {
+  "slug": "diana-of-gabii",
+  "title": "Diana of Gabii (Diane de Gabies)",
+  "artist": "Unknown Roman sculptor, after a Greek original traditionally attributed to Praxiteles",
+  "date": "Roman Imperial period",
+  "height_m": 1.74,
+  "includes_base": true,
+  "tris": 70000,
+  "source_url": "https://zenodo.org/records/10272988",
+  "author": "vimune (Sketchfab), scan of a painted aluminium cast in Berlin (workshop Dietrich Starcke, foundry Kraas), via the Objaverse 1.0 mirror on Zenodo",
+  "license": "CC BY-SA 2.5",
+  "blurb": "Artemis pinning her cloak at the shoulder, a Roman marble found at Gabii near Rome in 1792. The model is a scan of a modern metal cast of it.",
+  "facts": [
+   "Gavin Hamilton found it in 1792 on Prince Borghese's land at Gabii, not far from Rome, and it went straight into the prince's collection.",
+   "In 1807 the prince, short of money, had to sell it to Napoleon; it has been on show in the Louvre since 1820.",
+   "It is carved in Parian marble and is 174 cm high. The Louvre dates it to the Roman imperial period.",
+   "She is identified as Artemis only by her dress: the short, wide-sleeved chiton typical of the goddess, bound by two belts.",
+   "Her right hand holds a brooch to pin her cloak on her right shoulder while her left hand lifts another fold to her chest; the movement lets the chiton slip from her left shoulder.",
+   "It has long been linked to Praxiteles' Artemis Brauronia on the Athenian Acropolis, and its head resembles his Aphrodite of Knidos and Apollo Sauroctonos, but the attribution is questioned.",
+   "It was very popular in the 19th century: a plaster cast stood in the Athenaeum Club in London and a cast-iron replica decorated a fountain at Grancey-le-Château-Neuvelle.",
+   "The nose, the left elbow, the right wrist, the fingers of the right hand, the left calf and foot and the lower hem of the clothes were restored.",
+   "The 3D model is a scan of a painted aluminium cast in Berlin, not of the Louvre marble."
+  ],
+  "narration": "This is Artemis, the huntress, caught in a quiet moment: she is getting dressed. With her right hand she pins her cloak at the shoulder, and with her left she gathers up another fold of cloth, so that her tunic slips off her other shoulder. She is not watching her hands. She looks away into space, lost in thought. She was dug up at Gabii, near Rome, at the end of the eighteenth century, and Prince Borghese later had to sell her to Napoleon. People have long linked her to the Greek sculptor Praxiteles, though nobody can prove it.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010278726",
+   "https://en.wikipedia.org/wiki/Diana_of_Gabii",
+   "https://zenodo.org/records/10272988"
+  ]
+ },
+ {
+  "slug": "beatrice-d-este",
+  "title": "Beatrice d'Este",
+  "artist": "Gian Cristoforo Romano",
+  "date": "c. 1490–1491",
+  "height_m": 0.595,
+  "includes_base": true,
+  "tris": 60000,
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ubekendt,_Portr%C3%A6t_af_Beatrice_d%27Este_1475-1497_,_,_KAS333,_Statens_Museum_for_Kunst,_3D_model.stl",
+  "author": "Statens Museum for Kunst (SMK), Royal Cast Collection, plaster cast KAS333",
+  "license": "Public domain (SMK open data)",
+  "blurb": "A marble bust of the young duchess of Milan, carved around 1490 by Gian Cristoforo Romano. The model is a scan of a plaster cast of it in Copenhagen.",
+  "facts": [
+   "The Louvre dates the bust to about 1490–1491 and attributes it to Gian Cristoforo Romano. It is marble, 59.5 cm high.",
+   "The pedestal reads DIVAE BEATRICI D. HERC. F.: to the divine Beatrice, daughter of Duke Ercole.",
+   "Beatrice d'Este (1475–1497) was born in Ferrara, the daughter of Ercole I d'Este and Eleanor of Aragon.",
+   "She became duchess of Bari and of Milan by her marriage to Ludovico Sforza, known as il Moro, and with him made Milan one of the great capitals of the Renaissance.",
+   "Her court was associated with Leonardo da Vinci, Bramante and Gian Cristoforo Romano himself.",
+   "Romano had worked as a medallist for the courts of Ferrara and Mantua; in 1491 Ludovico Sforza called him to Milan.",
+   "She died in January 1497, aged twenty-one, shortly after giving birth to a stillborn son.",
+   "In 1853 Clarac said the bust came from the Grimani collection in Venice. It belonged to the collector Louis-Fidel Debruge-Dumesnil, and the Louvre bought it at his sale on 9 March 1850.",
+   "The 3D model is a scan of a plaster cast of this bust in the Royal Cast Collection, Copenhagen (SMK, KAS333)."
+  ],
+  "narration": "This is Beatrice d'Este, duchess of Milan, carved when she was about fifteen. Look at the fine lines of her hair, the band across her forehead and the long braid down her back. A sash covered in tiny patterns crosses her chest. On the pedestal, the Latin calls her divine Beatrice, daughter of Duke Ercole. She married Ludovico Sforza, the ruler of Milan, and her court was linked with Leonardo da Vinci. She died at twenty-one, after giving birth to a stillborn son.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010091540",
+   "https://en.wikipedia.org/wiki/Beatrice_d%27Este",
+   "https://en.wikipedia.org/wiki/Gian_Cristoforo_Romano",
+   "https://api.smk.dk/api/v1/art/?object_number=KAS333"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as simplified forms from the Louvre's catalogue measurements and photographs (not scans)",
+  "license": "Original model",
+  "slug": "early-stone-jars-and-clay-figurine",
+  "proc": "thinite",
+  "title": "Early Stone Jars and a Clay Figurine",
+  "artist": "Ancient Egyptian, Naqada and Thinite periods",
+  "date": "About 3800–2750 BC",
+  "height_m": 0.161,
+  "blurb": "Three small stone jars and a headless clay figure of a woman, shown in the study gallery of room 634, which covers Egypt's Thinite period.",
+  "facts": [
+   "The striped jar, E 23045, is Egyptian alabaster, 8.5 cm high and 8.4 cm across. It dates from the Thinite period, about 3100 to 2750 BC, and the inventory gives Abydos as its source.",
+   "It was once in the collection of the archaeologist Émile Amélineau, was bought by Atherton Curtis in April 1906, and was given to the Louvre by Mr and Mrs Curtis in 1938.",
+   "The squat pot, E 10824, is also Egyptian alabaster and 9.6 cm high. It is made in two parts, and its body is a different stone. A pencil note on it says it came from Abydos.",
+   "The little jar with two handles, E 10801, is limestone, 7.9 cm high, and probably dates from Naqada III, about 3200 to 3100 BC. The catalogue also notes a bird's head on it.",
+   "Both were bought by the Louvre in 1899 from Alexandre Dingli, with Georges Bénédite acting for the museum.",
+   "The terracotta woman, E 27436, is 16.1 cm high and older still: the Louvre dates her by style to Naqada I–II, about 3800 to 3600 BC. She is nude and wears a necklace; her head is missing and her legs are cut short. The museum bought her in 1989.",
+   "The models in this case are simplified forms made from the catalogue's measurements and photographs, not scans."
+  ],
+  "narration": "This little case holds some of the oldest things in the Egyptian galleries. The striped jar and the squat pot are carved from Egyptian alabaster, and both come from Abydos, made about five thousand years ago. The small limestone jar with two handles is a little older. The clay woman is older still: she was shaped almost six thousand years ago. She wears a necklace, and her head is lost.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010011712",
+   "https://collections.louvre.fr/ark:/53355/cl010009862",
+   "https://collections.louvre.fr/ark:/53355/cl010006828",
+   "https://collections.louvre.fr/ark:/53355/cl010032700"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as simplified forms from the Louvre's catalogue measurements and photographs (not scans)",
+  "license": "Original model",
+  "slug": "palaeolithic-flint-tools",
+  "proc": "flints",
+  "title": "Palaeolithic Flint Tools from Thebes",
+  "artist": "Prehistoric Egypt",
+  "date": "Palaeolithic",
+  "height_m": 0.04,
+  "blurb": "Two flint cores, two scrapers and a retouched blade from the Theban region, shown in the study gallery of room 634.",
+  "facts": [
+   "All five were found in the Theban region of Upper Egypt, and the Louvre dates them by style to the Palaeolithic.",
+   "Two are cores, the blocks that flakes were struck from: a Levallois core, E 27053, 6.4 cm long, and a blade core, AF 13800, 6 cm long.",
+   "The Levallois core is dated to the Middle Palaeolithic, about 250,000 to 50,000 BC.",
+   "Two are scrapers found at Thebes: a brown double convergent scraper, E 17307, 8 cm long, and a small brown-black scraper, E 17320, 4.7 cm long. Paul Barguet gave both to the Louvre in 1948.",
+   "The fifth, E 26869, is an 8.8 cm blade with a retouched edge and a notch, found in the Valley of the Scribe Huy at Western Thebes.",
+   "Three of them were collected by the archaeologist Fernand Debono; Christiane Desroches-Noblecourt gave two of those to the Louvre in 1970 and 1971.",
+   "The models in this case are simplified forms made from the catalogue's measurements and photographs, not scans."
+  ],
+  "narration": "These pieces of flint were picked up around Thebes, and they are far older than Egypt's kings. The Louvre dates them to the Palaeolithic, the Old Stone Age. Two are cores, the blocks from which sharp flakes were struck. The others are two scrapers and a blade with a retouched edge and a small notch.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010078751",
+   "https://collections.louvre.fr/ark:/53355/cl010078753",
+   "https://collections.louvre.fr/ark:/53355/cl010008125",
+   "https://collections.louvre.fr/ark:/53355/cl010007987",
+   "https://collections.louvre.fr/ark:/53355/cl010004679"
+  ]
+ },
+ {
+  "includes_base": true,
+  "author": "Modelled for this gallery as a simplified form from the Louvre's catalogue measurements, without the carved figures (not a scan)",
+  "license": "Original model",
+  "slug": "borghese-vase",
+  "proc": "krater",
+  "title": "The Borghese Vase",
+  "artist": "Greek, Hellenistic period",
+  "date": "About 40–30 BC",
+  "height_m": 1.75,
+  "blurb": "A huge marble wine-mixing bowl carved with Dionysus and his dancing followers, found in Rome in 1569.",
+  "facts": [
+   "It is a marble krater, a bowl for mixing wine, 175 cm high and 140 cm across, carved in Pentelic marble in low and high relief.",
+   "The Louvre dates it to the Hellenistic period, about 40 to 30 BC, and suggests it may have been made in Athens.",
+   "It was found in Rome in 1569, in the Gardens of Sallust.",
+   "Around the bowl runs a Dionysiac scene: Dionysus leaning on a support with a thyrsus, a woman playing the lyre, dancing satyrs in panther skins, maenads with castanets, a cithara and a tambourine, and a drunken Silenus letting his cup fall.",
+   "The rim carries egg and bead mouldings with a grapevine scroll beneath; gadroons ring the lower bowl, and two Silenus masks mark the roots of the handles.",
+   "The missing foot was remade in marble, and the handles were reworked where they join the bowl.",
+   "It belonged to Camillo Borghese, and the Louvre bought it in 1807.",
+   "This model is a simplified form made from the catalogue's measurements; it leaves out the carved figures."
+  ],
+  "narration": "This giant marble bowl was made for mixing wine, and it is as tall as a man. Around the body, Dionysus leans on his staff while his followers dance: satyrs in panther skins, maenads with castanets and a tambourine, and a drunken Silenus letting his cup slip. It was carved in Greek marble a little over two thousand years ago, and it was dug up in Rome in the sixteenth century, in the old Gardens of Sallust.",
+  "sources": [
+   "https://collections.louvre.fr/ark:/53355/cl010279157"
   ]
  }
 ]

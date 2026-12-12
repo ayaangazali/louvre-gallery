@@ -67,16 +67,16 @@ if (!touch) {
   composer.setSize(innerWidth, innerHeight);
 }
 function degrade() {
-  const pr = renderer.getPixelRatio(), floor = devicePixelRatio >= 2 ? 1.5 : 1;
-  if (qual.ao > 0.5) qual.ao = 0.5;
-  else if (aoPass.enabled && !qual.fade) qual.fade = true;
+  const pr = renderer.getPixelRatio(), floor = !touch && devicePixelRatio >= 2 ? 1.5 : 1;
+  if (aoPass && qual.ao > 0.5) qual.ao = 0.5;
+  else if (aoPass?.enabled && !qual.fade) qual.fade = true;
   else if (pr > floor) {
     renderer.setPixelRatio(Math.max(floor, pr - 0.25));
-    composer.setPixelRatio(renderer.getPixelRatio());
+    composer?.setPixelRatio(renderer.getPixelRatio());
   }
   else qual.tier = 3;
   renderer.setSize(innerWidth, innerHeight);
-  composer.setSize(innerWidth, innerHeight);
+  composer?.setSize(innerWidth, innerHeight);
 }
 const settle = () => Object.assign(qual, { t: -1, n: 0, slow: 0 });
 document.addEventListener('visibilitychange', settle);
@@ -94,6 +94,12 @@ const loadHi = (url) => bmpLoader.loadAsync(url).then((b) => {
   Object.assign(t, { flipY: false, colorSpace: THREE.SRGBColorSpace, anisotropy: ANISO, needsUpdate: true });
   return t;
 });
+const BLANK = Object.assign(new THREE.DataTexture(new Uint8Array([58, 52, 46, 255]), 1, 1), { colorSpace: THREE.SRGBColorSpace, needsUpdate: true });
+const loLoad = (a) => (a.ready ??= loadHi(`art/${a.slug}-1k.jpg`).then((t) => {
+  a.lo = t;
+  for (const it of items) if (it.a === a) { it.lo = t; if (!it.hi) it.mat.map = t; }
+  cold.push(t);
+}, () => {}));
 
 const P = {};
 const M = {};
@@ -102,21 +108,20 @@ const glowTex = T.glow();
 async function loadSurfaces() {
   const [sets, env] = await Promise.all([fetch('pbr/pbr.json').then((r) => r.json()), fetch('env/env.json').then((r) => r.json())]);
   const sfx = touch ? '_1k' : '';
-  const tex = (file, tile, srgb) => texLoader.loadAsync(`pbr/${file}`).then((t) => {
+  const tex = (file, tile, srgb) => loadHi(`pbr/${file}`).then((t) => {
     t.wrapS = t.wrapT = THREE.RepeatWrapping;
     t.repeat.setScalar(1 / tile);
-    t.anisotropy = ANISO;
-    if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+    if (!srgb) t.colorSpace = THREE.NoColorSpace;
     return t;
   });
+  P.env = new HDRLoader().loadAsync(env.files[env.default][touch ? '1k' : '2k']).then((hdr) => {
+    hdr.mapping = THREE.EquirectangularReflectionMapping;
+    const pm = new THREE.PMREMGenerator(renderer);
+    scene.environment = pm.fromEquirectangular(hdr).texture;
+    hdr.dispose();
+    pm.dispose();
+  });
   await Promise.all([
-    new HDRLoader().loadAsync(env.files[env.default][touch ? '1k' : '2k']).then((hdr) => {
-      hdr.mapping = THREE.EquirectangularReflectionMapping;
-      const pm = new THREE.PMREMGenerator(renderer);
-      scene.environment = pm.fromEquirectangular(hdr).texture;
-      hdr.dispose();
-      pm.dispose();
-    }),
     ...Object.entries(sets).filter(([k]) => !k.startsWith('_')).map(async ([k, s]) => {
       const [map, normalMap, arm] = await Promise.all([s.files[`color${sfx}`] && tex(s.files[`color${sfx}`], s.tile_m, true), tex(s.files[`normal${sfx}`], s.tile_m), tex(s.files[`arm${sfx}`], s.tile_m)]);
       P[k] = { map, normalMap, aoMap: arm, roughnessMap: arm, metalnessMap: arm };
@@ -777,9 +782,9 @@ function painting(a, room, pos, n, rotY, k = 1) {
       base.position.set(0, -(pos.y + h / 2 + 0.03) / 2, 0.2);
       base.castShadow = true;
       g.add(base);
-      const along = Math.abs(n.x) > 0.5;
-      obstacle(pos.x + n.x * 0.2, pos.z + n.z * 0.2, along ? 0.4 : w + 0.2, along ? w + 0.2 : 0.4);
     }
+    const along = Math.abs(n.x) > 0.5;
+    obstacle(pos.x + n.x * 0.2, pos.z + n.z * 0.2, along ? 0.4 : w + 0.2, along ? w + 0.2 : 0.4);
   }
   if (room.masonry && !n.y && Math.max(w, h) >= 0.8 && !own) {
     const br = new THREE.Mesh(boxM(w + 0.04, h + 0.04, 0.12), (M.brick ??= new THREE.MeshStandardMaterial({ color: '#b99a72', roughness: 0.9 })));
@@ -799,6 +804,8 @@ function painting(a, room, pos, n, rotY, k = 1) {
     const sill = new THREE.Mesh(boxM(w + 0.3, 0.05, 0.28), M.base);
     sill.position.set(0, -h / 2 - 0.245, 0.14);
     g.add(v, sill);
+    const along = Math.abs(n.x) > 0.5;
+    obstacle(pos.x + n.x * 0.14, pos.z + n.z * 0.14, along ? 0.28 : w + 0.3, along ? w + 0.3 : 0.28);
   }
   const center = canvas.getWorldPosition(new V3());
   const item = { kind: 'painting', a, room, center, foot: curY, n: n.clone(), w, h, f, mat, frameMat, lo: a.lo, hi: null };
@@ -1282,6 +1289,8 @@ async function teleport(apply, to) {
   $('#fade').classList.add('on');
   await sleep(lv ? 1500 : $('#fadeRoom').textContent ? 900 : 380);
   apply();
+  const r = roomOf(state.pos);
+  if (r) await Promise.all(items.filter((it) => it.kind === 'painting' && nearOf(r).has(it.room)).map((it) => loLoad(it.a)));
   for (const rm of ROOMS) delete rm.glow;
   hiTick = 1;
   await sleep(80);
@@ -1290,7 +1299,7 @@ async function teleport(apply, to) {
 
 function goTo(item, fromTour = false) {
   if (!fromTour) stopTour();
-  const foot = focus?.item.foot ?? state.pos.y - EYE;
+  const prev = focus?.item, foot = prev?.foot ?? state.pos.y - EYE;
   focus = null;
   showCard(item);
   const f = makeFocus(item);
@@ -1300,14 +1309,15 @@ function goTo(item, fromTour = false) {
   const here = roomOf(state.pos), d = state.pos.distanceTo(pose.pos), n = Math.ceil(d / 0.4);
   const blocked = Array.from({ length: n }, (_, i) => new V3().lerpVectors(state.pos, pose.pos, (i + 0.5) / n))
     .some((q) => q.distanceTo(state.pos) > 1.2 && q.distanceTo(pose.pos) > 1.2 && !walkable(q.x, q.z, item.foot));
-  if (fromTour && tour && here && here !== item.room && !item.walked) {
+  if (fromTour && tour && here && (here !== item.room || d > 24 || blocked) && !item.walked) {
     item.walked = true;
     const t = tour;
-    walkTour(item, t, foot).then((ok) => { if (!ok && tour === t) goTo(item, true); item.walked = false; });
+    walkTour(item, t, foot, prev).then((ok) => { if (!ok && tour === t) { item.walked = 'fade'; goTo(item, true); } item.walked = false; });
     return;
   }
+  const arrived = item.walked === true && here === item.room && d < 8;
   item.walked = false;
-  if (here !== item.room || d > 24 || blocked) {
+  if (!arrived && (here !== item.room || d > 24 || blocked)) {
     glide = null;
     state.mode = 'glide';
     teleport(() => {
@@ -1480,11 +1490,11 @@ let trip = null;
 const follow = (pts) => new Promise((res) => { trip = { pts, i: 1, v: 0, res }; state.mode = 'travel'; });
 const until = (ok, t) => new Promise((res) => { const tick = () => (tour !== t || ok() ? res() : requestAnimationFrame(tick)); tick(); });
 
-async function walkTour(item, t, foot) {
+async function walkTour(item, t, foot, prev) {
   focus = null;
   hideCard();
-  const goal = standAt(item), start = spotNear(state.pos, foot);
-  const pts = goal && start && route(start, goal);
+  const goal = standAt(item), start = spotNear(state.pos, foot), back = prev && standAt(prev);
+  const pts = goal && ((start && route(start, goal)) || (back && route(back, goal)));
   if (!pts) return false;
   for (const leg of legs(pts)) {
     if (tour !== t) break;
@@ -1858,11 +1868,11 @@ function ding(n) {
 }
 function liftUI() {
   const foot = state.pos.y - EYE, el = $('#lift');
-  const L = LIFTS.find((l) => state.pos.x > l.x0 - 3 && state.pos.x < l.x1 + 3 && state.pos.z < l.z0 + 3 && state.pos.z > l.z1 - 3 && l.stops.some((s) => Math.abs(s.y - foot) < 0.3));
+  const L = (ride?.rider && ride.L) || LIFTS.find((l) => state.pos.x > l.x0 - 3 && state.pos.x < l.x1 + 3 && state.pos.z < l.z0 + 3 && state.pos.z > l.z1 - 3 && l.stops.some((s) => Math.abs(s.y - foot) < 0.3));
   if (!L || state.mode === 'focus') { el.hidden = true; liftKey = ''; return; }
   const inside = inRect(L, state.pos.x, state.pos.z) && Math.abs(L.y0 - foot) < 0.3;
   const here = L.stops.find((s) => Math.abs(s.y - foot) < 0.3);
-  const key = `${inside}|${Math.abs(L.y0 - foot) < 0.3}|${!!ride}|${here.y}`;
+  const key = `${inside}|${Math.abs(L.y0 - foot) < 0.3}|${!!ride}|${here?.y}`;
   el.hidden = false;
   if (key === liftKey) return;
   liftKey = key;
@@ -1998,11 +2008,13 @@ function frame() {
     stride += esc2?.kind === 'escalator' ? 0 : vel.length() * dt;
     let ahead = trip.pts[Math.min(trip.i, trip.pts.length - 1)];
     for (let j = trip.i; j < trip.pts.length && Math.hypot(ahead.x - state.pos.x, ahead.z - state.pos.z) < 2.5; j++) ahead = trip.pts[j];
-    const ax = ahead.x - state.pos.x, az = ahead.z - state.pos.z;
+    let far = ahead;
+    for (let j = trip.i; j < trip.pts.length && Math.hypot(far.x - state.pos.x, far.z - state.pos.z) < 7; j++) far = trip.pts[j];
+    const ax = ahead.x - state.pos.x, az = ahead.z - state.pos.z, slope = Math.atan2(far.y - foot, Math.max(1, Math.hypot(far.x - state.pos.x, far.z - state.pos.z)));
     if (Math.hypot(ax, az) > 0.3) {
       const dy = Math.atan2(-ax, -az) - state.yaw;
       state.yaw += Math.atan2(Math.sin(dy), Math.cos(dy)) * (1 - Math.exp(-dt * 3.5));
-      state.pitch += (Math.atan2(ahead.y - foot, Math.hypot(ax, az)) * 0.5 - 0.03 - state.pitch) * (1 - Math.exp(-dt * 3));
+      state.pitch += (clamp(slope * (slope > 0 ? 0.9 : 0.35), -0.2, 0.4) - 0.03 - state.pitch) * (1 - Math.exp(-dt * 2.5));
     }
     if (esc2?.kind === 'escalator') vel.set(0, 0, 0);
     if (trip.i >= trip.pts.length) { const r = trip.res; trip = null; state.mode = 'walk'; r(); }
@@ -2083,7 +2095,7 @@ function frame() {
     }
   }
   pad();
-  if (composer && qual.tier < 3 && (qual.t += dt) > 0) {
+  if (qual.tier < 3 && !cold.length && !hiq.length && (qual.t += dt) > 0) {
     qual.n++;
     qual.min = Math.min(qual.min ?? 1, dt);
     if (dt > Math.max(0.022, qual.min * 1.4)) qual.slow++;
@@ -2111,14 +2123,9 @@ const WING = { moat: 'Sully', sphinx: 'Sully', funerary: 'Sully', venus: 'Sully'
 async function main() {
   const bar = $('#loader i');
   const surfaces = loadSurfaces();
-  const statues = fetchStatues();
-  art = await (await fetch('art/art.json')).json();
-  let done = 0;
-  await Promise.all(art.map(async (a) => {
-    a.lo = await loadTex(`art/${a.slug}-1k.jpg`).catch(() => null);
-    bar.style.width = `${(++done / art.length) * 100}%`;
-  }));
-  art = art.filter((a) => a.lo && a.w_m && a.h_m);
+  const statues = surfaces.then(fetchStatues);
+  art = (await (await fetch('art/art.json')).json()).filter((a) => a.w_m && a.h_m);
+  art.forEach((a) => (a.lo = BLANK));
   await Promise.all([surfaces, document.fonts?.ready]);
   ROOMS.forEach(buildRoom);
   doorFrames();
@@ -2136,10 +2143,18 @@ async function main() {
     }
   }
   camera.position.copy(state.pos);
+  const q = new URLSearchParams(location.hash.slice(1)), view = q.get('view')?.split(',').map(Number);
+  const deep = q.get('art') && items.find((it) => it.a.slug === q.get('art'));
+  const home = deep ? deep.room : view ? roomOf(new V3(view[0], (view[4] ?? 0) + EYE, view[1])) : HALLR;
+  const hung = new Map(items.filter((it) => it.kind === 'painting').map((it) => [it.a, it.center]));
+  if (home) cull(home.y, home);
+  const first = [...hung.keys()].filter((a) => !home || items.some((it) => it.a === a && home.far.has(it.room)));
+  let done = 0;
+  await Promise.all([P.env, ...first.map((a) => loLoad(a).then(() => (bar.style.width = `${(++done / first.length) * 100}%`)))]);
   const texs = new Set(), all = new Set(), grab = (set) => (o) => {
     for (const m of [o.material].flat()) for (const v of Object.values(m ?? {})) if (v?.isTexture) set.add(v);
   };
-  const away = /art=|view=/.test(location.hash) ? [] : ROOMS.filter((r) => !nearOf(HALLR).has(r));
+  const away = home ? ROOMS.filter((r) => !nearOf(home).has(r)) : [];
   away.forEach((r) => (r.group.visible = false));
   scene.traverseVisible(grab(texs));
   away.forEach((r) => (r.group.visible = true));
@@ -2181,16 +2196,17 @@ async function main() {
   renderer.setRenderTarget(null);
   renderer.shadowMap.needsUpdate = true;
   renderer.setAnimationLoop(frame);
-  $('#loader').classList.add('done');
+  requestAnimationFrame(() => requestAnimationFrame(() => $('#loader').classList.add('done')));
   $('#welcome').hidden = false;
   $('#hint').textContent = touch
     ? 'Drag to look · tap the floor to walk · tap a painting to view it'
     : 'Drag to look · WASD or click the floor to walk · click a painting to view it';
-  const slug = new URLSearchParams(location.hash.slice(1)).get('art');
-  const deep = slug && items.find((it) => it.a.slug === slug);
   if (deep) { $('#welcome').hidden = true; goTo(deep); }
-  const view = new URLSearchParams(location.hash.slice(1)).get('view')?.split(',').map(Number);
+  const cost = (a) => { const p = hung.get(a); return Math.hypot(p.x - state.pos.x, p.z - state.pos.z) + 12 * Math.abs(p.y - state.pos.y); };
+  const rest = [...hung.keys()].filter((a) => !a.ready);
+  const pump = async () => { while (rest.length) await loLoad(rest.splice(rest.reduce((b, a, j) => (cost(a) < cost(rest[b]) ? j : b), 0), 1)[0]); };
   if (view) { $('#welcome').hidden = true; setPose({ pos: new V3(view[0], (view[4] ?? 0) + EYE, view[1]), yaw: view[2], pitch: view[3] ?? 0 }); }
+  for (let i = 0; i < (touch ? 2 : 4); i++) pump();
 }
 
 async function fetchStatues() {

@@ -55,6 +55,12 @@ export function grow(t, k) {
 export function makeFeatures(ctx) {
   const { add, M, boxM, obstacle } = ctx;
   let openTop;
+  const bmp = new THREE.ImageBitmapLoader().setOptions({ imageOrientation: 'flipY', premultiplyAlpha: 'none', colorSpaceConversion: 'none' });
+  const photoTex = (url) => {
+    const t = Object.assign(new THREE.Texture(), { flipY: false, colorSpace: THREE.SRGBColorSpace, anisotropy: 16 });
+    bmp.load(url, (b) => { t.image = b; t.needsUpdate = true; });
+    return t;
+  };
 
   function stairs(s) {
     const along = s.axis === 'x' ? s.x1 - s.x0 : s.z0 - s.z1, across = s.axis === 'x' ? s.z0 - s.z1 : s.x1 - s.x0;
@@ -66,7 +72,26 @@ export function makeFeatures(ctx) {
       const rh = Math.abs(dy) / n, [mx, mz] = at(along / 2), slab = s.axis === 'x' ? boxM(L, 0.6, across) : boxM(across, 0.6, L);
       if (s.axis === 'x') slab.rotateZ(ang); else slab.rotateX(ang);
       add(slab, M.steel, mx, (s.y0 + s.y1) / 2 - rh - 0.35, mz);
-      const im = new THREE.InstancedMesh(s.axis === 'x' ? boxM(run, rh + 0.06, across - 0.04) : boxM(across - 0.04, rh + 0.06, run), mat, n);
+      if (!M.tread) {
+        const c = document.createElement('canvas'), x = c.getContext('2d');
+        c.width = 256;
+        c.height = 4;
+        x.fillStyle = '#8e9195';
+        x.fillRect(0, 0, 256, 4);
+        x.fillStyle = '#65686c';
+        for (let i = 0; i < 256; i += 8) x.fillRect(i, 0, 3, 4);
+        const tex = new THREE.CanvasTexture(c);
+        tex.colorSpace = THREE.SRGBColorSpace;
+        tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+        tex.anisotropy = 8;
+        M.tread = new THREE.MeshStandardMaterial({ map: tex, metalness: 0.8, roughness: 0.4 });
+      }
+      const tm = s.axis === 'x' ? (M.treadX ??= Object.assign(M.tread.clone(), { map: Object.assign(M.tread.map.clone(), { rotation: Math.PI / 2 }) })) : M.tread;
+      for (const [t, y] of [[0.15, s.y0], [along - 0.15, s.y1]]) {
+        const [cx, cz] = at(t);
+        add(s.axis === 'x' ? boxM(0.3, 0.024, across - 0.04) : boxM(across - 0.04, 0.024, 0.3), M.steel, cx, y + 0.012, cz);
+      }
+      const im = new THREE.InstancedMesh(s.axis === 'x' ? boxM(run, rh + 0.06, across - 0.04) : boxM(across - 0.04, rh + 0.06, run), tm, n);
       im.castShadow = im.receiveShadow = true;
       ctx.world.add(im);
       const m4 = new THREE.Matrix4();
@@ -772,7 +797,7 @@ export function makeFeatures(ctx) {
       const n = d.per ?? 3;
       for (let i = 0; i < n; i++) {
         const mk = fill[(i + j) % fill.length], h = (d.size ?? 0.26) * (0.75 + 0.35 * (((i * 7 + j * 3) % 5) / 4)), x = (i - (n - 1) / 2) * ((d.w - 0.3) / n);
-        (bag[mk] ??= []).push((d.figures ? figure(h, 0.5) : vessel(i + j, h)).translate(x, y + 0.006, d.back ? 0.02 : 0));
+        (bag[mk] ??= []).push(vessel(i + j, h).translate(x, y + 0.006, d.back ? 0.02 : 0));
         if (d.frame !== 'steel') for (const ry of [0.02, h * 0.62]) parts.gilt.push(new THREE.TorusGeometry(h * 0.12, 0.006, 6, 20).rotateX(Math.PI / 2).translate(x, y + ry, d.back ? 0.02 : 0));
       }
     });
@@ -1075,9 +1100,7 @@ export function makeFeatures(ctx) {
   }
 
   function medallion(d, r) {
-    const map = new THREE.TextureLoader().load(`reliefs/${d.src}.jpg`);
-    map.colorSpace = THREE.SRGBColorSpace;
-    map.anisotropy = 16;
+    const map = photoTex(`reliefs/${d.src}.jpg`);
     const y = r.h - 0.02;
     add(new THREE.CircleGeometry(d.r, 72).rotateX(Math.PI / 2), new THREE.MeshBasicMaterial({ map, color: '#c9c2b6' }), d.x, y, d.z);
     add(new THREE.TorusGeometry(d.r + 0.06, 0.09, 10, 72).rotateX(Math.PI / 2), M.gilt, d.x, y, d.z);
@@ -1086,9 +1109,7 @@ export function makeFeatures(ctx) {
   }
 
   function apollon(d, r) {
-    const map = new THREE.TextureLoader().load('reliefs/apollon-tapestries-2k.jpg');
-    map.colorSpace = THREE.SRGBColorSpace;
-    map.anisotropy = 16;
+    const map = photoTex('reliefs/apollon-tapestries-2k.jpg');
     const G = { tap: [], plate: [], frame: [], gilt: [], inset: [] }, fr = M.gildRelief, rel = (t) => Object.assign(t.clone(), { repeat: new THREE.Vector2(1 / 0.6, 1 / 0.16) });
     const quad = (w, h, u0, v0, u1, v1) => { const g = new THREE.PlaneGeometry(w, h), uv = g.attributes.uv; for (let i = 0; i < 4; i++) uv.setXY(i, uv.getX(i) ? u1 : u0, uv.getY(i) ? v1 : v0); return g; };
     const walls = { E: [r.x1, null, -Math.PI / 2], W: [r.x0, null, Math.PI / 2], S: [null, r.z1, 0] };
@@ -1337,6 +1358,20 @@ export function jewel(kind, M = {}) {
   const g = new THREE.Group();
   const put = (geo, mat, x, y, z) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); g.add(m); return m; };
   const stand = (h) => { put(new THREE.CylinderGeometry(0.012, 0.03, h, 24), velvet('#15171c'), 0, h / 2, 0); put(new THREE.CylinderGeometry(0.018, 0.012, 0.006, 24), giltJ, 0, h, 0); return h + 0.003; };
+  if (kind === 'krater') {
+    const lathe = new THREE.LatheGeometry([[0, 0], [0.33, 0], [0.33, 0.07], [0.26, 0.11], [0.15, 0.17], [0.13, 0.26], [0.17, 0.3], [0.31, 0.35], [0.44, 0.44], [0.52, 0.56], [0.55, 0.66], [0.565, 0.7], [0.575, 0.75], [0.6, 1.36], [0.63, 1.4], [0.63, 1.45], [0.66, 1.56], [0.7, 1.7], [0.7, 1.75], [0.66, 1.75], [0.62, 1.68], [0, 1.6]].map(([r, y]) => new THREE.Vector2(r, y)), 96), p = lathe.attributes.position;
+    for (let i = 0; i < p.count; i++) {
+      const y = p.getY(i);
+      if (y < 0.34 || y > 0.68) continue;
+      const k = 1 + 0.04 * Math.abs(Math.cos(8 * Math.atan2(p.getZ(i), p.getX(i)))) * Math.sin(((y - 0.34) / 0.34) * Math.PI);
+      p.setX(i, p.getX(i) * k);
+      p.setZ(i, p.getZ(i) * k);
+    }
+    lathe.computeVertexNormals();
+    const handles = [-1, 1].map((s) => new THREE.TorusGeometry(0.13, 0.035, 10, 20, Math.PI).rotateZ((-s * Math.PI) / 2).translate(s * 0.54, 0.66, 0));
+    put(mergeGeometries([lathe, ...handles]), M.marbleStatue ?? velvet('#d8d2c6'), 0, 0, 0);
+    return g;
+  }
   if (kind === 'sarcophagus') {
     const hw = 0.75, l = 3.05, H = 1.8, c = l / 2 - hw, t = 0.16, stone = M.graniteSoft ?? velvet('#9a6a5c');
     const off = (d) => { const w = hw + d, sh = new THREE.Shape(); sh.moveTo(-w, -l / 2 - d); sh.lineTo(w, -l / 2 - d); sh.lineTo(w, c); sh.absarc(0, c, w, 0, Math.PI, false); sh.lineTo(-w, -l / 2 - d); return sh; };
@@ -1398,6 +1433,8 @@ export function jewel(kind, M = {}) {
     vessels: ['Stone vessels', 'Egypt · travertine, gneiss and basalt'],
     seals: ['Cylinder seals', 'Mesopotamia · with modern impressions'],
     tablets: ['Clay tablets', 'Mesopotamia · cuneiform script'],
+    thinite: ['Early jars and a figurine', 'Egypt · Naqada and Thinite periods'],
+    flints: ['Flint tools', 'Egypt · Palaeolithic, Theban region'],
   };
   if (CASE[kind]) {
     const v2 = (pts) => pts.map(([r, y]) => new THREE.Vector2(r, y));
@@ -1419,7 +1456,7 @@ export function jewel(kind, M = {}) {
       g.add(m);
       return m;
     };
-    const base = velvet('#24201c'), W = { canopic: 0.66, ushabtis: 0.6, vessels: 0.92, seals: 0.56, tablets: 0.6 }[kind], D = kind === 'vessels' ? 0.32 : 0.3;
+    const base = velvet('#24201c'), W = { canopic: 0.66, ushabtis: 0.6, vessels: 0.92, seals: 0.56, tablets: 0.6, thinite: 0.56, flints: 0.56 }[kind], D = kind === 'vessels' ? 0.32 : 0.3;
     put(new THREE.BoxGeometry(W, 0.03, D), base, 0, 0.015, 0);
     put(new THREE.PlaneGeometry(0.2, 0.05).rotateX(-1.1), sign(CASE[kind], 512, 128), 0, 0.045, D / 2 - 0.03);
     if (kind === 'canopic') {
@@ -1454,6 +1491,31 @@ export function jewel(kind, M = {}) {
       ].map((p) => new THREE.LatheGeometry(v2(p), 32));
       const lug = new THREE.CylinderGeometry(0.01, 0.01, 0.03, 10).rotateZ(Math.PI / 2), cols = ['#e2d6bd', '#5a5d5c', '#2f2e2c', '#ddd0b4', '#a8665a', '#34332f'], xs = [-0.36, -0.22, -0.04, 0.12, 0.24, 0.36];
       merged([...P.map((geo, i) => [geo, xs[i], 0.03, i % 2 ? 0.03 : -0.05, cols[i]]), [lug, 0.285, 0.16, 0.03, cols[5]], [lug, 0.435, 0.16, 0.03, cols[5]]], new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.3 }));
+    } else if (kind === 'thinite') {
+      const L = (p) => new THREE.LatheGeometry(v2(p), 40), lug = new THREE.TorusGeometry(0.007, 0.0025, 6, 14), lime = '#a08f73';
+      const fig = L([[0, 0], [0.015, 0], [0.019, 0.03], [0.025, 0.062], [0.019, 0.095], [0.015, 0.112], [0.02, 0.13], [0.026, 0.146], [0.017, 0.156], [0.007, 0.161], [0, 0.161]]).scale(1, 1, 0.6);
+      merged([
+        [L([[0, 0], [0.018, 0], [0.027, 0.025], [0.03, 0.045], [0.026, 0.066], [0.021, 0.072], [0.024, 0.079], [0.018, 0.079], [0, 0.074]]), -0.19, 0.03, 0.02, lime],
+        [lug, -0.224, 0.088, 0.02, lime], [lug, -0.156, 0.088, 0.02, lime],
+        [L([[0, 0], [0.038, 0], [0.066, 0.025], [0.075, 0.048], [0.062, 0.076], [0.034, 0.086], [0.03, 0.096], [0.022, 0.096], [0, 0.09]]), -0.04, 0.03, -0.03, '#e6ddcf'],
+        [new THREE.BoxGeometry(0.05, 0.012, 0.04), 0.19, 0.036, -0.02, '#1c1a18'],
+        [fig, 0.19, 0.042, -0.02, '#b8936d'],
+      ], new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.6 }));
+      const c = document.createElement('canvas'), x = c.getContext('2d');
+      c.width = 256;
+      c.height = 4;
+      for (let u = 0, k = 0; u < 256; k++) { const w = 5 + ((k * 37) % 17); x.fillStyle = k % 2 ? '#a86f4c' : '#ece3d6'; x.fillRect(u, 0, w, 4); u += w; }
+      const tex = new THREE.CanvasTexture(c);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      put(L([[0, 0], [0.027, 0], [0.038, 0.02], [0.042, 0.042], [0.036, 0.068], [0.03, 0.076], [0.033, 0.085], [0.026, 0.085], [0, 0.08]]), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.35 }), 0.08, 0.03, 0.03);
+    } else if (kind === 'flints') {
+      const k = new THREE.Vector3(), rock = (l, w, t) => {
+        const geo = new THREE.IcosahedronGeometry(0.5, 1), p = geo.attributes.position;
+        for (let i = 0; i < p.count; i++) { k.fromBufferAttribute(p, i); const h = Math.sin(k.x * 127.1 + k.y * 311.7 + k.z * 74.7) * 43758.5453, f = 0.8 + 0.2 * (h - Math.floor(h)); p.setXYZ(i, k.x * l * f, k.y * t * f, k.z * w * f); }
+        geo.computeVertexNormals();
+        return geo;
+      };
+      merged([[0.088, 0.044, 0.016, '#4a3a2d'], [0.08, 0.048, 0.014, '#7b5636'], [0.064, 0.044, 0.024, '#5e4733'], [0.06, 0.056, 0.034, '#3f3229'], [0.047, 0.031, 0.008, '#2f2621']].map(([l, w, t, c], i) => [rock(l, w, t).rotateY(0.5 - i * 0.3), -0.2 + i * 0.1, 0.03 + t * 0.4, i % 2 ? -0.04 : 0.03, c]), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.45 }));
     } else {
       const c = document.createElement('canvas');
       c.width = c.height = 256;
